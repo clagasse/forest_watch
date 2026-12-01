@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-11-30T06:28:45.204Z",
+  "generatedAt": "2026-12-01T01:12:40.231Z",
   "source": "fom_api",
   "totalProjects": 2309,
-  "openProjectsCount": 68,
-  "assessedProjectsCount": 66,
+  "openProjectsCount": 65,
+  "assessedProjectsCount": 63,
   "projects": [
     {
       "fomId": "3587",
@@ -1887,162 +1887,6 @@
       }
     },
     {
-      "fomId": "3579",
-      "name": "Granisle Babine Lake Community Forest Oct 2026 FOM",
-      "fspHolder": "GRANISLE BABINE LAKE COMMUNITY FOREST MANAGEMENT CORP.",
-      "district": "Skeena Region",
-      "regionId": "skeena",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-10-31",
-      "commentCloseDate": "2026-11-30",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3579",
-      "center": [
-        -126.35130612213267,
-        54.929084061316736
-      ],
-      "blockCount": 1,
-      "totalPlannedHa": 45.7,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets slow-growing old growth (197 yrs old; growing productivity 11.3 m)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 197,
-        "maxStandAge": 197,
-        "maxSiteIndex": 11.3,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 197,
-        "siteIndexMeters": 11.3,
-        "canopyHeightMeters": 26.7,
-        "becZone": "SBSmc2"
-      }
-    },
-    {
-      "fomId": "3569",
-      "name": "K&K-02",
-      "fspHolder": "K&K FORESTRY OPERATIONS LTD.",
-      "district": "South Coast Region",
-      "regionId": "south-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-10-30",
-      "commentCloseDate": "2026-11-30",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3569",
-      "center": [
-        -122.49473563683651,
-        49.27141971545046
-      ],
-      "blockCount": 6,
-      "totalPlannedHa": 20.9,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (95 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 4,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": 85,
-        "maxStandAge": 95,
-        "maxSiteIndex": 31.2,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 95,
-        "siteIndexMeters": 29.8,
-        "canopyHeightMeters": 42.1,
-        "becZone": "CWHdm"
-      }
-    },
-    {
-      "fomId": "3566",
-      "name": "Adams 2026-08",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-10-29",
-      "commentCloseDate": "2026-11-30",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3566",
-      "center": [
-        -118.94591838971814,
-        52.304598994
-      ],
-      "blockCount": 22,
-      "totalPlannedHa": 496.6,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (244 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 22,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 5,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 119,
-        "maxStandAge": 244,
-        "maxSiteIndex": 16.5,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 244,
-        "siteIndexMeters": 7.3,
-        "canopyHeightMeters": 23.7,
-        "becZone": "ESSFwc2"
-      }
-    },
-    {
       "fomId": "3564",
       "name": "2026_Q4_TKO_KLFT_TA2370_SprouleCr",
       "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
@@ -3882,8 +3726,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4337.4,
+      "blockCount": 41,
+      "totalPlannedHa": 4311,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11328,6 +11172,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 4,
+      "totalPlannedHa": 17.4,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -57157,6 +57003,30 @@
       }
     },
     {
+      "fomId": "3566",
+      "name": "Adams 2026-08",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3566",
+      "center": [
+        -119.922911114,
+        51.649119917
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "2733",
       "name": "TimberWest Quadra-Quinsam",
       "fspHolder": "TIMBERWEST FOREST CORP.",
@@ -57431,6 +57301,54 @@
       "center": [
         -120.853272603,
         50.49271235
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3569",
+      "name": "K&K-02",
+      "fspHolder": "K&K FORESTRY OPERATIONS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "south-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3569",
+      "center": [
+        -122.458851311,
+        49.272163828
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3579",
+      "name": "Granisle Babine Lake Community Forest Oct 2026 FOM",
+      "fspHolder": "GRANISLE BABINE LAKE COMMUNITY FOREST MANAGEMENT CORP.",
+      "district": "BC Natural Resource District",
+      "regionId": "skeena",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3579",
+      "center": [
+        -126.351346133,
+        54.92930012
       ],
       "riskAssessment": {
         "category": "unassessed",
