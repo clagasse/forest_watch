@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-01T01:12:40.231Z",
+  "generatedAt": "2026-12-02T01:21:47.713Z",
   "source": "fom_api",
   "totalProjects": 2309,
   "openProjectsCount": 65,
@@ -2165,7 +2165,7 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Overlaps a 2025 wildfire area (Fire #V71498) mapped as Medium burn severity after the 2025 forest survey — canopy mortality is likely; check Satellite view for post-fire salvage."
+          "Overlaps a 2025 wildfire area (Fire #V71498) mapped as High burn severity after the 2025 forest survey — canopy mortality is likely; check Satellite view for post-fire salvage."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -2321,7 +2321,7 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Overlaps a 2025 wildfire area (Fire #V71498) mapped as Medium burn severity after the 2025 forest survey — canopy mortality is likely; check Satellite view for post-fire salvage."
+          "Overlaps a 2025 wildfire area (Fire #V71498) mapped as High burn severity after the 2025 forest survey — canopy mortality is likely; check Satellite view for post-fire salvage."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -3726,8 +3726,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 41,
-      "totalPlannedHa": 4311,
+      "blockCount": 42,
+      "totalPlannedHa": 4327.2,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11172,8 +11172,8 @@
         -119.358632603,
         51.660708102
       ],
-      "blockCount": 4,
-      "totalPlannedHa": 17.4,
+      "blockCount": 3,
+      "totalPlannedHa": 111.7,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -48363,30 +48363,6 @@
       }
     },
     {
-      "fomId": "3153",
-      "name": "A97537 CPR05",
-      "fspHolder": "SIMPCW RESOURCES LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3153",
-      "center": [
-        -119.101153629,
-        52.389490191
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2843",
       "name": "TimberWest Quadra-Quinsam",
       "fspHolder": "TIMBERWEST FOREST CORP.",
@@ -55851,16 +55827,16 @@
       }
     },
     {
-      "fomId": "3400",
-      "name": "IL018",
-      "fspHolder": "TLA'AMIN TIMBER PRODUCTS LTD.",
+      "fomId": "3518",
+      "name": "104BC-A93631-2026-1",
+      "fspHolder": "1040806 B.C. LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "south-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3400",
+      "regionId": "omineca",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3518",
       "center": [
-        -124.513481908,
-        49.934563861
+        -124.029725608,
+        55.229148779
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -55875,16 +55851,16 @@
       }
     },
     {
-      "fomId": "3518",
-      "name": "104BC-A93631-2026-1",
-      "fspHolder": "1040806 B.C. LTD.",
+      "fomId": "3400",
+      "name": "IL018",
+      "fspHolder": "TLA'AMIN TIMBER PRODUCTS LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "omineca",
+      "regionId": "south-coast",
       "workflowState": "Finalized",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3518",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3400",
       "center": [
-        -124.029725608,
-        55.229148779
+        -124.513831506,
+        49.935103977
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -55995,30 +55971,6 @@
       }
     },
     {
-      "fomId": "2779",
-      "name": "TA1061",
-      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
-      "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2779",
-      "center": [
-        -120.273931957,
-        49.863498808
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3530",
       "name": "SFP-SNRC-2026-1",
       "fspHolder": "SEKANI FOREST PRODUCTS LTD.",
@@ -56053,6 +56005,30 @@
       "center": [
         -122.708933274,
         52.909467973
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "2779",
+      "name": "TA1061",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2779",
+      "center": [
+        -120.273931957,
+        49.863498808
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57272,11 +57248,35 @@
       "fspHolder": "TLA'AMIN TIMBER PRODUCTS LTD.",
       "district": "BC Natural Resource District",
       "regionId": "south-coast",
-      "workflowState": "Commenting Closed",
+      "workflowState": "Finalized",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3499",
       "center": [
         -124.513974034,
         49.935380163
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3153",
+      "name": "A97537 CPR05",
+      "fspHolder": "SIMPCW RESOURCES LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3153",
+      "center": [
+        -119.100831918,
+        52.389531718
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57296,7 +57296,7 @@
       "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
+      "workflowState": "Finalized",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3567",
       "center": [
         -120.853272603,
