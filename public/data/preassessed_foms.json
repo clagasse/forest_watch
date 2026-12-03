@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-02T01:21:47.713Z",
+  "generatedAt": "2026-12-03T06:22:39.937Z",
   "source": "fom_api",
-  "totalProjects": 2309,
-  "openProjectsCount": 65,
-  "assessedProjectsCount": 63,
+  "totalProjects": 2313,
+  "openProjectsCount": 69,
+  "assessedProjectsCount": 67,
   "projects": [
     {
       "fomId": "3587",
@@ -84,8 +84,11 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
+        "isPartialAssessment": true,
+        "wildfireQualified": false,
+        "failedLayers": [
+          "Protected Wildlife Habitat"
+        ]
       },
       "projectScreening": {
         "totalBlocks": 4,
@@ -1317,6 +1320,111 @@
       }
     },
     {
+      "fomId": "3658",
+      "name": "West Fraser Mills Ltd.",
+      "fspHolder": "WEST FRASER MILLS LTD.",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-02",
+      "commentCloseDate": "2027-01-01",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3658",
+      "center": [
+        -122.06200759343557,
+        53.1348347207241
+      ],
+      "blockCount": 35,
+      "totalPlannedHa": 1374.6,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth).",
+          "Targets fertile, high-productivity old growth (207 yrs old in Sub-Boreal Spruce; growing productivity 20.4 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 35,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 2,
+          "low": 1,
+          "unassessed": 1
+        },
+        "minStandAge": 45,
+        "maxStandAge": 228,
+        "maxSiteIndex": 20.4,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 207,
+        "siteIndexMeters": 20.4,
+        "canopyHeightMeters": 38.9,
+        "becZone": "SBSwk1"
+      }
+    },
+    {
+      "fomId": "3670",
+      "name": "KLAH022",
+      "fspHolder": "KLAHOOSE FORESTRY LIMITED PARTNERSHIP",
+      "district": "South Coast Region",
+      "regionId": "south-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-02",
+      "commentCloseDate": "2027-01-01",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3670",
+      "center": [
+        -124.46153709382845,
+        50.58110785854858
+      ],
+      "blockCount": 27,
+      "totalPlannedHa": 123.8,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 27,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 3,
+          "moderate": 0,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 70,
+        "maxStandAge": 319,
+        "maxSiteIndex": 23.9,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 235,
+        "siteIndexMeters": 14.8,
+        "canopyHeightMeters": 34.3,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
       "fomId": "3565",
       "name": "2026-Q4-TKO_KLFT_TA3129_WYahk",
       "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
@@ -1884,6 +1992,58 @@
         "siteIndexMeters": 14,
         "canopyHeightMeters": 32.5,
         "becZone": "ICHmc2"
+      }
+    },
+    {
+      "fomId": "3665",
+      "name": "Gwa’Nak Resources Ltd. Nugent & Seymour Inlet Heli",
+      "fspHolder": "GWA'NAK RESOURCES LTD.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-02",
+      "commentCloseDate": "2027-01-01",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3665",
+      "center": [
+        -127.24668890229381,
+        51.081759871
+      ],
+      "blockCount": 36,
+      "totalPlannedHa": 72.1,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (361 yrs old; growing productivity 14.5 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 36,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 4,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 286,
+        "maxStandAge": 386,
+        "maxSiteIndex": 15.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 361,
+        "siteIndexMeters": 14.5,
+        "canopyHeightMeters": 31,
+        "becZone": "CWHvh1"
       }
     },
     {
@@ -2977,6 +3137,58 @@
       }
     },
     {
+      "fomId": "3656",
+      "name": "CISAA Forestry LLP",
+      "fspHolder": "CISAA FORESTRY LLP",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-02",
+      "commentCloseDate": "2027-01-01",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3656",
+      "center": [
+        -124.77813910325352,
+        49.11091134344922
+      ],
+      "blockCount": 16,
+      "totalPlannedHa": 10.8,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Overlaps a 2025 wildfire area (Fire #V71498) mapped as Medium burn severity after the 2025 forest survey — canopy mortality is likely; check Satellite view for post-fire salvage."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": true
+      },
+      "projectScreening": {
+        "totalBlocks": 16,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 5,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 14,
+        "maxStandAge": 14,
+        "maxSiteIndex": 33,
+        "anyWildfireOverlap": true,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 14,
+        "siteIndexMeters": 33,
+        "canopyHeightMeters": 5.8,
+        "becZone": "CWHxm2"
+      }
+    },
+    {
       "fomId": "3473",
       "name": "Qala:yit Community Forest",
       "fspHolder": "QALA:YIT FORESTRY LIMITED PARTNERSHIP",
@@ -3726,8 +3938,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 42,
-      "totalPlannedHa": 4327.2,
+      "blockCount": 45,
+      "totalPlannedHa": 4357.8,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11172,8 +11384,6 @@
         -119.358632603,
         51.660708102
       ],
-      "blockCount": 3,
-      "totalPlannedHa": 111.7,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -35987,8 +36197,8 @@
       "workflowState": "Commenting Closed",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3505",
       "center": [
-        -122.39854715,
-        52.994739053
+        -122.41278211,
+        52.995535729
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -44235,30 +44445,6 @@
       }
     },
     {
-      "fomId": "3517",
-      "name": "Dean Channel",
-      "fspHolder": "NUXALK FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3517",
-      "center": [
-        -127.134133511,
-        52.585047122
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3325",
       "name": "2026-FM-07F",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -44485,6 +44671,30 @@
       "center": [
         -124.590440375,
         49.298909956
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3517",
+      "name": "Dean Channel",
+      "fspHolder": "NUXALK FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3517",
+      "center": [
+        -127.134133511,
+        52.585047122
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -52563,30 +52773,6 @@
       }
     },
     {
-      "fomId": "3208",
-      "name": "TA1615",
-      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
-      "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3208",
-      "center": [
-        -119.725244046,
-        51.342797844
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2776",
       "name": "A92675",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -55443,6 +55629,30 @@
       }
     },
     {
+      "fomId": "3541",
+      "name": "GF A18969 CP 549 Williamson - MP",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3541",
+      "center": [
+        -118.843373093,
+        49.280445089
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3316",
       "name": "2026-FM-07Y",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -55669,30 +55879,6 @@
       "center": [
         -125.303137045,
         50.206221741
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3541",
-      "name": "GF A18969 CP 549 Williamson - MP",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3541",
-      "center": [
-        -118.840509226,
-        49.282238331
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -56955,16 +57141,16 @@
       }
     },
     {
-      "fomId": "3540",
-      "name": "Canfor Kootenay Division October 27th FOM",
-      "fspHolder": "CANADIAN FOREST PRODUCTS LTD.",
+      "fomId": "3566",
+      "name": "Adams 2026-08",
+      "fspHolder": "INTERFOR CORPORATION",
       "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
+      "regionId": "thompson-okanagan",
       "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3540",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3566",
       "center": [
-        -115.904814918,
-        49.728230333
+        -119.922911114,
+        51.649119917
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -56979,16 +57165,16 @@
       }
     },
     {
-      "fomId": "3566",
-      "name": "Adams 2026-08",
-      "fspHolder": "INTERFOR CORPORATION",
+      "fomId": "3540",
+      "name": "Canfor Kootenay Division October 27th FOM",
+      "fspHolder": "CANADIAN FOREST PRODUCTS LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3566",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3540",
       "center": [
-        -119.922911114,
-        51.649119917
+        -115.9287099,
+        49.694007241
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57315,16 +57501,16 @@
       }
     },
     {
-      "fomId": "3569",
-      "name": "K&K-02",
-      "fspHolder": "K&K FORESTRY OPERATIONS LTD.",
+      "fomId": "3579",
+      "name": "Granisle Babine Lake Community Forest Oct 2026 FOM",
+      "fspHolder": "GRANISLE BABINE LAKE COMMUNITY FOREST MANAGEMENT CORP.",
       "district": "BC Natural Resource District",
-      "regionId": "south-coast",
+      "regionId": "skeena",
       "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3569",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3579",
       "center": [
-        -122.458851311,
-        49.272163828
+        -126.351346133,
+        54.92930012
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57339,16 +57525,40 @@
       }
     },
     {
-      "fomId": "3579",
-      "name": "Granisle Babine Lake Community Forest Oct 2026 FOM",
-      "fspHolder": "GRANISLE BABINE LAKE COMMUNITY FOREST MANAGEMENT CORP.",
+      "fomId": "3569",
+      "name": "K&K-02",
+      "fspHolder": "K&K FORESTRY OPERATIONS LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "skeena",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3579",
+      "regionId": "south-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3569",
       "center": [
-        -126.351346133,
-        54.92930012
+        -122.459633206,
+        49.271747655
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3208",
+      "name": "TA1615",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3208",
+      "center": [
+        -119.725244046,
+        51.342797844
       ],
       "riskAssessment": {
         "category": "unassessed",
