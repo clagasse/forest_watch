@@ -1,429 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-04T07:33:46.930Z",
+  "generatedAt": "2026-12-04T20:22:59.147Z",
   "source": "fom_api",
-  "totalProjects": 2317,
-  "openProjectsCount": 73,
-  "assessedProjectsCount": 71,
+  "totalProjects": 2338,
+  "openProjectsCount": 82,
+  "assessedProjectsCount": 78,
   "projects": [
-    {
-      "fomId": "3587",
-      "name": "2026-Q4-TKO-BDFT-TA2508-Goatskin-Arthurs",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3587",
-      "center": [
-        -118.66656913110585,
-        49.71106649765933
-      ],
-      "blockCount": 7,
-      "totalPlannedHa": 100.5,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 7,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 5,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 87,
-        "maxStandAge": 147,
-        "maxSiteIndex": 23.5,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 147,
-        "siteIndexMeters": 20.5,
-        "canopyHeightMeters": 29.6,
-        "becZone": "ICHmw5"
-      }
-    },
-    {
-      "fomId": "3592",
-      "name": "2026-Q4-TKO-BDFT-TA2888-Stewartson",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3592",
-      "center": [
-        -118.87203238231429,
-        49.470818721928914
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 60.2,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Targets fertile, high-productivity old growth (167 yrs old in Interior Douglas-fir; growing productivity 16.4 m, unusually high for this ecosystem (≥16 m))."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 0,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 96,
-        "maxStandAge": 167,
-        "maxSiteIndex": 21.3,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 167,
-        "siteIndexMeters": 16.4,
-        "canopyHeightMeters": 30.5,
-        "becZone": "IDFdm1"
-      }
-    },
-    {
-      "fomId": "3588",
-      "name": "2026-Q4-TKO-BDFT-TA2628-CameronCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3588",
-      "center": [
-        -118.36373415549114,
-        49.21512738312705
-      ],
-      "blockCount": 5,
-      "totalPlannedHa": 61,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 5,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 5,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 84,
-        "maxStandAge": 132,
-        "maxSiteIndex": 22.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 132,
-        "siteIndexMeters": 19.8,
-        "canopyHeightMeters": 28.1,
-        "becZone": "ICHmk1"
-      }
-    },
-    {
-      "fomId": "3586",
-      "name": "2026-Q4-TKO_BDFT-TA1600-PaturagesCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3586",
-      "center": [
-        -118.74515028283653,
-        49.447940112
-      ],
-      "blockCount": 5,
-      "totalPlannedHa": 162.7,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 5,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 5,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 78,
-        "maxStandAge": 105,
-        "maxSiteIndex": 16.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 105,
-        "siteIndexMeters": 13.6,
-        "canopyHeightMeters": 21.4,
-        "becZone": "ESSFdc1"
-      }
-    },
-    {
-      "fomId": "3590",
-      "name": "2026-Q4-TKO-BDFT-TA2664-LittleCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3590",
-      "center": [
-        -118.60601461180536,
-        49.425734264361516
-      ],
-      "blockCount": 2,
-      "totalPlannedHa": 87.7,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear).",
-          "Targets fertile, high-productivity old growth (193 yrs old in Subalpine Spruce–Fir; growing productivity 15 m, unusually high for this ecosystem (≥15 m))."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 2,
-        "sampledBlocks": 2,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 144,
-        "maxStandAge": 193,
-        "maxSiteIndex": 15,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 193,
-        "siteIndexMeters": 15,
-        "canopyHeightMeters": 37.5,
-        "becZone": "ESSFmh"
-      }
-    },
-    {
-      "fomId": "3585",
-      "name": "2026-Q4-TKO-BDFT-A94296-Nevertouch",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3585",
-      "center": [
-        -118.76532893460616,
-        49.724881831712025
-      ],
-      "blockCount": 8,
-      "totalPlannedHa": 208.6,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 8,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 5,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 24,
-        "maxStandAge": 114,
-        "maxSiteIndex": 26,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 114,
-        "siteIndexMeters": 19.9,
-        "canopyHeightMeters": 27.2,
-        "becZone": "MSdm1"
-      }
-    },
-    {
-      "fomId": "3589",
-      "name": "2026-Q4-TKO-BDFT-TA2663-GableCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3589",
-      "center": [
-        -118.53460124026621,
-        49.37623055565842
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 80.9,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 4,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 75,
-        "maxStandAge": 198,
-        "maxSiteIndex": 22.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 198,
-        "siteIndexMeters": 17.5,
-        "canopyHeightMeters": 35.6,
-        "becZone": "ICHdw1"
-      }
-    },
-    {
-      "fomId": "3591",
-      "name": "2026-Q4-TKO-BDFT-TA2740-Traverse",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3591",
-      "center": [
-        -118.59177018043722,
-        49.54448528650682
-      ],
-      "blockCount": 3,
-      "totalPlannedHa": 54.2,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 3,
-        "sampledBlocks": 3,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 3,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 48,
-        "maxStandAge": 129,
-        "maxSiteIndex": 27.5,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 129,
-        "siteIndexMeters": 15.2,
-        "canopyHeightMeters": 29.3,
-        "becZone": "ESSFmh"
-      }
-    },
     {
       "fomId": "3568",
       "name": "CFX-2026-05",
@@ -1422,27 +1005,129 @@
       }
     },
     {
-      "fomId": "3565",
-      "name": "2026-Q4-TKO_KLFT_TA3129_WYahk",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
+      "fomId": "3657",
+      "name": "A98546 - Planned Harvest - Hat Lake",
+      "fspHolder": "TANIZUL TIMBER LTD.",
+      "district": "Omineca Region",
+      "regionId": "omineca",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3565",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-03",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3657",
       "center": [
-        -115.82243219503266,
-        49.018001864036336
+        -124.56033702197406,
+        54.89109688863249
       ],
-      "blockCount": 1,
-      "totalPlannedHa": 53.1,
+      "blockCount": 4,
+      "totalPlannedHa": 91.7,
       "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
         "reasons": [
-          "Overlaps a legally protected winter wildlife range (M-ALAM · UWR u-4-001)."
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 121,
+        "maxStandAge": 161,
+        "maxSiteIndex": 13,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 161,
+        "siteIndexMeters": 13,
+        "canopyHeightMeters": 28.1,
+        "becZone": "SBSmk1"
+      }
+    },
+    {
+      "fomId": "3646",
+      "name": "TA0060",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3646",
+      "center": [
+        -119.71049843608863,
+        51.31294413356448
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 134.4,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 149,
+        "maxStandAge": 159,
+        "maxSiteIndex": 20.1,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 159,
+        "siteIndexMeters": 20.1,
+        "canopyHeightMeters": 36.4,
+        "becZone": "ICHdw3"
+      }
+    },
+    {
+      "fomId": "3647",
+      "name": "TA2682",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3647",
+      "center": [
+        -120.285382016,
+        50.937500321
+      ],
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets fertile, high-productivity old growth (144 yrs old in Interior Douglas-fir; growing productivity 16.8 m, unusually high for this ecosystem (≥16 m))."
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
@@ -1452,129 +1137,389 @@
       "projectScreening": {
         "totalBlocks": 1,
         "sampledBlocks": 1,
-        "highestRiskCategory": "high",
+        "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 0,
-          "high": 1,
+          "very_high": 1,
+          "high": 0,
           "moderate": 0,
           "low": 0,
           "unassessed": 0
         },
-        "minStandAge": 40,
-        "maxStandAge": 40,
+        "minStandAge": 144,
+        "maxStandAge": 144,
+        "maxSiteIndex": 16.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 144,
+        "siteIndexMeters": 16.8,
+        "canopyHeightMeters": 29.4,
+        "becZone": "IDFdk2"
+      }
+    },
+    {
+      "fomId": "3662",
+      "name": "TA2989",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3662",
+      "center": [
+        -120.71906884542751,
+        51.603484284696655
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 61.2,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets fertile, high-productivity old growth (145 yrs old in Sub-Boreal Spruce; growing productivity 17.3 m, unusually high for this ecosystem (≥16 m))."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 135,
+        "maxStandAge": 145,
+        "maxSiteIndex": 17.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 145,
+        "siteIndexMeters": 17.3,
+        "canopyHeightMeters": 31.6,
+        "becZone": "SBSdw1"
+      }
+    },
+    {
+      "fomId": "3671",
+      "name": "TA1707",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3671",
+      "center": [
+        -121.13918005005903,
+        51.87977973954654
+      ],
+      "blockCount": 6,
+      "totalPlannedHa": 107.9,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets fertile, high-productivity old growth (145 yrs old in Sub-Boreal Spruce; growing productivity 24.2 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 6,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 103,
+        "maxStandAge": 145,
+        "maxSiteIndex": 24.2,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 145,
+        "siteIndexMeters": 24.2,
+        "canopyHeightMeters": 41.9,
+        "becZone": "SBSdw1"
+      }
+    },
+    {
+      "fomId": "3672",
+      "name": "TA3170",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3672",
+      "center": [
+        -121.13671931085752,
+        51.88284588983926
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 67.4,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets fertile, high-productivity old growth (145 yrs old in Sub-Boreal Spruce; growing productivity 24.2 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 105,
+        "maxStandAge": 145,
+        "maxSiteIndex": 24.2,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 145,
+        "siteIndexMeters": 24.2,
+        "canopyHeightMeters": 41.9,
+        "becZone": "SBSdw1"
+      }
+    },
+    {
+      "fomId": "3641",
+      "name": "TA2889",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3641",
+      "center": [
+        -120.83658308443064,
+        49.30621506102257
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 134.7,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets an ancient forest stand (260 yrs old in Subalpine Spruce–Fir)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 2,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 93,
+        "maxStandAge": 260,
+        "maxSiteIndex": 19.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 260,
+        "siteIndexMeters": 10,
+        "canopyHeightMeters": 32.5,
+        "becZone": "ESSFdc2"
+      }
+    },
+    {
+      "fomId": "3639",
+      "name": "TA2081",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3639",
+      "center": [
+        -120.48406075714317,
+        49.754370698121676
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 28.8,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets fertile, high-productivity old growth (150 yrs old in Interior Douglas-fir; growing productivity 18 m, unusually high for this ecosystem (≥16 m))."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 150,
+        "maxStandAge": 150,
         "maxSiteIndex": 18,
         "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
+        "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 40,
+        "standAgeYears": 150,
         "siteIndexMeters": 18,
-        "canopyHeightMeters": 14,
-        "becZone": "ICHdm"
+        "canopyHeightMeters": 32,
+        "becZone": "IDFdk2"
       }
     },
     {
-      "fomId": "3583",
-      "name": "2026-Q4-TKO-EKFT-TA2859-Elkford",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
+      "fomId": "3640",
+      "name": "TA3109",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3583",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3640",
       "center": [
-        -114.94568813036918,
-        50.04157594980882
+        -120.26206811916374,
+        49.830606273262
       ],
-      "blockCount": 6,
-      "totalPlannedHa": 98.9,
+      "blockCount": 1,
+      "totalPlannedHa": 42.1,
       "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
         "reasons": [
-          "Overlaps a legally protected winter wildlife range (M-ORAM · UWR u-4-002)."
+          "Targets fertile, high-productivity old growth (150 yrs old in Montane Spruce; growing productivity 16.7 m, unusually high for this ecosystem (≥16 m))."
         ],
-        "assessmentScope": "multi_block_screening",
+        "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
         "isPartialAssessment": false,
         "wildfireQualified": false
       },
       "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 0,
-          "high": 4,
-          "moderate": 1,
+          "very_high": 1,
+          "high": 0,
+          "moderate": 0,
           "low": 0,
           "unassessed": 0
         },
-        "minStandAge": 89,
-        "maxStandAge": 119,
-        "maxSiteIndex": 18.5,
+        "minStandAge": 150,
+        "maxStandAge": 150,
+        "maxSiteIndex": 16.7,
         "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
+        "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 119,
-        "siteIndexMeters": 14.6,
-        "canopyHeightMeters": 25.4,
-        "becZone": "MSdk"
+        "standAgeYears": 150,
+        "siteIndexMeters": 16.7,
+        "canopyHeightMeters": 25.5,
+        "becZone": "MSdm2"
       }
     },
     {
-      "fomId": "3584",
-      "name": "2026-Q4-TKO_EKFT_TA2879-BoothCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
+      "fomId": "3652",
+      "name": "TA3179",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3584",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3652",
       "center": [
-        -115.86422912689021,
-        49.532798775
+        -120.29996297720812,
+        50.92952826746537
       ],
-      "blockCount": 6,
-      "totalPlannedHa": 288.6,
+      "blockCount": 1,
+      "totalPlannedHa": 19.9,
       "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
         "reasons": [
-          "Overlaps a legally protected winter wildlife range (M-ALAM · UWR u-4-006)."
+          "Targets fertile, high-productivity old growth (154 yrs old in Interior Douglas-fir; growing productivity 16.9 m, unusually high for this ecosystem (≥16 m))."
         ],
-        "assessmentScope": "multi_block_screening",
+        "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
         "isPartialAssessment": false,
         "wildfireQualified": false
       },
       "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 0,
-          "high": 4,
-          "moderate": 1,
+          "very_high": 1,
+          "high": 0,
+          "moderate": 0,
           "low": 0,
           "unassessed": 0
         },
-        "minStandAge": 89,
-        "maxStandAge": 119,
-        "maxSiteIndex": 20.8,
+        "minStandAge": 154,
+        "maxStandAge": 154,
+        "maxSiteIndex": 16.9,
         "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
+        "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 119,
-        "siteIndexMeters": 16.3,
-        "canopyHeightMeters": 26,
-        "becZone": "MSdw"
+        "standAgeYears": 154,
+        "siteIndexMeters": 16.9,
+        "canopyHeightMeters": 30.3,
+        "becZone": "IDFxh2"
       }
     },
     {
@@ -2044,27 +1989,133 @@
       }
     },
     {
-      "fomId": "3564",
-      "name": "2026_Q4_TKO_KLFT_TA2370_SprouleCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
+      "fomId": "3638",
+      "name": "TA2891",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-04",
-      "commentCloseDate": "2026-12-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3564",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3638",
       "center": [
-        -117.4766158550886,
-        49.55297370347382
+        -120.3314580391379,
+        50.297871363
+      ],
+      "blockCount": 6,
+      "totalPlannedHa": 166.9,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Overlaps a legally protected winter wildlife range (M-ODHE · UWR u-3-003).",
+          "Targets old growth (160 yrs) in a heavily depleted low-elevation subzone (IDFxh2; landscape rarity benchmark, Price et al. 2009, 2021).",
+          "Targets moderate-productivity old growth (160 yrs old; growing productivity 12.4 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 6,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 3,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 100,
+        "maxStandAge": 160,
+        "maxSiteIndex": 16.2,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 160,
+        "siteIndexMeters": 12.4,
+        "canopyHeightMeters": 22.6,
+        "becZone": "IDFxh2"
+      }
+    },
+    {
+      "fomId": "3608",
+      "name": "TA3246",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3608",
+      "center": [
+        -121.7303587069404,
+        51.24082225600293
+      ],
+      "blockCount": 13,
+      "totalPlannedHa": 446.7,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (203 yrs old; growing productivity 13.3 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 13,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 2,
+          "moderate": 0,
+          "low": 2,
+          "unassessed": 1
+        },
+        "minStandAge": 25,
+        "maxStandAge": 203,
+        "maxSiteIndex": 13.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 203,
+        "siteIndexMeters": 13.3,
+        "canopyHeightMeters": 26.6,
+        "becZone": "IDFdk3"
+      }
+    },
+    {
+      "fomId": "3661",
+      "name": "TA1256",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3661",
+      "center": [
+        -121.51527454092363,
+        51.67847199720348
       ],
       "blockCount": 3,
-      "totalPlannedHa": 71.4,
+      "totalPlannedHa": 200.6,
       "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
         "reasons": [
-          "Targets a mature forest (89 yrs old)."
+          "Targets moderate-productivity old growth (205 yrs old; growing productivity 12.2 m)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -2074,25 +2125,25 @@
       "projectScreening": {
         "totalBlocks": 3,
         "sampledBlocks": 3,
-        "highestRiskCategory": "moderate",
+        "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 0,
+          "high": 1,
           "moderate": 2,
-          "low": 1,
+          "low": 0,
           "unassessed": 0
         },
-        "minStandAge": 69,
-        "maxStandAge": 89,
-        "maxSiteIndex": 21.7,
+        "minStandAge": 115,
+        "maxStandAge": 205,
+        "maxSiteIndex": 17.5,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 89,
-        "siteIndexMeters": 21.7,
-        "canopyHeightMeters": 29.4,
-        "becZone": "ICHmw4"
+        "standAgeYears": 205,
+        "siteIndexMeters": 12.2,
+        "canopyHeightMeters": 24.6,
+        "becZone": "IDFdk3"
       }
     },
     {
@@ -3392,6 +3443,318 @@
       }
     },
     {
+      "fomId": "3644",
+      "name": "A95241",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3644",
+      "center": [
+        -119.94772689928604,
+        51.095252328164065
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 17.7,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (104 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 104,
+        "maxStandAge": 104,
+        "maxSiteIndex": 17,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 104,
+        "siteIndexMeters": 17,
+        "canopyHeightMeters": 25.2,
+        "becZone": "IDFmw2"
+      }
+    },
+    {
+      "fomId": "3648",
+      "name": "TA2543",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3648",
+      "center": [
+        -119.5201223101723,
+        51.748710652
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 35.3,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (134 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 2
+        },
+        "minStandAge": 114,
+        "maxStandAge": 134,
+        "maxSiteIndex": 19.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 134,
+        "siteIndexMeters": 18.3,
+        "canopyHeightMeters": 33.9,
+        "becZone": "ICHdw3"
+      }
+    },
+    {
+      "fomId": "3649",
+      "name": "TA2548",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3649",
+      "center": [
+        -120.1365663677332,
+        51.87550419319448
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 72.3,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (144 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 124,
+        "maxStandAge": 144,
+        "maxSiteIndex": 19.6,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 144,
+        "siteIndexMeters": 16.5,
+        "canopyHeightMeters": 30.7,
+        "becZone": "ICHmw3"
+      }
+    },
+    {
+      "fomId": "3650",
+      "name": "TA1876",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3650",
+      "center": [
+        -119.19406574122398,
+        52.16953124186293
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 135.5,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (239 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 54,
+        "maxStandAge": 239,
+        "maxSiteIndex": 18,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 239,
+        "siteIndexMeters": 9.7,
+        "canopyHeightMeters": 30.9,
+        "becZone": "ESSFwc2"
+      }
+    },
+    {
+      "fomId": "3651",
+      "name": "TA2641",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3651",
+      "center": [
+        -120.09921406350225,
+        51.696890907512746
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 102.7,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (178 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 108,
+        "maxStandAge": 178,
+        "maxSiteIndex": 16.5,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 178,
+        "siteIndexMeters": 14.3,
+        "canopyHeightMeters": 29.2,
+        "becZone": "ICHmw3"
+      }
+    },
+    {
+      "fomId": "3653",
+      "name": "TA3252",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3653",
+      "center": [
+        -120.47003001805753,
+        51.52387331886283
+      ],
+      "blockCount": 9,
+      "totalPlannedHa": 84.2,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (125 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 9,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 2
+        },
+        "minStandAge": 89,
+        "maxStandAge": 125,
+        "maxSiteIndex": 20.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 125,
+        "siteIndexMeters": 14.7,
+        "canopyHeightMeters": 27.9,
+        "becZone": "ESSFdc3"
+      }
+    },
+    {
       "fomId": "3473",
       "name": "Qala:yit Community Forest",
       "fspHolder": "QALA:YIT FORESTRY LIMITED PARTNERSHIP",
@@ -3798,6 +4161,106 @@
       }
     },
     {
+      "fomId": "3673",
+      "name": "TA1615 - Road",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3673",
+      "center": [
+        -119.71563596,
+        51.348058647
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "unassessed",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": null,
+        "maxStandAge": null,
+        "maxSiteIndex": null,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": null,
+        "siteIndexMeters": null,
+        "canopyHeightMeters": null,
+        "becZone": null
+      }
+    },
+    {
+      "fomId": "3642",
+      "name": "TA3234",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3642",
+      "center": [
+        -120.26797884363334,
+        49.85540815127381
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 15.3,
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "unassessed",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": null,
+        "maxStandAge": null,
+        "maxSiteIndex": null,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": null,
+        "siteIndexMeters": null,
+        "canopyHeightMeters": null,
+        "becZone": null
+      }
+    },
+    {
       "fomId": "1036",
       "name": "Timber Sale Licence (TSL) TA2047",
       "fspHolder": "TIMBER SALES MANAGER CHINOOK",
@@ -4142,7 +4605,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4483.9,
+      "totalPlannedHa": 4331.6,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -51416,6 +51879,30 @@
       }
     },
     {
+      "fomId": "3564",
+      "name": "2026_Q4_TKO_KLFT_TA2370_SprouleCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3564",
+      "center": [
+        -117.442207063,
+        49.544746348
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3244",
       "name": "Adams 2026-04",
       "fspHolder": "INTERFOR CORPORATION",
@@ -52976,6 +53463,30 @@
       }
     },
     {
+      "fomId": "3584",
+      "name": "2026-Q4-TKO_EKFT_TA2879-BoothCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3584",
+      "center": [
+        -115.878380768,
+        49.536371135
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "2776",
       "name": "A92675",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -54032,6 +54543,30 @@
       }
     },
     {
+      "fomId": "3496",
+      "name": "OIB 10",
+      "fspHolder": "NK'MIP FORESTRY LLP",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3496",
+      "center": [
+        -119.085498208,
+        49.198264031
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "2960",
       "name": " TimberWest Heber",
       "fspHolder": "TIMBERWEST FOREST CORP.",
@@ -54138,30 +54673,6 @@
       "center": [
         -117.406835743,
         50.079837741
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3496",
-      "name": "OIB 10",
-      "fspHolder": "NK'MIP FORESTRY LLP",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3496",
-      "center": [
-        -119.085498208,
-        49.198264031
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -54546,6 +55057,30 @@
       "center": [
         -125.239084538,
         50.299555381
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3586",
+      "name": "2026-Q4-TKO_BDFT-TA1600-PaturagesCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3586",
+      "center": [
+        -118.735928402,
+        49.440792614
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -55376,6 +55911,30 @@
       }
     },
     {
+      "fomId": "3587",
+      "name": "2026-Q4-TKO-BDFT-TA2508-Goatskin-Arthurs",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3587",
+      "center": [
+        -118.662932296,
+        49.703362842
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "2930",
       "name": "Wells Barkerville Community Forest",
       "fspHolder": "WELLS-BARKERVILLE COMMUNITY FOREST LTD.",
@@ -55698,6 +56257,30 @@
       "center": [
         -119.505718085,
         51.486844821
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3588",
+      "name": "2026-Q4-TKO-BDFT-TA2628-CameronCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3588",
+      "center": [
+        -118.368577613,
+        49.214966855
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -56216,6 +56799,54 @@
       }
     },
     {
+      "fomId": "3589",
+      "name": "2026-Q4-TKO-BDFT-TA2663-GableCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3589",
+      "center": [
+        -118.52724156,
+        49.377323622
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3590",
+      "name": "2026-Q4-TKO-BDFT-TA2664-LittleCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3590",
+      "center": [
+        -118.595169474,
+        49.419352305
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3518",
       "name": "104BC-A93631-2026-1",
       "fspHolder": "1040806 B.C. LTD.",
@@ -56600,6 +57231,30 @@
       }
     },
     {
+      "fomId": "3591",
+      "name": "2026-Q4-TKO-BDFT-TA2740-Traverse",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3591",
+      "center": [
+        -118.594432952,
+        49.533511383
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3497",
       "name": "CFP - 2026_04_02 FOM submission",
       "fspHolder": "CANOE FOREST PRODUCTS LTD.",
@@ -56960,6 +57615,30 @@
       }
     },
     {
+      "fomId": "3565",
+      "name": "2026-Q4-TKO_KLFT_TA3129_WYahk",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3565",
+      "center": [
+        -115.821524632,
+        49.017822391
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3364",
       "name": "2026-TKO-Q3-EKFT-A95527-Bugaboo",
       "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
@@ -57018,6 +57697,54 @@
       "center": [
         -121.299284235,
         52.654798735
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3326",
+      "name": "2026 Harvest Plan",
+      "fspHolder": "FNFN/NRRM COMMUNITY FOREST GENERAL PARTNER CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "northeast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3326",
+      "center": [
+        -122.857349805,
+        58.939314439
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3585",
+      "name": "2026-Q4-TKO-BDFT-A94296-Nevertouch",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3585",
+      "center": [
+        -118.780684393,
+        49.734525163
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57104,16 +57831,16 @@
       }
     },
     {
-      "fomId": "3326",
-      "name": "2026 Harvest Plan",
-      "fspHolder": "FNFN/NRRM COMMUNITY FOREST GENERAL PARTNER CORPORATION",
+      "fomId": "3484",
+      "name": "Pacheedaht Forestry Limited",
+      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
       "district": "BC Natural Resource District",
-      "regionId": "northeast",
+      "regionId": "west-coast",
       "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3326",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3484",
       "center": [
-        -122.857349805,
-        58.939314439
+        -124.52222937,
+        48.709642661
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57128,16 +57855,16 @@
       }
     },
     {
-      "fomId": "3484",
-      "name": "Pacheedaht Forestry Limited",
-      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
+      "fomId": "3566",
+      "name": "Adams 2026-08",
+      "fspHolder": "INTERFOR CORPORATION",
       "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3484",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3566",
       "center": [
-        -124.52222937,
-        48.709642661
+        -119.96647104,
+        51.687174932
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57186,6 +57913,30 @@
       "center": [
         -126.449750265,
         54.36691289
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3583",
+      "name": "2026-Q4-TKO-EKFT-TA2859-Elkford",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3583",
+      "center": [
+        -114.937582903,
+        50.034933089
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57330,30 +58081,6 @@
       "center": [
         -120.119503405,
         50.283919706
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3566",
-      "name": "Adams 2026-08",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3566",
-      "center": [
-        -119.922911114,
-        51.649119917
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57522,6 +58249,30 @@
       "center": [
         -126.021425027,
         49.780279456
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3592",
+      "name": "2026-Q4-TKO-BDFT-TA2888-Stewartson",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3592",
+      "center": [
+        -118.880761952,
+        49.469245679
       ],
       "riskAssessment": {
         "category": "unassessed",
