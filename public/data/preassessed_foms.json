@@ -1,276 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-05T06:16:23.131Z",
+  "generatedAt": "2026-12-05T19:55:42.220Z",
   "source": "fom_api",
   "totalProjects": 2338,
-  "openProjectsCount": 82,
-  "assessedProjectsCount": 78,
+  "openProjectsCount": 73,
+  "assessedProjectsCount": 69,
   "projects": [
-    {
-      "fomId": "3568",
-      "name": "CFX-2026-05",
-      "fspHolder": "CONIFEX MACKENZIE FOREST PRODUCTS INC.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3568",
-      "center": [
-        -123.51613330769315,
-        55.315134994960665
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 135.4,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth).",
-          "Targets an ancient forest stand (303 yrs old in Subalpine Spruce–Fir)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 0,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 179,
-        "maxStandAge": 303,
-        "maxSiteIndex": 9.7,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 303,
-        "siteIndexMeters": 5,
-        "canopyHeightMeters": 24.5,
-        "becZone": "ESSFmv3"
-      }
-    },
-    {
-      "fomId": "3599",
-      "name": "2026CHM1",
-      "fspHolder": "KCFN FORESTRY VENTURES LIMITED PARTNERSHIP",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3599",
-      "center": [
-        -127.23392313244995,
-        50.17325123130216
-      ],
-      "blockCount": 43,
-      "totalPlannedHa": 141.1,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Ancient Forest).",
-          "Targets an ancient forest stand (408 yrs old in Coastal Western Hemlock)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 43,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 0,
-          "moderate": 0,
-          "low": 2,
-          "unassessed": 1
-        },
-        "minStandAge": 77,
-        "maxStandAge": 408,
-        "maxSiteIndex": 24.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 408,
-        "siteIndexMeters": 15.8,
-        "canopyHeightMeters": 42.2,
-        "becZone": "CWHvm1"
-      }
-    },
-    {
-      "fomId": "3580",
-      "name": "Pacheedaht Forestry Limited",
-      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3580",
-      "center": [
-        -124.599347818742,
-        48.63711194260162
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 16.5,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 2,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 263,
-        "maxStandAge": 273,
-        "maxSiteIndex": 19.5,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 273,
-        "siteIndexMeters": 19.5,
-        "canopyHeightMeters": 45.2,
-        "becZone": "CWHvm1"
-      }
-    },
-    {
-      "fomId": "3571",
-      "name": "K1D_2026(1)",
-      "fspHolder": "DISTRICT OF FORT ST. JAMES",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3571",
-      "center": [
-        -124.5552405442717,
-        54.2940168304957
-      ],
-      "blockCount": 3,
-      "totalPlannedHa": 176.4,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 3,
-        "sampledBlocks": 3,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 1,
-          "high": 0,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 123,
-        "maxStandAge": 230,
-        "maxSiteIndex": 14.7,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 230,
-        "siteIndexMeters": 9.5,
-        "canopyHeightMeters": 29.7,
-        "becZone": "ESSFmv1"
-      }
-    },
-    {
-      "fomId": "3594",
-      "name": "Pacheedaht Forestry Limited",
-      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3594",
-      "center": [
-        -124.48358042331577,
-        48.73614320989807
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 9.1,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Ancient Forest, Priority Big-Treed Old Growth).",
-          "Targets fertile, high-productivity old growth (411 yrs old in Coastal Western Hemlock; growing productivity 21.6 m).",
-          "Targets an ancient forest stand (411 yrs old in Coastal Western Hemlock)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 2,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 311,
-        "maxStandAge": 411,
-        "maxSiteIndex": 21.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 411,
-        "siteIndexMeters": 21.6,
-        "canopyHeightMeters": 45,
-        "becZone": "CWHvm1"
-      }
-    },
     {
       "fomId": "3596",
       "name": "2026-FM-11A",
@@ -1523,58 +1259,6 @@
       }
     },
     {
-      "fomId": "3582",
-      "name": "Tsay Keh Dene Timber FLA99439 2026-8",
-      "fspHolder": "TSAY KEH ECONOMIC DEVELOPMENT CORPORATION",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3582",
-      "center": [
-        -124.0376062577052,
-        55.071345995082616
-      ],
-      "blockCount": 20,
-      "totalPlannedHa": 614.1,
-      "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
-        "reasons": [
-          "Targets moderate-productivity old growth (141 yrs old; growing productivity 13.6 m)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 20,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 1,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 2
-        },
-        "minStandAge": 109,
-        "maxStandAge": 141,
-        "maxSiteIndex": 16.8,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 141,
-        "siteIndexMeters": 13.6,
-        "canopyHeightMeters": 28.7,
-        "becZone": "ESSFmv3"
-      }
-    },
-    {
       "fomId": "3597",
       "name": "FVO-2026-03",
       "fspHolder": "TEAL CEDAR PRODUCTS LTD.",
@@ -2144,58 +1828,6 @@
         "siteIndexMeters": 12.2,
         "canopyHeightMeters": 24.6,
         "becZone": "IDFdk3"
-      }
-    },
-    {
-      "fomId": "3593",
-      "name": "GEI007",
-      "fspHolder": "TAAN FOREST LTD.",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3593",
-      "center": [
-        -131.98712555239658,
-        53.572948341
-      ],
-      "blockCount": 1,
-      "totalPlannedHa": 25.4,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (188 yrs old)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 188,
-        "maxStandAge": 188,
-        "maxSiteIndex": 12.4,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 188,
-        "siteIndexMeters": 12.4,
-        "canopyHeightMeters": 24.4,
-        "becZone": "CWHwh1"
       }
     },
     {
@@ -3755,110 +3387,6 @@
       }
     },
     {
-      "fomId": "3473",
-      "name": "Qala:yit Community Forest",
-      "fspHolder": "QALA:YIT FORESTRY LIMITED PARTNERSHIP",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3473",
-      "center": [
-        -124.34498422508817,
-        48.75201021277413
-      ],
-      "blockCount": 2,
-      "totalPlannedHa": 19.4,
-      "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
-        "reasons": [
-          "Targets younger second-growth trees (76 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 2,
-        "sampledBlocks": 2,
-        "highestRiskCategory": "low",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 1,
-          "unassessed": 1
-        },
-        "minStandAge": 76,
-        "maxStandAge": 76,
-        "maxSiteIndex": 33.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 76,
-        "siteIndexMeters": 33.9,
-        "canopyHeightMeters": 40.7,
-        "becZone": "CWHmm1"
-      }
-    },
-    {
-      "fomId": "3595",
-      "name": "A&A Trading (Haida Gwaii), Gray Bay, Copper Bay",
-      "fspHolder": "A & A TRADING (HAIDA GWAII) LTD.",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-05",
-      "commentCloseDate": "2026-12-05",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3595",
-      "center": [
-        -131.81836924491216,
-        53.13966003142635
-      ],
-      "blockCount": 6,
-      "totalPlannedHa": 34.2,
-      "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
-        "reasons": [
-          "Targets younger second-growth trees (73 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "low",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 5,
-          "unassessed": 0
-        },
-        "minStandAge": 55,
-        "maxStandAge": 73,
-        "maxSiteIndex": 38.4,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 73,
-        "siteIndexMeters": 21.4,
-        "canopyHeightMeters": 26.5,
-        "becZone": "CWHwh1"
-      }
-    },
-    {
       "fomId": "3609",
       "name": "TFL 44 Post Harvest",
       "fspHolder": "DITIDAHT FORESTRY LTD.",
@@ -4605,7 +4133,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4331.6,
+      "totalPlannedHa": 4342.3,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -27975,30 +27503,6 @@
       }
     },
     {
-      "fomId": "2536",
-      "name": "FNWL CP100",
-      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2536",
-      "center": [
-        -121.842040677,
-        52.174920058
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2038",
       "name": "TA1029",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -30505,30 +30009,6 @@
       "center": [
         -118.173985881,
         49.74165359
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3542",
-      "name": "2026-01",
-      "fspHolder": "ATCO WOOD PRODUCTS LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3542",
-      "center": [
-        -117.910408302,
-        49.237438416
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -36841,30 +36321,6 @@
       "center": [
         -122.89968975,
         52.139590122
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3505",
-      "name": "West Fraser Mills",
-      "fspHolder": "WEST FRASER MILLS LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3505",
-      "center": [
-        -122.41278211,
-        52.995535729
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -51231,6 +50687,30 @@
       }
     },
     {
+      "fomId": "3304",
+      "name": "Kitasoo Forest Company",
+      "fspHolder": "KITASOO FOREST COMPANY LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3304",
+      "center": [
+        -128.349151097,
+        52.509278873
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "2255",
       "name": "CP85 Barton",
       "fspHolder": "NTITYIX RESOURCES LIMITED PARTNERSHIP",
@@ -51289,30 +50769,6 @@
       "center": [
         -117.50496435,
         50.099962484
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3304",
-      "name": "Kitasoo Forest Company",
-      "fspHolder": "KITASOO FOREST COMPANY LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3304",
-      "center": [
-        -128.348701476,
-        52.508883531
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -56847,6 +56303,30 @@
       }
     },
     {
+      "fomId": "3505",
+      "name": "West Fraser Mills",
+      "fspHolder": "WEST FRASER MILLS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3505",
+      "center": [
+        -122.41278211,
+        52.995535729
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3518",
       "name": "104BC-A93631-2026-1",
       "fspHolder": "1040806 B.C. LTD.",
@@ -57543,6 +57023,54 @@
       }
     },
     {
+      "fomId": "2536",
+      "name": "FNWL CP100",
+      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2536",
+      "center": [
+        -121.841258408,
+        52.175384287
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3580",
+      "name": "Pacheedaht Forestry Limited",
+      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3580",
+      "center": [
+        -124.594473603,
+        48.643133604
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3125",
       "name": "Tatchu 2",
       "fspHolder": "AAT'UU  FORESTRY LIMITED PARTNERSHIP",
@@ -57639,6 +57167,30 @@
       }
     },
     {
+      "fomId": "3568",
+      "name": "CFX-2026-05",
+      "fspHolder": "CONIFEX MACKENZIE FOREST PRODUCTS INC.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3568",
+      "center": [
+        -123.510317511,
+        55.314861844
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3364",
       "name": "2026-TKO-Q3-EKFT-A95527-Bugaboo",
       "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
@@ -57649,6 +57201,30 @@
       "center": [
         -116.576126007,
         50.85707817
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3599",
+      "name": "2026CHM1",
+      "fspHolder": "KCFN FORESTRY VENTURES LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3599",
+      "center": [
+        -127.258811817,
+        50.166320675
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57903,6 +57479,54 @@
       }
     },
     {
+      "fomId": "3582",
+      "name": "Tsay Keh Dene Timber FLA99439 2026-8",
+      "fspHolder": "TSAY KEH ECONOMIC DEVELOPMENT CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3582",
+      "center": [
+        -124.154901691,
+        55.253296447
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3593",
+      "name": "GEI007",
+      "fspHolder": "TAAN FOREST LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3593",
+      "center": [
+        -131.985633295,
+        53.570806416
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3503",
       "name": "Dungate Community Forest",
       "fspHolder": "DUNGATE COMMUNITY FOREST LIMITED PARTNERSHIP",
@@ -57937,6 +57561,30 @@
       "center": [
         -114.937582903,
         50.034933089
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3571",
+      "name": "K1D_2026(1)",
+      "fspHolder": "DISTRICT OF FORT ST. JAMES",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3571",
+      "center": [
+        -124.534675142,
+        54.288834037
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58105,6 +57753,78 @@
       "center": [
         -115.9287099,
         49.694007241
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3473",
+      "name": "Qala:yit Community Forest",
+      "fspHolder": "QALA:YIT FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3473",
+      "center": [
+        -124.345904387,
+        48.748790261
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3594",
+      "name": "Pacheedaht Forestry Limited",
+      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3594",
+      "center": [
+        -124.504411257,
+        48.706588333
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3595",
+      "name": "A&A Trading (Haida Gwaii), Gray Bay, Copper Bay",
+      "fspHolder": "A & A TRADING (HAIDA GWAII) LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3595",
+      "center": [
+        -131.809097438,
+        53.137085224
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58369,6 +58089,30 @@
       "center": [
         -120.532795798,
         49.86025623
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3542",
+      "name": "2026-01",
+      "fspHolder": "ATCO WOOD PRODUCTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3542",
+      "center": [
+        -117.910408302,
+        49.237438416
       ],
       "riskAssessment": {
         "category": "unassessed",
