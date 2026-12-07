@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-06T23:58:25.208Z",
+  "generatedAt": "2026-12-07T07:31:40.815Z",
   "source": "fom_api",
   "totalProjects": 2338,
   "openProjectsCount": 71,
-  "assessedProjectsCount": 62,
+  "assessedProjectsCount": 67,
   "projects": [
     {
       "fomId": "3614",
@@ -33,11 +33,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 5,
@@ -46,13 +43,13 @@
         "categoryCounts": {
           "very_high": 1,
           "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 4
+          "moderate": 3,
+          "low": 1,
+          "unassessed": 0
         },
-        "minStandAge": 152,
+        "minStandAge": 23,
         "maxStandAge": 152,
-        "maxSiteIndex": 18.6,
+        "maxSiteIndex": 18.9,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
@@ -84,16 +81,13 @@
         "label": "Very High Sensitivity",
         "rank": 4,
         "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth).",
+          "Targets fertile, high-productivity old growth (152 yrs old in Sub-Boreal Spruce; growing productivity 22.2 m)."
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -106,17 +100,69 @@
           "low": 0,
           "unassessed": 0
         },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
+        "minStandAge": 152,
+        "maxStandAge": 152,
+        "maxSiteIndex": 22.2,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
+        "standAgeYears": 152,
+        "siteIndexMeters": 22.2,
+        "canopyHeightMeters": 39.3,
+        "becZone": "SBSdw1"
+      }
+    },
+    {
+      "fomId": "3611",
+      "name": "K3W 005",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-11",
+      "commentCloseDate": "2026-12-11",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3611",
+      "center": [
+        -122.590310053178,
+        52.95566318966776
+      ],
+      "blockCount": 11,
+      "totalPlannedHa": 222.7,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Targets fertile, high-productivity old growth (142 yrs old in Sub-Boreal Spruce; growing productivity 22.9 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 11,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 2,
+          "high": 1,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 112,
+        "maxStandAge": 142,
+        "maxSiteIndex": 22.9,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 142,
+        "siteIndexMeters": 22.9,
+        "canopyHeightMeters": 39.5,
+        "becZone": "SBSdw2"
       }
     },
     {
@@ -140,34 +186,29 @@
         "label": "Very High Sensitivity",
         "rank": 4,
         "reasons": [
+          "Overlaps a legally protected old-growth area (TRANS · CAR_RCA_8630).",
           "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Remnant Old Ecosystem (<10% historic old growth remaining in this BEC variant), Priority Big-Treed Old Growth).",
           "Targets an ancient forest stand (274 yrs old in Interior Douglas-fir)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Winter Wildlife Ranges",
-          "Past Wildfire Perimeters"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 13,
         "sampledBlocks": 5,
         "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 2,
+          "very_high": 4,
           "high": 0,
           "moderate": 0,
-          "low": 0,
-          "unassessed": 3
+          "low": 1,
+          "unassessed": 0
         },
-        "minStandAge": 154,
+        "minStandAge": 73,
         "maxStandAge": 274,
-        "maxSiteIndex": 16.2,
+        "maxSiteIndex": 16.9,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
@@ -203,12 +244,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas",
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 8,
@@ -216,12 +253,12 @@
         "highestRiskCategory": "very_high",
         "categoryCounts": {
           "very_high": 3,
-          "high": 1,
+          "high": 2,
           "moderate": 0,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
-        "minStandAge": 154,
+        "minStandAge": 140,
         "maxStandAge": 185,
         "maxSiteIndex": 18.1,
         "anyWildfireOverlap": false,
@@ -257,12 +294,8 @@
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Winter Wildlife Ranges",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -313,13 +346,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 44,
@@ -327,10 +355,10 @@
         "highestRiskCategory": "very_high",
         "categoryCounts": {
           "very_high": 1,
-          "high": 1,
+          "high": 2,
           "moderate": 0,
           "low": 1,
-          "unassessed": 2
+          "unassessed": 1
         },
         "minStandAge": 25,
         "maxStandAge": 386,
@@ -370,37 +398,31 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Protected Old-Growth Areas",
-          "Winter Wildlife Ranges",
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 4,
         "sampledBlocks": 4,
         "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 1,
-          "high": 1,
-          "moderate": 1,
+          "very_high": 2,
+          "high": 2,
+          "moderate": 0,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
         "minStandAge": 254,
-        "maxStandAge": 254,
+        "maxStandAge": 314,
         "maxSiteIndex": 18,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
+        "standAgeYears": 314,
+        "siteIndexMeters": 9.5,
+        "canopyHeightMeters": 35.7,
+        "becZone": "ICHvk1"
       }
     },
     {
@@ -414,8 +436,8 @@
       "commentCloseDate": "2026-12-26",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3632",
       "center": [
-        -119.95155254789005,
-        49.43444042760891
+        -119.9913370546431,
+        49.34528000399045
       ],
       "blockCount": 18,
       "totalPlannedHa": 384.4,
@@ -424,41 +446,36 @@
         "label": "Very High Sensitivity",
         "rank": 4,
         "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Ancient Forest, Priority Big-Treed Old Growth).",
+          "Targets an ancient forest stand (289 yrs old in Montane Spruce)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 18,
         "sampledBlocks": 5,
         "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 1,
+          "very_high": 3,
           "high": 1,
-          "moderate": 0,
+          "moderate": 1,
           "low": 0,
-          "unassessed": 3
+          "unassessed": 0
         },
-        "minStandAge": 180,
-        "maxStandAge": 180,
-        "maxSiteIndex": 13.9,
+        "minStandAge": 90,
+        "maxStandAge": 289,
+        "maxSiteIndex": 14.6,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
+        "standAgeYears": 289,
+        "siteIndexMeters": 12.8,
+        "canopyHeightMeters": 28.5,
+        "becZone": "MSxk1"
       }
     },
     {
@@ -482,29 +499,26 @@
         "label": "Very High Sensitivity",
         "rank": 4,
         "reasons": [
+          "Overlaps a legally protected old-growth area (PERM · CAR_RCA_5501).",
           "Targets fertile, high-productivity old growth (155 yrs old in Interior Douglas-fir; growing productivity 17.4 m, unusually high for this ecosystem (≥16 m))."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 11,
         "sampledBlocks": 5,
         "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 4,
+          "very_high": 5,
           "high": 0,
           "moderate": 0,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
-        "minStandAge": 155,
+        "minStandAge": 85,
         "maxStandAge": 155,
         "maxSiteIndex": 17.4,
         "anyWildfireOverlap": false,
@@ -538,18 +552,13 @@
         "label": "Very High Sensitivity",
         "rank": 4,
         "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth).",
+          "Targets fertile, high-productivity old growth (207 yrs old in Sub-Boreal Spruce; growing productivity 20.4 m)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Protected Wildlife Habitat",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 35,
@@ -558,21 +567,21 @@
         "categoryCounts": {
           "very_high": 1,
           "high": 0,
-          "moderate": 1,
+          "moderate": 2,
           "low": 1,
-          "unassessed": 2
+          "unassessed": 1
         },
         "minStandAge": 45,
         "maxStandAge": 228,
-        "maxSiteIndex": 19,
+        "maxSiteIndex": 20.4,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
+        "standAgeYears": 207,
+        "siteIndexMeters": 20.4,
+        "canopyHeightMeters": 38.9,
+        "becZone": "SBSwk1"
       }
     },
     {
@@ -600,13 +609,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 27,
@@ -657,12 +661,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 4,
@@ -763,11 +763,8 @@
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Winter Wildlife Ranges"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -828,9 +825,9 @@
         "categoryCounts": {
           "very_high": 1,
           "high": 0,
-          "moderate": 1,
+          "moderate": 2,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
         "minStandAge": 135,
         "maxStandAge": 145,
@@ -870,13 +867,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 6,
@@ -885,9 +877,9 @@
         "categoryCounts": {
           "very_high": 1,
           "high": 0,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 2
+          "unassessed": 1
         },
         "minStandAge": 103,
         "maxStandAge": 145,
@@ -937,11 +929,11 @@
         "categoryCounts": {
           "very_high": 1,
           "high": 0,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
-        "minStandAge": 111,
+        "minStandAge": 105,
         "maxStandAge": 145,
         "maxSiteIndex": 24.2,
         "anyWildfireOverlap": false,
@@ -987,11 +979,11 @@
         "sampledBlocks": 4,
         "highestRiskCategory": "very_high",
         "categoryCounts": {
-          "very_high": 1,
+          "very_high": 2,
           "high": 0,
           "moderate": 2,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
         "minStandAge": 93,
         "maxStandAge": 260,
@@ -1031,11 +1023,8 @@
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Winter Wildlife Ranges"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -1086,13 +1075,8 @@
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -1195,14 +1179,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Winter Wildlife Ranges",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 6,
@@ -1210,10 +1188,10 @@
         "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 3,
-          "moderate": 1,
+          "high": 5,
+          "moderate": 0,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
         "minStandAge": 85,
         "maxStandAge": 85,
@@ -1226,62 +1204,6 @@
         "siteIndexMeters": 25.5,
         "canopyHeightMeters": 34.4,
         "becZone": "CWHvm1"
-      }
-    },
-    {
-      "fomId": "3611",
-      "name": "K3W 005",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3611",
-      "center": [
-        -122.5853216284964,
-        52.950471720249254
-      ],
-      "blockCount": 11,
-      "totalPlannedHa": 222.7,
-      "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
-        "reasons": [
-          "Overlaps a legally protected winter wildlife range (M-ODHE · UWR u-5-001)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Past Wildfire Perimeters"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 11,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 1,
-          "moderate": 3,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": 112,
-        "maxStandAge": 132,
-        "maxSiteIndex": 22.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
       }
     },
     {
@@ -1359,11 +1281,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 74,
@@ -1372,9 +1291,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 1,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 2
+          "unassessed": 1
         },
         "minStandAge": 89,
         "maxStandAge": 119,
@@ -1414,14 +1333,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 58,
@@ -1430,9 +1343,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 1,
-          "moderate": 2,
+          "moderate": 3,
           "low": 1,
-          "unassessed": 1
+          "unassessed": 0
         },
         "minStandAge": 60,
         "maxStandAge": 174,
@@ -1441,10 +1354,10 @@
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
+        "standAgeYears": 134,
+        "siteIndexMeters": 11.9,
+        "canopyHeightMeters": 20.1,
+        "becZone": "IDFdk3"
       }
     },
     {
@@ -1458,8 +1371,8 @@
       "commentCloseDate": "2026-12-25",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3626",
       "center": [
-        -125.34930732125744,
-        55.007696576280274
+        -125.4598612043065,
+        55.031523964667834
       ],
       "blockCount": 18,
       "totalPlannedHa": 351.9,
@@ -1472,16 +1385,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 18,
@@ -1489,22 +1394,22 @@
         "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 2,
+          "high": 3,
           "moderate": 1,
           "low": 0,
-          "unassessed": 2
+          "unassessed": 1
         },
-        "minStandAge": 111,
-        "maxStandAge": 111,
-        "maxSiteIndex": 17.6,
+        "minStandAge": 101,
+        "maxStandAge": 133,
+        "maxSiteIndex": 21.5,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
+        "standAgeYears": 111,
+        "siteIndexMeters": 17.6,
+        "canopyHeightMeters": 27.8,
+        "becZone": "SBSwk3"
       }
     },
     {
@@ -1532,13 +1437,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 2,
@@ -1565,6 +1465,58 @@
       }
     },
     {
+      "fomId": "3645",
+      "name": "NPFG-FOM-4",
+      "fspHolder": "GITXSAN FOREST LICENCE INC",
+      "district": "Skeena Region",
+      "regionId": "skeena",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-27",
+      "commentCloseDate": "2026-12-31",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3645",
+      "center": [
+        -127.48980374464313,
+        55.28875111556959
+      ],
+      "blockCount": 44,
+      "totalPlannedHa": 1865.3,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Overlaps a legally protected winter wildlife range (M-ALAM · UWR u-6-040)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 44,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 2,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 2
+        },
+        "minStandAge": 101,
+        "maxStandAge": 171,
+        "maxSiteIndex": 18.4,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 171,
+        "siteIndexMeters": 14,
+        "canopyHeightMeters": 32.5,
+        "becZone": "ICHmc2"
+      }
+    },
+    {
       "fomId": "3665",
       "name": "Gwa’Nak Resources Ltd. Nugent & Seymour Inlet Heli",
       "fspHolder": "GWA'NAK RESOURCES LTD.",
@@ -1575,8 +1527,8 @@
       "commentCloseDate": "2027-01-01",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3665",
       "center": [
-        -127.32144357584826,
-        51.09425285853383
+        -127.24668890229381,
+        51.081759871
       ],
       "blockCount": 36,
       "totalPlannedHa": 72.1,
@@ -1585,17 +1537,12 @@
         "label": "High Sensitivity",
         "rank": 3,
         "reasons": [
-          "Targets moderate-productivity old growth (311 yrs old; growing productivity 12.7 m)."
+          "Targets moderate-productivity old growth (361 yrs old; growing productivity 14.5 m)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Wildlife Habitat",
-          "Winter Wildlife Ranges",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 36,
@@ -1603,21 +1550,21 @@
         "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 2,
+          "high": 4,
           "moderate": 1,
           "low": 0,
-          "unassessed": 2
+          "unassessed": 0
         },
-        "minStandAge": 306,
+        "minStandAge": 286,
         "maxStandAge": 386,
         "maxSiteIndex": 15.7,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 311,
-        "siteIndexMeters": 12.7,
-        "canopyHeightMeters": 27.2,
+        "standAgeYears": 361,
+        "siteIndexMeters": 14.5,
+        "canopyHeightMeters": 31,
         "becZone": "CWHvh1"
       }
     },
@@ -1648,11 +1595,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Wildlife Habitat"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 6,
@@ -1660,8 +1604,8 @@
         "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 2,
-          "moderate": 3,
+          "high": 3,
+          "moderate": 2,
           "low": 0,
           "unassessed": 0
         },
@@ -1703,13 +1647,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 13,
@@ -1717,10 +1656,10 @@
         "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 1,
+          "high": 2,
           "moderate": 0,
           "low": 2,
-          "unassessed": 2
+          "unassessed": 1
         },
         "minStandAge": 25,
         "maxStandAge": 203,
@@ -1733,6 +1672,160 @@
         "siteIndexMeters": 13.3,
         "canopyHeightMeters": 26.6,
         "becZone": "IDFdk3"
+      }
+    },
+    {
+      "fomId": "3661",
+      "name": "TA1256",
+      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-04",
+      "commentCloseDate": "2027-01-04",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3661",
+      "center": [
+        -121.51527454092363,
+        51.67847199720348
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 200.6,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (205 yrs old; growing productivity 12.2 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 115,
+        "maxStandAge": 205,
+        "maxSiteIndex": 17.5,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 205,
+        "siteIndexMeters": 12.2,
+        "canopyHeightMeters": 24.6,
+        "becZone": "IDFdk3"
+      }
+    },
+    {
+      "fomId": "3613",
+      "name": "R24569 AM6 SEC A-C",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-11",
+      "commentCloseDate": "2026-12-11",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3613",
+      "center": [
+        -122.743275564,
+        53.010179288
+      ],
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (112 yrs old)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 112,
+        "maxStandAge": 112,
+        "maxSiteIndex": 18.9,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 112,
+        "siteIndexMeters": 18.9,
+        "canopyHeightMeters": 25.9,
+        "becZone": "SBSdw2"
+      }
+    },
+    {
+      "fomId": "3616",
+      "name": "K3W BC045",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "Cariboo Region",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-11",
+      "commentCloseDate": "2026-12-11",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3616",
+      "center": [
+        -122.55662464411405,
+        52.95731956153855
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 50.8,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (112 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 2,
+          "unassessed": 1
+        },
+        "minStandAge": 62,
+        "maxStandAge": 112,
+        "maxSiteIndex": 19.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 112,
+        "siteIndexMeters": 19.3,
+        "canopyHeightMeters": 29.8,
+        "becZone": "SBSdw1"
       }
     },
     {
@@ -1760,12 +1853,8 @@
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -1802,8 +1891,8 @@
       "commentCloseDate": "2026-12-12",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3601",
       "center": [
-        -124.78231276035403,
-        49.10644140798922
+        -124.75207232178869,
+        49.10025174884139
       ],
       "blockCount": 22,
       "totalPlannedHa": 37.4,
@@ -1816,11 +1905,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": true,
-        "failedLayers": [
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": true
       },
       "projectScreening": {
         "totalBlocks": 22,
@@ -1829,9 +1915,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 3,
-          "low": 1,
-          "unassessed": 1
+          "moderate": 5,
+          "low": 0,
+          "unassessed": 0
         },
         "minStandAge": 14,
         "maxStandAge": 76,
@@ -1840,10 +1926,62 @@
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 14,
-        "siteIndexMeters": 33,
-        "canopyHeightMeters": 5.8,
+        "standAgeYears": 76,
+        "siteIndexMeters": 25.2,
+        "canopyHeightMeters": 29.7,
         "becZone": "CWHxm2"
+      }
+    },
+    {
+      "fomId": "3600",
+      "name": "FOM_3600_PG_037_FraserFlats_2026_11",
+      "fspHolder": "CARRIER LUMBER LTD.",
+      "district": "Omineca Region",
+      "regionId": "omineca",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-13",
+      "commentCloseDate": "2026-12-13",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3600",
+      "center": [
+        -121.16514179691178,
+        53.838204072523276
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 40.7,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (118 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 100,
+        "maxStandAge": 118,
+        "maxSiteIndex": 15.1,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 118,
+        "siteIndexMeters": 14.6,
+        "canopyHeightMeters": 25.3,
+        "becZone": "ICHvk2"
       }
     },
     {
@@ -1871,14 +2009,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 16,
@@ -1888,12 +2020,12 @@
           "very_high": 0,
           "high": 0,
           "moderate": 2,
-          "low": 1,
-          "unassessed": 2
+          "low": 2,
+          "unassessed": 1
         },
         "minStandAge": 55,
         "maxStandAge": 103,
-        "maxSiteIndex": 17.9,
+        "maxSiteIndex": 19.6,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
@@ -1981,12 +2113,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 7,
@@ -2023,8 +2151,8 @@
       "commentCloseDate": "2026-12-21",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3605",
       "center": [
-        -119.12375457476227,
-        51.58960587709491
+        -119.12657606291474,
+        51.630686308696355
       ],
       "blockCount": 4,
       "totalPlannedHa": 44.8,
@@ -2033,20 +2161,12 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Targets a mature forest (93 yrs old)."
+          "Targets a mature forest (104 yrs old)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 4,
@@ -2055,21 +2175,21 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 1,
+          "moderate": 4,
           "low": 0,
-          "unassessed": 3
+          "unassessed": 0
         },
         "minStandAge": 93,
-        "maxStandAge": 93,
-        "maxSiteIndex": 15.8,
+        "maxStandAge": 104,
+        "maxSiteIndex": 20.6,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 93,
-        "siteIndexMeters": 15.8,
-        "canopyHeightMeters": 23.5,
-        "becZone": "ICHwk1"
+        "standAgeYears": 104,
+        "siteIndexMeters": 20.6,
+        "canopyHeightMeters": 30.6,
+        "becZone": "ICHmw3"
       }
     },
     {
@@ -2097,16 +2217,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Winter Wildlife Ranges",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 4,
@@ -2115,9 +2227,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 2
+          "unassessed": 1
         },
         "minStandAge": 83,
         "maxStandAge": 93,
@@ -2157,11 +2269,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Past Wildfire Perimeters"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 24,
@@ -2171,8 +2280,8 @@
           "very_high": 0,
           "high": 0,
           "moderate": 1,
-          "low": 2,
-          "unassessed": 2
+          "low": 4,
+          "unassessed": 0
         },
         "minStandAge": 56,
         "maxStandAge": 248,
@@ -2264,11 +2373,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 25,
@@ -2277,11 +2383,11 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 3,
+          "moderate": 4,
           "low": 0,
-          "unassessed": 2
+          "unassessed": 1
         },
-        "minStandAge": 103,
+        "minStandAge": 96,
         "maxStandAge": 123,
         "maxSiteIndex": 14.5,
         "anyWildfireOverlap": false,
@@ -2319,14 +2425,8 @@
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Winter Wildlife Ranges",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -2415,8 +2515,8 @@
       "commentCloseDate": "2026-12-26",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3620",
       "center": [
-        -117.65925861191782,
-        50.76864626804085
+        -117.66101970026271,
+        50.77321103680599
       ],
       "blockCount": 6,
       "totalPlannedHa": 51.9,
@@ -2425,7 +2525,7 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Targets a mature forest (139 yrs old)."
+          "Targets a mature forest (174 yrs old)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -2439,21 +2539,73 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 3
+          "unassessed": 2
         },
         "minStandAge": 139,
-        "maxStandAge": 139,
+        "maxStandAge": 174,
         "maxSiteIndex": 16.6,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 139,
-        "siteIndexMeters": 16.6,
-        "canopyHeightMeters": 30.4,
+        "standAgeYears": 174,
+        "siteIndexMeters": 16.5,
+        "canopyHeightMeters": 32.9,
         "becZone": "ICHwk1"
+      }
+    },
+    {
+      "fomId": "3629",
+      "name": "Revelstoke TSA Development ",
+      "fspHolder": "STELLA-JONES INC.",
+      "district": "Kootenay–Boundary Region",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-26",
+      "commentCloseDate": "2026-12-26",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3629",
+      "center": [
+        -118.00027557506569,
+        50.84160230091065
+      ],
+      "blockCount": 9,
+      "totalPlannedHa": 128.5,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (180 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 9,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 3
+        },
+        "minStandAge": 98,
+        "maxStandAge": 180,
+        "maxSiteIndex": 16.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 180,
+        "siteIndexMeters": 16.4,
+        "canopyHeightMeters": 31.3,
+        "becZone": "ICHmw3"
       }
     },
     {
@@ -2481,16 +2633,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Winter Wildlife Ranges",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 7,
@@ -2499,9 +2643,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 1,
+          "moderate": 3,
           "low": 2,
-          "unassessed": 2
+          "unassessed": 0
         },
         "minStandAge": 64,
         "maxStandAge": 149,
@@ -2517,60 +2661,55 @@
       }
     },
     {
-      "fomId": "3645",
-      "name": "NPFG-FOM-4",
-      "fspHolder": "GITXSAN FOREST LICENCE INC",
-      "district": "Skeena Region",
-      "regionId": "skeena",
+      "fomId": "3636",
+      "name": "Logan Lake East",
+      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
       "workflowState": "Commenting Open",
       "commentOpenDate": "2026-11-27",
-      "commentCloseDate": "2026-12-31",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3645",
+      "commentCloseDate": "2026-12-27",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3636",
       "center": [
-        -127.48980374464313,
-        55.28875111556959
+        -120.78125657129037,
+        50.484429221254224
       ],
-      "blockCount": 44,
-      "totalPlannedHa": 1865.3,
+      "blockCount": 20,
+      "totalPlannedHa": 219.4,
       "riskAssessment": {
         "category": "moderate",
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Targets a mature forest (171 yrs old)."
+          "Targets a mature forest (139 yrs old)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Winter Wildlife Ranges",
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
-        "totalBlocks": 44,
+        "totalBlocks": 20,
         "sampledBlocks": 5,
         "highestRiskCategory": "moderate",
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 3
+          "unassessed": 2
         },
-        "minStandAge": 143,
-        "maxStandAge": 171,
-        "maxSiteIndex": 18.4,
+        "minStandAge": 99,
+        "maxStandAge": 139,
+        "maxSiteIndex": 14.6,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 171,
-        "siteIndexMeters": 14,
-        "canopyHeightMeters": 32.5,
-        "becZone": "ICHmc2"
+        "standAgeYears": 139,
+        "siteIndexMeters": 13.5,
+        "canopyHeightMeters": 23.2,
+        "becZone": "IDFdk1"
       }
     },
     {
@@ -2636,8 +2775,8 @@
       "commentCloseDate": "2027-01-02",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3655",
       "center": [
-        -129.07044630308005,
-        55.42424757192816
+        -129.19914473074158,
+        55.4403296511904
       ],
       "blockCount": 25,
       "totalPlannedHa": 135.2,
@@ -2646,16 +2785,12 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Targets a mature forest (156 yrs old)."
+          "Targets slow-growing old growth (296 yrs old; growing productivity 7.3 m)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas",
-          "Winter Wildlife Ranges"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 25,
@@ -2664,21 +2799,73 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 4
+          "moderate": 2,
+          "low": 2,
+          "unassessed": 1
         },
-        "minStandAge": 156,
-        "maxStandAge": 156,
-        "maxSiteIndex": 12.9,
+        "minStandAge": 53,
+        "maxStandAge": 296,
+        "maxSiteIndex": 20.7,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 156,
-        "siteIndexMeters": 12.9,
-        "canopyHeightMeters": 25.3,
+        "standAgeYears": 296,
+        "siteIndexMeters": 7.3,
+        "canopyHeightMeters": 30.8,
         "becZone": "CWHws2"
+      }
+    },
+    {
+      "fomId": "3659",
+      "name": "FOM_PG_038_Willow_2026_12",
+      "fspHolder": "CARRIER LUMBER LTD.",
+      "district": "Omineca Region",
+      "regionId": "omineca",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-03",
+      "commentCloseDate": "2027-01-02",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3659",
+      "center": [
+        -122.24349526988372,
+        53.63525513251569
+      ],
+      "blockCount": 6,
+      "totalPlannedHa": 374.7,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (100 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 6,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 2,
+          "unassessed": 2
+        },
+        "minStandAge": 50,
+        "maxStandAge": 100,
+        "maxSiteIndex": 25.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 100,
+        "siteIndexMeters": 14.4,
+        "canopyHeightMeters": 21.8,
+        "becZone": "SBSwk1"
       }
     },
     {
@@ -2692,8 +2879,8 @@
       "commentCloseDate": "2027-01-02",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3669",
       "center": [
-        -123.53375094059169,
-        54.98202490097936
+        -123.50622054649119,
+        55.00848228250089
       ],
       "blockCount": 12,
       "totalPlannedHa": 1648.3,
@@ -2702,15 +2889,12 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Targets a mature forest (99 yrs old)."
+          "Targets slow-growing old growth (249 yrs old; growing productivity 6.7 m)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 12,
@@ -2719,20 +2903,20 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 1,
+          "moderate": 4,
           "low": 0,
-          "unassessed": 4
+          "unassessed": 1
         },
-        "minStandAge": 99,
-        "maxStandAge": 99,
-        "maxSiteIndex": 15.2,
+        "minStandAge": 95,
+        "maxStandAge": 249,
+        "maxSiteIndex": 15.9,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 99,
-        "siteIndexMeters": 15.2,
-        "canopyHeightMeters": 22.9,
+        "standAgeYears": 249,
+        "siteIndexMeters": 6.7,
+        "canopyHeightMeters": 25.4,
         "becZone": "ESSFmv3"
       }
     },
@@ -2797,8 +2981,8 @@
       "commentCloseDate": "2027-01-04",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3644",
       "center": [
-        -119.88949715389597,
-        51.11046950600778
+        -119.94772689928604,
+        51.095252328164065
       ],
       "blockCount": 2,
       "totalPlannedHa": 17.7,
@@ -2811,11 +2995,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 2,
@@ -2824,20 +3005,20 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 1,
+          "moderate": 2,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 0
         },
         "minStandAge": 104,
         "maxStandAge": 104,
-        "maxSiteIndex": 14.8,
+        "maxSiteIndex": 17,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
         "standAgeYears": 104,
-        "siteIndexMeters": 14.8,
-        "canopyHeightMeters": 21.9,
+        "siteIndexMeters": 17,
+        "canopyHeightMeters": 25.2,
         "becZone": "IDFmw2"
       }
     },
@@ -2852,8 +3033,8 @@
       "commentCloseDate": "2027-01-04",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3648",
       "center": [
-        -119.50814181277408,
-        51.73925428494777
+        -119.5201223101723,
+        51.748710652
       ],
       "blockCount": 4,
       "totalPlannedHa": 35.3,
@@ -2862,16 +3043,12 @@
         "label": "Moderate Sensitivity",
         "rank": 2,
         "reasons": [
-          "Targets a mature forest (114 yrs old)."
+          "Targets a mature forest (134 yrs old)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Wildlife Habitat"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 4,
@@ -2880,20 +3057,20 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 1,
+          "moderate": 2,
           "low": 0,
-          "unassessed": 3
+          "unassessed": 2
         },
         "minStandAge": 114,
-        "maxStandAge": 114,
+        "maxStandAge": 134,
         "maxSiteIndex": 19.3,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 114,
-        "siteIndexMeters": 19.3,
-        "canopyHeightMeters": 30,
+        "standAgeYears": 134,
+        "siteIndexMeters": 18.3,
+        "canopyHeightMeters": 33.9,
         "becZone": "ICHdw3"
       }
     },
@@ -2922,11 +3099,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 2,
@@ -2977,13 +3151,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Winter Wildlife Ranges",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 3,
@@ -3034,12 +3203,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Winter Wildlife Ranges",
-          "Past Wildfire Perimeters"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 3,
@@ -3090,13 +3255,8 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 9,
@@ -3105,9 +3265,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 2,
+          "moderate": 3,
           "low": 0,
-          "unassessed": 3
+          "unassessed": 2
         },
         "minStandAge": 89,
         "maxStandAge": 125,
@@ -3123,63 +3283,6 @@
       }
     },
     {
-      "fomId": "3661",
-      "name": "TA1256",
-      "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-04",
-      "commentCloseDate": "2027-01-04",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3661",
-      "center": [
-        -121.53599035420369,
-        51.682623705080935
-      ],
-      "blockCount": 3,
-      "totalPlannedHa": 200.6,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (135 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Protected Old-Growth Areas",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 3,
-        "sampledBlocks": 3,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 2
-        },
-        "minStandAge": 135,
-        "maxStandAge": 135,
-        "maxSiteIndex": 17.5,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 135,
-        "siteIndexMeters": 17.5,
-        "canopyHeightMeters": 29.7,
-        "becZone": "IDFdk3"
-      }
-    },
-    {
       "fomId": "3609",
       "name": "TFL 44 Post Harvest",
       "fspHolder": "DITIDAHT FORESTRY LTD.",
@@ -3190,8 +3293,8 @@
       "commentCloseDate": "2026-12-11",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3609",
       "center": [
-        -124.7249177329156,
-        48.66769247992801
+        -124.73322058928467,
+        48.65325352586019
       ],
       "blockCount": 11,
       "totalPlannedHa": 143,
@@ -3200,17 +3303,12 @@
         "label": "Lower Sensitivity",
         "rank": 1,
         "reasons": [
-          "Targets younger second-growth trees (14 yrs old). Note: this check is incomplete because provincial data was temporarily unavailable for Recommended Old-Growth Deferrals, Protected Wildlife Habitat, Community Drinking-Water Watersheds."
+          "Targets younger second-growth trees (26 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 11,
@@ -3220,78 +3318,20 @@
           "very_high": 0,
           "high": 0,
           "moderate": 0,
-          "low": 1,
-          "unassessed": 4
+          "low": 4,
+          "unassessed": 1
         },
         "minStandAge": 14,
-        "maxStandAge": 14,
+        "maxStandAge": 26,
         "maxSiteIndex": 23,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 14,
-        "siteIndexMeters": 23,
-        "canopyHeightMeters": 4,
+        "standAgeYears": 26,
+        "siteIndexMeters": 22.7,
+        "canopyHeightMeters": 8.9,
         "becZone": "CWHvm1"
-      }
-    },
-    {
-      "fomId": "3616",
-      "name": "K3W BC045",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3616",
-      "center": [
-        -122.54636577075792,
-        52.95204147267857
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 50.8,
-      "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
-        "reasons": [
-          "Targets younger second-growth trees (62 yrs old). Note: this check is incomplete because provincial data was temporarily unavailable for Recommended Old-Growth Deferrals, Community Drinking-Water Watersheds, Past Wildfire Perimeters, BC Parks & Protected Areas."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "low",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 1,
-          "unassessed": 3
-        },
-        "minStandAge": 62,
-        "maxStandAge": 62,
-        "maxSiteIndex": 16.7,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 62,
-        "siteIndexMeters": 16.7,
-        "canopyHeightMeters": 18.4,
-        "becZone": "SBSdw1"
       }
     },
     {
@@ -3315,19 +3355,12 @@
         "label": "Lower Sensitivity",
         "rank": 1,
         "reasons": [
-          "Targets younger second-growth trees (37 yrs old). Note: this check is incomplete because provincial data was temporarily unavailable for Recommended Old-Growth Deferrals, Protected Old-Growth Areas, Protected Wildlife Habitat, Community Drinking-Water Watersheds, BC Parks & Protected Areas."
+          "Targets younger second-growth trees (37 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 11,
@@ -3337,8 +3370,8 @@
           "very_high": 0,
           "high": 0,
           "moderate": 0,
-          "low": 4,
-          "unassessed": 1
+          "low": 5,
+          "unassessed": 0
         },
         "minStandAge": 29,
         "maxStandAge": 37,
@@ -3372,15 +3405,12 @@
         "label": "Lower Sensitivity",
         "rank": 1,
         "reasons": [
-          "Targets younger second-growth trees (56 yrs old). Note: this check is incomplete because provincial data was temporarily unavailable for Winter Wildlife Ranges."
+          "Targets younger second-growth trees (56 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "wildfireQualified": false,
-        "failedLayers": [
-          "Winter Wildlife Ranges"
-        ]
+        "isPartialAssessment": false,
+        "wildfireQualified": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -3506,118 +3536,6 @@
       }
     },
     {
-      "fomId": "3613",
-      "name": "R24569 AM6 SEC A-C",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3613",
-      "center": [
-        -122.743275564,
-        53.010179288
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for BC Forest Inventory, Past Wildfire Perimeters."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Past Wildfire Perimeters"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
-    {
-      "fomId": "3600",
-      "name": "FOM_3600_PG_037_FraserFlats_2026_11",
-      "fspHolder": "CARRIER LUMBER LTD.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-13",
-      "commentCloseDate": "2026-12-13",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3600",
-      "center": [
-        -121.11665972612305,
-        53.81601346179973
-      ],
-      "blockCount": 2,
-      "totalPlannedHa": 40.7,
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for BC Forest Inventory, Recommended Old-Growth Deferrals, Protected Old-Growth Areas, Protected Wildlife Habitat, Community Drinking-Water Watersheds, BC Parks & Protected Areas."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 2,
-        "sampledBlocks": 2,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 2
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
-    {
       "fomId": "3630",
       "name": "Skul'qalt Forestry Proposed Developments",
       "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
@@ -3667,180 +3585,6 @@
       }
     },
     {
-      "fomId": "3629",
-      "name": "Revelstoke TSA Development ",
-      "fspHolder": "STELLA-JONES INC.",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3629",
-      "center": [
-        -117.94866082212086,
-        50.75288998511287
-      ],
-      "blockCount": 9,
-      "totalPlannedHa": 128.5,
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for BC Forest Inventory, Recommended Old-Growth Deferrals, Protected Old-Growth Areas, Protected Wildlife Habitat, Winter Wildlife Ranges."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Winter Wildlife Ranges"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 9,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 5
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
-    {
-      "fomId": "3636",
-      "name": "Logan Lake East",
-      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-27",
-      "commentCloseDate": "2026-12-27",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3636",
-      "center": [
-        -120.77893513793346,
-        50.4880020890201
-      ],
-      "blockCount": 20,
-      "totalPlannedHa": 219.4,
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for BC Forest Inventory, Protected Old-Growth Areas, Winter Wildlife Ranges, Community Drinking-Water Watersheds, Past Wildfire Perimeters, BC Parks & Protected Areas."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Protected Old-Growth Areas",
-          "Winter Wildlife Ranges",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters",
-          "BC Parks & Protected Areas"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 20,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 5
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
-    {
-      "fomId": "3659",
-      "name": "FOM_PG_038_Willow_2026_12",
-      "fspHolder": "CARRIER LUMBER LTD.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-03",
-      "commentCloseDate": "2027-01-02",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3659",
-      "center": [
-        -122.24349526988372,
-        53.63525513251569
-      ],
-      "blockCount": 6,
-      "totalPlannedHa": 374.7,
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for BC Forest Inventory, Protected Old-Growth Areas, Community Drinking-Water Watersheds, Past Wildfire Perimeters."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "BC Forest Inventory",
-          "Protected Old-Growth Areas",
-          "Community Drinking-Water Watersheds",
-          "Past Wildfire Perimeters"
-        ]
-      },
-      "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 5
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
-    {
       "fomId": "3673",
       "name": "TA1615 - Road",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -3859,17 +3603,11 @@
         "label": "Unassessed",
         "rank": 0,
         "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for Recommended Old-Growth Deferrals, Protected Wildlife Habitat, Community Drinking-Water Watersheds, BC Parks & Protected Areas."
+          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Wildlife Habitat",
-          "Community Drinking-Water Watersheds",
-          "BC Parks & Protected Areas"
-        ]
+        "isPartialAssessment": false
       },
       "projectScreening": {
         "totalBlocks": 1,
@@ -3916,17 +3654,11 @@
         "label": "Unassessed",
         "rank": 0,
         "reasons": [
-          "No public provincial forest inventory is available at this spot; this check is incomplete because provincial data was temporarily unavailable for Recommended Old-Growth Deferrals, Protected Old-Growth Areas, Protected Wildlife Habitat, Winter Wildlife Ranges."
+          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
         ],
         "assessmentScope": "centroid_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": true,
-        "failedLayers": [
-          "Recommended Old-Growth Deferrals",
-          "Protected Old-Growth Areas",
-          "Protected Wildlife Habitat",
-          "Winter Wildlife Ranges"
-        ]
+        "isPartialAssessment": false
       },
       "projectScreening": {
         "totalBlocks": 1,
