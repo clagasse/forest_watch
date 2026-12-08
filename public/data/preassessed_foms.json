@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-07T07:31:40.815Z",
+  "generatedAt": "2026-12-08T01:22:33.951Z",
   "source": "fom_api",
-  "totalProjects": 2338,
+  "totalProjects": 2339,
   "openProjectsCount": 71,
   "assessedProjectsCount": 67,
   "projects": [
@@ -1155,58 +1155,6 @@
       }
     },
     {
-      "fomId": "3597",
-      "name": "FVO-2026-03",
-      "fspHolder": "TEAL CEDAR PRODUCTS LTD.",
-      "district": "South Coast Region",
-      "regionId": "south-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-07",
-      "commentCloseDate": "2026-12-07",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3597",
-      "center": [
-        -122.10746166278668,
-        49.24142713
-      ],
-      "blockCount": 6,
-      "totalPlannedHa": 15.9,
-      "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
-        "reasons": [
-          "Overlaps a community drinking-water watershed (Norrish Community Watershed)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 5,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 85,
-        "maxStandAge": 85,
-        "maxSiteIndex": 25.5,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 85,
-        "siteIndexMeters": 25.5,
-        "canopyHeightMeters": 34.4,
-        "becZone": "CWHvm1"
-      }
-    },
-    {
       "fomId": "3622",
       "name": "EE6907-FOM2",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -1724,6 +1672,58 @@
         "siteIndexMeters": 12.2,
         "canopyHeightMeters": 24.6,
         "becZone": "IDFdk3"
+      }
+    },
+    {
+      "fomId": "3678",
+      "name": "Canfor, Prince George, FOM Dec 2026",
+      "fspHolder": "CANADIAN FOREST PRODUCTS LTD.",
+      "district": "Omineca Region",
+      "regionId": "omineca",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-07",
+      "commentCloseDate": "2027-01-06",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3678",
+      "center": [
+        -121.96348356014177,
+        54.223238558087886
+      ],
+      "blockCount": 25,
+      "totalPlannedHa": 665.7,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (140 yrs old; growing productivity 12.4 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 25,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 100,
+        "maxStandAge": 190,
+        "maxSiteIndex": 15.4,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 140,
+        "siteIndexMeters": 12.4,
+        "canopyHeightMeters": 24,
+        "becZone": "SBSwk1"
       }
     },
     {
@@ -4028,8 +4028,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4377.1,
+      "blockCount": 41,
+      "totalPlannedHa": 4311,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11474,6 +11474,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 4,
+      "totalPlannedHa": 14.4,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -53079,6 +53081,30 @@
       }
     },
     {
+      "fomId": "3465",
+      "name": "LOG017",
+      "fspHolder": "TAAN FOREST LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3465",
+      "center": [
+        -132.030957694,
+        53.496661305
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3426",
       "name": "2026-006",
       "fspHolder": "STUWIX RESOURCES LTD.",
@@ -53281,30 +53307,6 @@
       "center": [
         -118.971752662,
         49.481812151
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3465",
-      "name": "LOG017",
-      "fspHolder": "TAAN FOREST LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3465",
-      "center": [
-        -132.030957694,
-        53.496661305
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57289,6 +57291,30 @@
       "center": [
         -125.347329216,
         50.280328412
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3597",
+      "name": "FVO-2026-03",
+      "fspHolder": "TEAL CEDAR PRODUCTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "south-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3597",
+      "center": [
+        -122.109119212,
+        49.240822312
       ],
       "riskAssessment": {
         "category": "unassessed",
