@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-08T17:43:49.520Z",
+  "generatedAt": "2026-12-09T03:18:39.261Z",
   "source": "fom_api",
   "totalProjects": 2339,
   "openProjectsCount": 71,
@@ -1205,58 +1205,6 @@
       }
     },
     {
-      "fomId": "3557",
-      "name": "PWT 2026 Fall FOM",
-      "fspHolder": "PACIFIC WOODTECH CANADA HOLDINGS LIMITED",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-18",
-      "commentCloseDate": "2026-12-18",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3557",
-      "center": [
-        -117.11877348144345,
-        51.36722558583599
-      ],
-      "blockCount": 74,
-      "totalPlannedHa": 1095.4,
-      "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
-        "reasons": [
-          "Overlaps a legally protected winter wildlife range (M-ORAM · UWR u-4-002)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 74,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 1,
-          "moderate": 3,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": 89,
-        "maxStandAge": 119,
-        "maxSiteIndex": 23.3,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 89,
-        "siteIndexMeters": 17.8,
-        "canopyHeightMeters": 24,
-        "becZone": "ICHmw1"
-      }
-    },
-    {
       "fomId": "3628",
       "name": "WF FOM DMH Nov 2026",
       "fspHolder": "WEST FRASER MILLS LTD.",
@@ -1410,6 +1358,58 @@
         "siteIndexMeters": 14,
         "canopyHeightMeters": 25.9,
         "becZone": "IDFdk1"
+      }
+    },
+    {
+      "fomId": "3557",
+      "name": "PWT 2026 Fall FOM",
+      "fspHolder": "PACIFIC WOODTECH CANADA HOLDINGS LIMITED",
+      "district": "Kootenay–Boundary Region",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-11-18",
+      "commentCloseDate": "2026-12-31",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3557",
+      "center": [
+        -117.11877348144345,
+        51.36722558583599
+      ],
+      "blockCount": 74,
+      "totalPlannedHa": 1095.4,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Overlaps a legally protected winter wildlife range (M-ORAM · UWR u-4-002)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 74,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 89,
+        "maxStandAge": 119,
+        "maxSiteIndex": 23.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 89,
+        "siteIndexMeters": 17.8,
+        "canopyHeightMeters": 24,
+        "becZone": "ICHmw1"
       }
     },
     {
