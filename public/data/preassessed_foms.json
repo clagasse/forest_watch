@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-09T03:18:39.261Z",
+  "generatedAt": "2026-12-09T20:02:28.183Z",
   "source": "fom_api",
   "totalProjects": 2339,
   "openProjectsCount": 71,
@@ -4028,8 +4028,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 44,
-      "totalPlannedHa": 4358.2,
+      "blockCount": 45,
+      "totalPlannedHa": 4357.8,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -13729,30 +13729,6 @@
       }
     },
     {
-      "fomId": "1567",
-      "name": "CFX-2024-02",
-      "fspHolder": "CONIFEX MACKENZIE FOREST PRODUCTS INC.",
-      "district": "BC Natural Resource District",
-      "regionId": "omineca",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=1567",
-      "center": [
-        -124.332541777,
-        55.673844499
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "1615",
       "name": "KCFP - Cranberry FOM #1615",
       "fspHolder": "GITANYOW HUWILP SOCIETY",
@@ -14348,8 +14324,6 @@
         -119.739871843,
         50.51772037
       ],
-      "blockCount": 1,
-      "totalPlannedHa": 22,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -53753,30 +53727,6 @@
       }
     },
     {
-      "fomId": "3474",
-      "name": "Brewer - Block 45, 46",
-      "fspHolder": "NORTH STAR PLANING CO. LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3474",
-      "center": [
-        -116.037752034,
-        50.361927407
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3496",
       "name": "OIB 10",
       "fspHolder": "NK'MIP FORESTRY LLP",
@@ -56945,6 +56895,30 @@
       }
     },
     {
+      "fomId": "3474",
+      "name": "Brewer - Block 45, 46",
+      "fspHolder": "NORTH STAR PLANING CO. LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3474",
+      "center": [
+        -116.037752034,
+        50.361927407
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3536",
       "name": "Dungate Community Forest October 2026",
       "fspHolder": "DUNGATE COMMUNITY FOREST LIMITED PARTNERSHIP",
@@ -57718,7 +57692,7 @@
       "fspHolder": "A & A TRADING (HAIDA GWAII) LTD.",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
+      "workflowState": "Finalized",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3595",
       "center": [
         -131.809097438,
@@ -57987,6 +57961,30 @@
       "center": [
         -121.690002077,
         51.990741704
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "1567",
+      "name": "CFX-2024-02",
+      "fspHolder": "CONIFEX MACKENZIE FOREST PRODUCTS INC.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=1567",
+      "center": [
+        -124.332442633,
+        55.673674141
       ],
       "riskAssessment": {
         "category": "unassessed",
