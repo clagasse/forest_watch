@@ -1,3 +1,4 @@
+import crypto from "crypto";
 import fs from "fs";
 import path from "path";
 import { NextRequest, NextResponse } from "next/server";
@@ -14,10 +15,24 @@ import {
   screenFomProjectBlocks,
   sortFomProjects,
 } from "@/lib/fomPreassessment";
+import { createMemoryRateLimiter, getClientIp } from "@/lib/requestGuards";
 import { createUnassessedRisk } from "@/lib/riskAssessment";
 
 export const dynamic = "force-dynamic";
 export const maxDuration = 60;
+
+const checkFomProjectsRateLimit = createMemoryRateLimiter({
+  maxRequests: 60,
+  windowMs: 60_000,
+});
+
+function timingSafeMatch(a: string | null, b: string | undefined): boolean {
+  if (!a || !b) return false;
+  const bufA = Buffer.from(a);
+  const bufB = Buffer.from(b);
+  if (bufA.length !== bufB.length) return false;
+  return crypto.timingSafeEqual(bufA, bufB);
+}
 
 interface RegionCatalogTotal {
   totalListedCount: number;
@@ -192,13 +207,21 @@ async function screenNewOpenProposals(
 }
 
 export async function GET(request: NextRequest) {
+  const rate = checkFomProjectsRateLimit(getClientIp(request));
+  if (!rate.allowed) {
+    return NextResponse.json(
+      { error: "Too many proposal requests. Please wait a minute and retry." },
+      { status: 429, headers: { "Retry-After": String(rate.retryAfterSec) } }
+    );
+  }
+
   const refreshRequested = request.nextUrl.searchParams.get("refresh") === "1";
   const refreshSecret = process.env.FOM_REFRESH_SECRET;
   const headerSecret = request.headers.get("x-refresh-secret");
   const canForceRefresh =
     refreshRequested &&
     (process.env.NODE_ENV !== "production" ||
-      (Boolean(refreshSecret) && headerSecret === refreshSecret));
+      timingSafeMatch(headerSecret, refreshSecret));
 
   const scopeParam = request.nextUrl.searchParams.get("scope");
   const scope: "default" | "all" = scopeParam === "all" ? "all" : "default";

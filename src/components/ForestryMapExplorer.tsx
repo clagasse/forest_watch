@@ -21,6 +21,13 @@ import {
 import { RISK_BADGE_STYLES, createUnassessedRisk } from "@/lib/riskAssessment";
 import { loadFomProjectsShared } from "@/lib/fomClientCache";
 import {
+  buildPlainEnglishStandSummary,
+  CITIZEN_MAP_PRESETS,
+  getLifecycleStageGuidance,
+  LOGGING_LIFECYCLE_STEPS,
+  type CitizenMapPreset,
+} from "@/lib/citizenHelpers";
+import {
   Layers,
   ExternalLink,
   CheckSquare,
@@ -29,7 +36,6 @@ import {
   Check,
   RefreshCw,
   X,
-  Crosshair,
   Search,
   ChevronDown,
   ChevronLeft,
@@ -52,13 +58,6 @@ import InfoTooltip from "@/components/InfoTooltip";
 import CommentDraftModal from "@/components/CommentDraftModal";
 
 type BasemapId = "topo" | "satellite";
-
-interface LiveGeoJSONFile {
-  filename: string;
-  url: string;
-  sizeBytes: number;
-  updatedAt?: string;
-}
 
 const BASEMAPS: Record<
   BasemapId,
@@ -247,6 +246,7 @@ function getDaysRemaining(
   pillText: string;
   detailText: string;
   isOpen: boolean;
+  daysLeft: number | null;
 } {
   if (!closeDate) {
     const isOpenState = isFomOpenForComment({ workflowState });
@@ -254,6 +254,7 @@ function getDaysRemaining(
       pillText: isOpenState ? "Open" : workflowState || "Listed",
       detailText: workflowState || "Check official portal",
       isOpen: isOpenState,
+      daysLeft: null,
     };
   }
   const now = new Date();
@@ -264,6 +265,7 @@ function getDaysRemaining(
       pillText: `Closes ${closeDate}`,
       detailText: `Closes ${closeDate}`,
       isOpen: true,
+      daysLeft: null,
     };
   }
   const diffDays = Math.ceil(
@@ -274,6 +276,7 @@ function getDaysRemaining(
       pillText: `Open · ${diffDays}d left`,
       detailText: `${diffDays} day${diffDays === 1 ? "" : "s"} left to comment`,
       isOpen: true,
+      daysLeft: diffDays,
     };
   }
   if (diffDays === 0) {
@@ -281,12 +284,14 @@ function getDaysRemaining(
       pillText: "Closes today",
       detailText: "Closes today",
       isOpen: true,
+      daysLeft: 0,
     };
   }
   return {
     pillText: "Closed",
     detailText: "Review window ended",
     isOpen: false,
+    daysLeft: diffDays,
   };
 }
 
@@ -564,7 +569,10 @@ export default function ForestryMapExplorer() {
   const [preassessedAt, setPreassessedAt] = useState<string | null>(null);
   const [fomSearch, setFomSearch] = useState<string>("");
   const [fomOnlyOpen, setFomOnlyOpen] = useState<boolean>(true);
-  const [fomSort, setFomSort] = useState<"risk" | "deadline">("risk");
+  const [closingSoonOnly, setClosingSoonOnly] = useState<boolean>(false);
+  const [fomSort, setFomSort] = useState<
+    "risk" | "deadline" | "size_desc" | "size_asc"
+  >("risk");
   const [riskFilter, setRiskFilter] = useState<"ALL" | EcologicalRiskCategory>(
     "ALL"
   );
@@ -580,18 +588,6 @@ export default function ForestryMapExplorer() {
   const [copiedSummary, setCopiedSummary] = useState<boolean>(false);
   const [copiedShareLink, setCopiedShareLink] = useState<boolean>(false);
   const deepLinkAppliedRef = useRef<boolean>(false);
-
-  // Optional Local GeoJSON files in public/data/ (ALL default OFF)
-  const [liveFiles, setLiveFiles] = useState<LiveGeoJSONFile[]>([]);
-  const [enabledLiveFiles, setEnabledLiveFiles] = useState<
-    Record<string, boolean>
-  >({});
-  const [liveFeatureCounts, setLiveFeatureCounts] = useState<
-    Record<string, number>
-  >({});
-  const [liveLayerBounds, setLiveLayerBounds] = useState<
-    Record<string, [number, number, number, number]>
-  >({});
 
   // Close popover on outside click
   useEffect(() => {
@@ -642,33 +638,6 @@ export default function ForestryMapExplorer() {
     );
   }, [fomProjects, preassessedAt]);
 
-  // Scan optional local public/data/*.geojson files (default OFF)
-  const fetchAvailableGeoJSONFiles = useCallback(async () => {
-    try {
-      const res = await fetch("/api/geojson-files");
-      if (!res.ok) return;
-      const data = await res.json();
-      if (Array.isArray(data.files)) {
-        setLiveFiles(data.files);
-        setEnabledLiveFiles((prev) => {
-          const next = { ...prev };
-          for (const f of data.files) {
-            if (next[f.filename] === undefined) {
-              next[f.filename] = false;
-            }
-          }
-          return next;
-        });
-      }
-    } catch {
-      // Optional local files ignore error
-    }
-  }, []);
-
-  useEffect(() => {
-    fetchAvailableGeoJSONFiles();
-  }, [fetchAvailableGeoJSONFiles]);
-
   useEffect(() => {
     if (!placeOpen) return;
     const handleOutsidePlace = (e: MouseEvent) => {
@@ -716,14 +685,10 @@ export default function ForestryMapExplorer() {
     };
   }, [placeQuery]);
 
-  // Base FOM list filtered by open status, search text, and optional Near-Me radius
-  const baseFomProjects = useMemo(() => {
+  // Base FOM list filtered by open status, closing-soon, search text, and optional Near-Me radius
+  const { baseFomProjects, closingSoonCount } = useMemo(() => {
     const q = fomSearch.trim().toLowerCase();
-    return fomProjects.filter((p) => {
-      if (fomOnlyOpen) {
-        const deadline = getDaysRemaining(p.commentCloseDate, p.workflowState);
-        if (!deadline.isOpen) return false;
-      }
+    const matchingSearchAndRadius = fomProjects.filter((p) => {
       if (nearLocation) {
         if (!p.center) return false;
         const dist = haversineKm(
@@ -742,7 +707,32 @@ export default function ForestryMapExplorer() {
         p.fomId.toLowerCase().includes(q)
       );
     });
-  }, [fomProjects, fomSearch, fomOnlyOpen, nearLocation]);
+
+    let soonCount = 0;
+    const filtered = matchingSearchAndRadius.filter((p) => {
+      const deadline = getDaysRemaining(p.commentCloseDate, p.workflowState);
+      if (
+        deadline.isOpen &&
+        deadline.daysLeft !== null &&
+        deadline.daysLeft <= 7
+      ) {
+        soonCount += 1;
+      }
+      if (closingSoonOnly) {
+        return (
+          deadline.isOpen &&
+          deadline.daysLeft !== null &&
+          deadline.daysLeft <= 7
+        );
+      }
+      if (fomOnlyOpen) {
+        return deadline.isOpen;
+      }
+      return true;
+    });
+
+    return { baseFomProjects: filtered, closingSoonCount: soonCount };
+  }, [fomProjects, fomSearch, fomOnlyOpen, closingSoonOnly, nearLocation]);
 
   const riskCounts = useMemo(() => {
     const counts: Record<EcologicalRiskCategory, number> = {
@@ -769,6 +759,25 @@ export default function ForestryMapExplorer() {
           );
 
     return [...filtered].sort((a, b) => {
+      if (fomSort === "size_desc" || fomSort === "size_asc") {
+        const hasA =
+          typeof a.totalPlannedHa === "number" && a.totalPlannedHa > 0;
+        const hasB =
+          typeof b.totalPlannedHa === "number" && b.totalPlannedHa > 0;
+        if (hasA !== hasB) return hasA ? -1 : 1;
+        if (hasA && hasB && a.totalPlannedHa !== b.totalPlannedHa) {
+          return fomSort === "size_desc"
+            ? b.totalPlannedHa! - a.totalPlannedHa!
+            : a.totalPlannedHa! - b.totalPlannedHa!;
+        }
+        const blocksA = a.blockCount ?? 0;
+        const blocksB = b.blockCount ?? 0;
+        if (blocksA !== blocksB) {
+          return fomSort === "size_desc"
+            ? blocksB - blocksA
+            : blocksA - blocksB;
+        }
+      }
       if (fomSort === "risk") {
         const rankA = a.riskAssessment?.rank ?? 0;
         const rankB = b.riskAssessment?.rank ?? 0;
@@ -942,80 +951,6 @@ export default function ForestryMapExplorer() {
       }
     },
     [updateMapHighlight]
-  );
-
-  // Load optional local GeoJSON files only when toggled ON
-  const loadSingleLocalGeoJSON = useCallback(
-    async (map: maplibregl.Map, file: LiveGeoJSONFile) => {
-      const sourceId = `local-source-${file.filename}`;
-      const fillId = `local-fill-${file.filename}`;
-      const lineId = `local-line-${file.filename}`;
-      if (map.getSource(sourceId)) return;
-
-      try {
-        const resp = await fetch(file.url);
-        if (!resp.ok) return;
-        const geojson = await resp.json();
-        const features = geojson.features || [];
-
-        let minLng = 180,
-          minLat = 90,
-          maxLng = -180,
-          maxLat = -90;
-        const visit = (coords: unknown) => {
-          if (!Array.isArray(coords)) return;
-          if (
-            coords.length >= 2 &&
-            typeof coords[0] === "number" &&
-            typeof coords[1] === "number"
-          ) {
-            if (coords[0] < minLng) minLng = coords[0];
-            if (coords[0] > maxLng) maxLng = coords[0];
-            if (coords[1] < minLat) minLat = coords[1];
-            if (coords[1] > maxLat) maxLat = coords[1];
-          } else {
-            for (const c of coords) visit(c);
-          }
-        };
-        for (const f of features) {
-          if (f.geometry?.coordinates) visit(f.geometry.coordinates);
-        }
-        if (minLng <= maxLng && minLat <= maxLat) {
-          setLiveLayerBounds((prev) => ({
-            ...prev,
-            [file.filename]: [minLng, minLat, maxLng, maxLat],
-          }));
-        }
-        setLiveFeatureCounts((prev) => ({
-          ...prev,
-          [file.filename]: features.length,
-        }));
-
-        if (map.getSource(sourceId)) return;
-        map.addSource(sourceId, { type: "geojson", data: geojson });
-        map.addLayer(
-          {
-            id: fillId,
-            type: "fill",
-            source: sourceId,
-            paint: { "fill-color": "#6366f1", "fill-opacity": 0.32 },
-          },
-          "active-fom-fill"
-        );
-        map.addLayer(
-          {
-            id: lineId,
-            type: "line",
-            source: sourceId,
-            paint: { "line-color": "#4338ca", "line-width": 1.2 },
-          },
-          "active-fom-fill"
-        );
-      } catch {
-        // Ignore optional local file load errors
-      }
-    },
-    []
   );
 
   // Initialize MapLibre GL map centered on British Columbia
@@ -1438,27 +1373,6 @@ export default function ForestryMapExplorer() {
     }
   }, [overlayOpacity]);
 
-  // Load/Toggle Optional Local GeoJSON files
-  useEffect(() => {
-    const map = mapRef.current;
-    if (!map || !map.isStyleLoaded()) return;
-    for (const file of liveFiles) {
-      const isOn = enabledLiveFiles[file.filename] === true;
-      const fillId = `local-fill-${file.filename}`;
-      const lineId = `local-line-${file.filename}`;
-      if (isOn && !map.getSource(`local-source-${file.filename}`)) {
-        loadSingleLocalGeoJSON(map, file);
-      } else {
-        if (map.getLayer(fillId)) {
-          map.setLayoutProperty(fillId, "visibility", isOn ? "visible" : "none");
-        }
-        if (map.getLayer(lineId)) {
-          map.setLayoutProperty(lineId, "visibility", isOn ? "visible" : "none");
-        }
-      }
-    }
-  }, [enabledLiveFiles, liveFiles, loadSingleLocalGeoJSON]);
-
   const handleJumpToRegion = useCallback((regionId: string) => {
     setSelectedRegionId(regionId);
     const region = BC_REGION_BOOKMARKS.find((r) => r.id === regionId);
@@ -1485,21 +1399,6 @@ export default function ForestryMapExplorer() {
     return () =>
       window.removeEventListener("bc-forestry:jump-region", onJumpRegion);
   }, [handleJumpToRegion]);
-
-  const handleFlyToLocalFile = (filename: string) => {
-    setEnabledLiveFiles((prev) => ({ ...prev, [filename]: true }));
-    const bbox = liveLayerBounds[filename];
-    if (bbox && mapRef.current) {
-      mapRef.current.fitBounds(
-        [
-          [bbox[0], bbox[1]],
-          [bbox[2], bbox[3]],
-        ],
-        { padding: 48, duration: 1200 }
-      );
-    }
-    setLayersOpen(false);
-  };
 
   const fomProjectsRef = useRef<FomProjectSummary[]>([]);
   useEffect(() => {
@@ -1812,6 +1711,52 @@ export default function ForestryMapExplorer() {
     a.download = `bc-forestry-evidence-${idSlug}.json`;
     a.click();
     URL.revokeObjectURL(url);
+  };
+
+  const activePresetId = useMemo(() => {
+    const enabledKeys = (
+      Object.keys(forestOverlays) as ForestOverlayKey[]
+    ).filter((k) => forestOverlays[k]);
+    const match = CITIZEN_MAP_PRESETS.find(
+      (preset) =>
+        preset.overlays.length === enabledKeys.length &&
+        preset.overlays.every((k) => forestOverlays[k])
+    );
+    return match?.id ?? null;
+  }, [forestOverlays]);
+
+  const applyCitizenPreset = (preset: CitizenMapPreset) => {
+    const isAlreadyActive = activePresetId === preset.id;
+    const nextOverlays: Record<ForestOverlayKey, boolean> = {
+      vri_old_growth: false,
+      vri_high_si: false,
+      vri_tall_canopy: false,
+      tap_deferrals: false,
+      ogma_legal: false,
+      bc_parks: false,
+      wha_approved: false,
+      uwr_approved: false,
+      community_watersheds: false,
+      wildfire_recent: false,
+      nr_regions: false,
+      nr_districts: false,
+      tsa_boundaries: false,
+    };
+    if (!isAlreadyActive) {
+      for (const k of preset.overlays) {
+        nextOverlays[k] = true;
+      }
+      if (preset.ensureStages?.length) {
+        setStageVisibility((prev) => {
+          const updated = { ...prev };
+          for (const st of preset.ensureStages!) {
+            updated[st] = true;
+          }
+          return updated;
+        });
+      }
+    }
+    setForestOverlays(nextOverlays);
   };
 
   const anyVriOverlayEnabled =
@@ -2157,8 +2102,48 @@ export default function ForestryMapExplorer() {
                   </div>
                 </div>
 
-                {/* Stackable BC-Wide VRI & Protected Area Overlays */}
+                {/* One-Click Citizen Map Presets */}
                 <div className="space-y-1.5">
+                  <div className="text-[11px] font-medium uppercase tracking-wider text-stone-500">
+                    Quick Presets
+                  </div>
+                  <div className="grid grid-cols-1 gap-1.5">
+                    {CITIZEN_MAP_PRESETS.map((preset) => {
+                      const isActive = activePresetId === preset.id;
+                      return (
+                        <button
+                          key={preset.id}
+                          type="button"
+                          onClick={() => applyCitizenPreset(preset)}
+                          className={`w-full text-left px-2.5 py-2 rounded-lg border transition-colors ${
+                            isActive
+                              ? "bg-[#143929] text-white border-[#143929]"
+                              : "bg-[#FAF8F4] text-stone-800 border-[#D8D1C2] hover:bg-[#F2EDE2]"
+                          }`}
+                        >
+                          <div className="flex items-center justify-between gap-2 text-xs font-semibold">
+                            <span>{preset.label}</span>
+                            {isActive && (
+                              <span className="text-[10px] font-medium opacity-85">
+                                Active
+                              </span>
+                            )}
+                          </div>
+                          <div
+                            className={`text-[11px] mt-0.5 ${
+                              isActive ? "text-emerald-100" : "text-stone-500"
+                            }`}
+                          >
+                            {preset.subtitle}
+                          </div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Stackable BC-Wide VRI & Protected Area Overlays */}
+                <div className="border-t border-stone-100 pt-3 space-y-1.5">
                   <div className="text-[11px] font-medium uppercase tracking-wider text-stone-500">
                     Standing Forest &amp; Conservation Layers
                   </div>
@@ -2269,76 +2254,6 @@ export default function ForestryMapExplorer() {
                     aria-label="Overlay layer opacity"
                     className="w-full accent-[#143929] cursor-pointer h-1.5"
                   />
-                </div>
-
-                {/* Optional Local GeoJSON Files (Default OFF) */}
-                <div className="border-t border-stone-100 pt-3 space-y-2">
-                  <div className="flex items-center justify-between">
-                    <span className="text-[11px] font-medium uppercase tracking-wider text-stone-500">
-                      Optional Local Files (public/data/)
-                    </span>
-                    <button
-                      onClick={fetchAvailableGeoJSONFiles}
-                      className="inline-flex items-center gap-1 text-[11px] font-medium text-emerald-800 hover:underline"
-                    >
-                      <RefreshCw className="w-3 h-3" />
-                      <span>Rescan</span>
-                    </button>
-                  </div>
-
-                  {liveFiles.length === 0 ? (
-                    <div className="text-xs text-stone-500">
-                      No local GeoJSON files found.
-                    </div>
-                  ) : (
-                    <div className="space-y-1.5 max-h-40 overflow-y-auto">
-                      {liveFiles.map((file) => {
-                        const isEnabled =
-                          enabledLiveFiles[file.filename] === true;
-                        const count = liveFeatureCounts[file.filename];
-                        return (
-                          <div
-                            key={file.filename}
-                            className="flex items-center justify-between gap-2 p-2 rounded-lg bg-[#FAF8F4] border border-stone-200/80"
-                          >
-                            <button
-                              onClick={() =>
-                                setEnabledLiveFiles((prev) => ({
-                                  ...prev,
-                                  [file.filename]: !isEnabled,
-                                }))
-                              }
-                              className="flex items-center gap-2 min-w-0 text-left"
-                            >
-                              {isEnabled ? (
-                                <CheckSquare className="w-3.5 h-3.5 text-emerald-700 shrink-0" />
-                              ) : (
-                                <Square className="w-3.5 h-3.5 text-stone-400 shrink-0" />
-                              )}
-                              <div className="min-w-0">
-                                <div className="text-xs font-mono text-stone-800 truncate">
-                                  {file.filename}
-                                </div>
-                                <div className="text-[11px] text-stone-500">
-                                  {count !== undefined
-                                    ? `${count.toLocaleString()} features`
-                                    : `${(file.sizeBytes / (1024 * 1024)).toFixed(1)} MB`}
-                                </div>
-                              </div>
-                            </button>
-
-                            <button
-                              onClick={() => handleFlyToLocalFile(file.filename)}
-                              className="inline-flex items-center gap-1 px-2 py-1 rounded bg-white border border-stone-300 hover:bg-stone-50 text-[11px] font-medium text-stone-700 shrink-0"
-                            >
-                              <Crosshair className="w-3 h-3" />
-                              <span>Fly to</span>
-                            </button>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  )}
                 </div>
               </div>
               </>
@@ -2546,12 +2461,16 @@ export default function ForestryMapExplorer() {
               />
             </div>
 
-            <div className="flex items-center justify-between gap-2 text-[11px]">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
               <div className="flex items-center gap-1">
                 <button
-                  onClick={() => setFomOnlyOpen(true)}
+                  type="button"
+                  onClick={() => {
+                    setFomOnlyOpen(true);
+                    setClosingSoonOnly(false);
+                  }}
                   className={`px-2 py-0.5 rounded font-medium ${
-                    fomOnlyOpen
+                    fomOnlyOpen && !closingSoonOnly
                       ? "bg-sky-100 text-sky-900"
                       : "text-stone-500 hover:text-stone-800"
                   }`}
@@ -2559,9 +2478,27 @@ export default function ForestryMapExplorer() {
                   Open
                 </button>
                 <button
-                  onClick={() => setFomOnlyOpen(false)}
+                  type="button"
+                  onClick={() => {
+                    setFomOnlyOpen(true);
+                    setClosingSoonOnly((v) => !v);
+                  }}
+                  className={`px-2 py-0.5 rounded font-medium tabular-nums ${
+                    closingSoonOnly
+                      ? "bg-amber-100 text-amber-950 border border-amber-300"
+                      : "text-stone-500 hover:text-stone-800"
+                  }`}
+                >
+                  Closing ≤7d ({closingSoonCount})
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setFomOnlyOpen(false);
+                    setClosingSoonOnly(false);
+                  }}
                   className={`px-2 py-0.5 rounded font-medium ${
-                    !fomOnlyOpen
+                    !fomOnlyOpen && !closingSoonOnly
                       ? "bg-stone-200 text-stone-900"
                       : "text-stone-500 hover:text-stone-800"
                   }`}
@@ -2574,12 +2511,20 @@ export default function ForestryMapExplorer() {
                 aria-label="Sort proposals"
                 value={fomSort}
                 onChange={(e) =>
-                  setFomSort(e.target.value as "risk" | "deadline")
+                  setFomSort(
+                    e.target.value as
+                      | "risk"
+                      | "deadline"
+                      | "size_desc"
+                      | "size_asc"
+                  )
                 }
                 className="bg-white text-stone-700 text-[11px] font-medium px-2 py-0.5 rounded border border-stone-200 focus:outline-none focus:border-emerald-700"
               >
                 <option value="risk">Sort: Highest Sensitivity</option>
                 <option value="deadline">Sort: Soonest Deadline</option>
+                <option value="size_desc">Sort: Largest Area (ha)</option>
+                <option value="size_asc">Sort: Smallest Area (ha)</option>
               </select>
             </div>
 
@@ -2794,7 +2739,11 @@ export default function ForestryMapExplorer() {
 
                     <div className="text-xs text-stone-500 mt-1.5 truncate">
                       {proj.district}
-                      {proj.totalPlannedHa ? ` · ${proj.totalPlannedHa} ha` : ""}
+                      {proj.totalPlannedHa
+                        ? ` · ${proj.totalPlannedHa.toLocaleString()} ha`
+                        : fomSort === "size_desc" || fomSort === "size_asc"
+                        ? " · Area N/A"
+                        : ""}
                       {proj.blockCount ? ` · ${proj.blockCount} blocks` : ""}
                       {nearLocation && proj.center
                         ? ` · ${Math.round(
@@ -3175,6 +3124,58 @@ export default function ForestryMapExplorer() {
                     <h2 className="text-base font-semibold text-stone-900 mt-1 leading-snug">
                       {activeCutblock.name}
                     </h2>
+
+                    {/* 4-Stage Logging Lifecycle Progress Bar */}
+                    {(() => {
+                      const activeStepIdx = LOGGING_LIFECYCLE_STEPS.findIndex(
+                        (s) => s.stage === activeCutblock.stage
+                      );
+                      const guidance = getLifecycleStageGuidance(
+                        activeCutblock.stage,
+                        activeCommentDeadline.isOpen
+                      );
+                      return (
+                        <div className="mt-2.5 bg-[#FAF8F4] border border-[#E5DFD2] rounded-lg p-2.5 space-y-1.5">
+                          <div className="grid grid-cols-4 gap-1">
+                            {LOGGING_LIFECYCLE_STEPS.map((step, idx) => {
+                              const isCurrent = idx === activeStepIdx;
+                              const isPast =
+                                activeStepIdx >= 0 && idx < activeStepIdx;
+                              return (
+                                <div
+                                  key={step.stage}
+                                  className={`rounded px-1.5 py-1 text-center border ${
+                                    isCurrent
+                                      ? "bg-[#143929] text-white border-[#143929]"
+                                      : isPast
+                                      ? "bg-[#ECE7DA] text-stone-700 border-[#D8D1C2]"
+                                      : "bg-white text-stone-400 border-stone-200"
+                                  }`}
+                                >
+                                  <div className="text-[10px] font-semibold leading-tight truncate">
+                                    {step.label}
+                                  </div>
+                                  <div
+                                    className={`text-[9px] leading-tight truncate mt-0.5 ${
+                                      isCurrent
+                                        ? "text-emerald-100"
+                                        : isPast
+                                        ? "text-stone-500"
+                                        : "text-stone-400"
+                                    }`}
+                                  >
+                                    {step.sublabel}
+                                  </div>
+                                </div>
+                              );
+                            })}
+                          </div>
+                          <p className="text-[11px] text-stone-600 leading-snug">
+                            {guidance}
+                          </p>
+                        </div>
+                      );
+                    })()}
                     <div className="mt-3 divide-y divide-stone-100 text-xs">
                       {(activeCutblock.licensee ||
                         selectedFomProject?.fspHolder) && (
@@ -3393,6 +3394,21 @@ export default function ForestryMapExplorer() {
 
                 {inspectResult.forest.hasInventory ? (
                   <>
+                    {(() => {
+                      const plainSummary = buildPlainEnglishStandSummary(
+                        inspectResult.forest,
+                        inspectResult.designations
+                      );
+                      if (!plainSummary) return null;
+                      return (
+                        <div className="bg-[#F4F1E8] border border-[#DCD5C5] rounded-md px-3 py-2.5 text-xs text-stone-800 leading-relaxed">
+                          <span className="font-semibold text-[#11241C]">
+                            In plain English:{" "}
+                          </span>
+                          <span>{plainSummary}</span>
+                        </div>
+                      );
+                    })()}
                     <div className="grid grid-cols-2 gap-2.5">
                       <div className="bg-[#F8F5EE] border border-[#E5DFD2] border-l-2 border-l-[#2D624B]/60 rounded-lg p-3">
                         <div className="flex items-center justify-between gap-1 text-[10px] font-semibold uppercase tracking-wider text-stone-500">
@@ -3661,7 +3677,11 @@ export default function ForestryMapExplorer() {
                   rel="noopener noreferrer"
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-[#143929] hover:bg-[#1D523B] text-white text-xs font-semibold transition-colors shadow-sm"
                 >
-                  <span>Open Official BC Comment Portal</span>
+                  <span>
+                    {activeCutblock.stage === "fom_proposed"
+                      ? "Open Official BC Comment Portal"
+                      : "View Original FOM Record"}
+                  </span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               )}

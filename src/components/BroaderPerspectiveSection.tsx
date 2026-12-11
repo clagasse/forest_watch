@@ -3,7 +3,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
-  AuditedRegionalDataFile,
   BC_NATURAL_RESOURCE_REGIONS,
   EcologicalRiskCategory,
   FomProjectSummary,
@@ -79,8 +78,6 @@ export default function BroaderPerspectiveSection() {
   > | null>(null);
   const [preassessedAt, setPreassessedAt] = useState<string | null>(null);
   const [fomError, setFomError] = useState<boolean>(false);
-  const [auditedRegional, setAuditedRegional] =
-    useState<AuditedRegionalDataFile | null>(null);
 
   const loadLiveProposals = useCallback(async () => {
     setFomError(false);
@@ -113,19 +110,7 @@ export default function BroaderPerspectiveSection() {
     };
     window.addEventListener("bc-forestry:foms-updated", handleFomsUpdated);
 
-    let active = true;
-    fetch("/data/regional_context_audited.json")
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (!active || !data || !Array.isArray(data.regions)) return;
-        setAuditedRegional(data as AuditedRegionalDataFile);
-      })
-      .catch(() => {
-        // Optional audited regional table not generated locally
-      });
-
     return () => {
-      active = false;
       window.removeEventListener("bc-forestry:foms-updated", handleFomsUpdated);
     };
   }, [loadLiveProposals]);
@@ -314,13 +299,6 @@ export default function BroaderPerspectiveSection() {
       regionalSummaries.rows.find((r) => r.regionId === selectedRegionId) ||
       regionalSummaries.rows[0],
     [regionalSummaries, selectedRegionId]
-  );
-
-  const activeRegionAudited = useMemo(
-    () =>
-      auditedRegional?.regions.find((r) => r.regionId === selectedRegionId) ||
-      null,
-    [auditedRegional, selectedRegionId]
   );
 
   const handleZoomToRegionOnMap = (regionId: string) => {
@@ -853,37 +831,13 @@ export default function BroaderPerspectiveSection() {
               </div>
             </div>
 
-            {activeRegionAudited ? (
-              <div className="bg-emerald-50/70 border border-emerald-200 rounded-lg p-3 text-xs text-emerald-950 space-y-1">
-                <div className="font-semibold">
-                  Audited Regional Old-Growth Summary (
-                  {auditedRegional?.generatedAt.slice(0, 10)})
-                </div>
-                <div>
-                  Total Old Growth:{" "}
-                  <strong>{formatHa(activeRegionAudited.totalOldGrowthHa)}</strong>{" "}
-                  · Permanently Protected (Parks + Protected Old-Growth Areas):{" "}
-                  <strong>
-                    {formatHa(
-                      activeRegionAudited.permanentlyProtectedOldGrowthHa
-                    )}{" "}
-                    ({activeRegionAudited.permanentlyProtectedPct}%)
-                  </strong>{" "}
-                  · 2021 Recommended Deferrals:{" "}
-                  <strong>
-                    {formatHa(activeRegionAudited.tapRecommendedDeferralHa)}
-                  </strong>
-                </div>
-              </div>
-            ) : (
-              <div className="bg-[#F4F1E8] border border-[#DCD5C5] rounded-md p-3 text-xs text-stone-700 leading-relaxed">
-                <strong>Why regional old-growth totals aren&apos;t listed here:</strong>{" "}
-                Official provincial old-growth totals are published
-                province-wide rather than by region. Rather than showing rough
-                guesses, this table reports only verified live logging proposals
-                and cutblock areas for each region.
-              </div>
-            )}
+            <div className="bg-[#F4F1E8] border border-[#DCD5C5] rounded-md p-3 text-xs text-stone-700 leading-relaxed">
+              <strong>Why regional old-growth totals aren&apos;t listed here:</strong>{" "}
+              Official provincial old-growth totals are published
+              province-wide rather than by region. Rather than showing rough
+              guesses, this table reports only verified live logging proposals
+              and cutblock areas for each region.
+            </div>
           </div>
 
           {/* 8-Region Live Comparison Table */}

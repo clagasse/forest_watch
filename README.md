@@ -54,7 +54,6 @@ An independent, citizen-built open-data geospatial web application for exploring
 | `/api/inspect` | API | Parallel DataBC WFS point/polygon inspection + Methodology `v2.1` risk assessment |
 | `/api/wms` | API | Proxies DataBC WMS tiles with custom OGC `SLD_BODY` styling and BC bounding-box guard |
 | `/api/geocode` | API | Proxies BC Address Geocoder lookups for the "What's Near Me?" radius filter |
-| `/api/geojson-files` | API | Lists bundled reference GeoJSON datasets under `public/data/` |
 
 ---
 
