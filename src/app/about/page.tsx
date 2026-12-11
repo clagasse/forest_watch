@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
 import { BCGW_LAYER_CATALOG } from "@/data/bcForestryData";
-import { ExternalLink, ArrowLeft, Mail, Rss } from "lucide-react";
+import { ExternalLink, ArrowLeft, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About & Help",
@@ -12,16 +12,16 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "";
+  const contactEmail =
+    process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "contact@forest-watch.ca";
   const feedbackUrl = process.env.NEXT_PUBLIC_FEEDBACK_URL?.trim() || "";
-  const hasFeedbackChannel = Boolean(contactEmail || feedbackUrl);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F7F4EC] text-[#1A201D]">
+    <div className="min-h-screen flex flex-col bg-[#F5F3EE] text-[#1A201D]">
       <SiteHeader />
 
-      <div className="topo-banner border-b border-[#E2DCCE]">
-        <div className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-7">
+      <div className="topo-banner border-b border-[#DCD5C5]">
+        <div className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-6">
           <Link
             href="/"
             className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1D523B] hover:text-[#11241C] transition-colors"
@@ -29,10 +29,7 @@ export default function AboutPage() {
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Map Explorer</span>
           </Link>
-          <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1D523B] mt-3">
-            User Guide &amp; Data Sources
-          </div>
-          <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[#11241C] tracking-tight mt-1">
+          <h1 className="font-serif text-2xl sm:text-3xl font-normal text-[#11241C] tracking-[-0.015em] mt-2">
             About &amp; Help
           </h1>
           <p className="text-sm text-stone-600 mt-2 leading-relaxed">
@@ -46,7 +43,7 @@ export default function AboutPage() {
       <main className="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 space-y-6">
 
         {/* 1. What This Site Does & Why It Exists */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-3 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-3">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             1. What This Site Does
           </h2>
@@ -69,18 +66,17 @@ export default function AboutPage() {
             rating (Methods v2.1) and organized around BC&apos;s 8 official
             forestry regions.
           </p>
-          <div className="bg-[#F6F3EB] border border-[#E4DEC9] border-l-[3px] border-l-[#1D523B] rounded-lg p-3.5 text-xs text-stone-700 leading-relaxed">
+          <div className="bg-[#F4F1E8] border border-[#DCD5C5] rounded-md p-3.5 text-xs text-stone-700 leading-relaxed">
             <strong className="text-[#11241C]">Why this app exists:</strong> BC
-            Forestry Watch was built independently by a concerned British
-            Columbia citizen to make public forestry data accessible,
-            understandable, and transparent—and to encourage constructive,
-            evidence-based civic engagement in how BC&apos;s public forests are
-            stewarded.
+            Forestry Watch was built independently by a British Columbia citizen
+            to make public forestry data accessible, understandable, and
+            transparent—and to encourage constructive, evidence-based civic
+            engagement in how BC&apos;s public forests are stewarded.
           </div>
         </section>
 
         {/* 2. How to Use the Map */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-3 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-3">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             2. How to Use the Map
           </h2>
@@ -118,7 +114,7 @@ export default function AboutPage() {
         {/* 3. Ways to Have Your Say in BC Forestry */}
         <section
           id="take-action"
-          className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-5 shadow-[0_1px_3px_rgba(16,42,32,0.04)] scroll-mt-20"
+          className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-5 scroll-mt-20"
         >
           <div>
             <h2 className="font-serif text-lg font-semibold text-[#11241C]">
@@ -325,7 +321,7 @@ export default function AboutPage() {
         </section>
 
         {/* 4. Guide to Cutblock Stages & Forest Terms */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-5 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-5">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             4. Guide to Logging Stages &amp; Forest Terms
           </h2>
@@ -454,7 +450,7 @@ export default function AboutPage() {
         </section>
 
         {/* 5. Official BC Government Data Sources */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-4 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-serif text-lg font-semibold text-[#11241C]">
               5. Official BC Government Data Sources
@@ -514,7 +510,7 @@ export default function AboutPage() {
         </section>
 
         {/* 6. Data License & Independence */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-2.5 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-2.5">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             6. Data License &amp; Independence
           </h2>
@@ -539,107 +535,71 @@ export default function AboutPage() {
           </p>
         </section>
 
-        {/* 7. Subscribe, Report a Data Issue & Feedback */}
+        {/* 7. Report a Data Issue & Contact */}
         <section
           id="feedback"
-          className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-3 shadow-[0_1px_3px_rgba(16,42,32,0.04)] scroll-mt-20"
+          className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-3 scroll-mt-20"
         >
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
-            7. Subscribe, Report a Data Issue &amp; Feedback
+            7. Report a Data Issue &amp; Contact
           </h2>
           <div className="space-y-3 text-sm text-stone-700 leading-relaxed">
             <p>
-              <strong>Subscribe via RSS:</strong> Watershed groups,
-              journalists, and residents can follow newly opened 30-day logging
-              proposals without creating an account or sharing an email address.
-              Copy the feed link below and paste it into any free RSS reader
-              (such as Feedly, NetNewsWire, Inoreader, or a Slack/Discord RSS
-              integration):
+              Local foresters, biologists, and residents are encouraged to flag
+              data discrepancies, broken links, or feature ideas. When reporting
+              a site-specific issue, please include the{" "}
+              <strong>FOM Proposal ID</strong>, coordinates (or{" "}
+              <strong>Copy Share Link</strong>), or the{" "}
+              <strong>Evidence JSON</strong> downloaded from the Technical Audit
+              drawer.
             </p>
-            <div className="flex flex-wrap items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2.5 pt-0.5">
               <a
-                href="/api/feed.xml"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#FAF8F4] border border-[#D8D1C2] text-emerald-900 hover:bg-[#F2EDE2] text-xs font-semibold transition-colors"
+                href={`mailto:${contactEmail}?subject=${encodeURIComponent(
+                  "BC Forestry Watch — Data Issue / Feedback"
+                )}&body=${encodeURIComponent(
+                  "FOM Proposal ID or Share Link:\n\nWhat you noticed:\n"
+                )}`}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#143929] hover:bg-[#1D523B] text-white text-xs font-semibold transition-colors"
               >
-                <Rss className="w-3.5 h-3.5" />
-                <span>BC Forestry Watch RSS Feed (/api/feed.xml)</span>
+                <Mail className="w-3.5 h-3.5" />
+                <span>Email {contactEmail}</span>
               </a>
-              <span className="text-xs text-stone-600">
-                Optional filters:{" "}
-                <code className="text-xs bg-[#F4F0E6] px-1.5 py-0.5 rounded">
-                  /api/feed.xml?region=west-coast&amp;minRisk=high
-                </code>
-              </span>
+              {feedbackUrl && (
+                <a
+                  href={feedbackUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#FAF8F4] hover:bg-[#F2EDE2] text-[#143929] border border-[#D8D1C2] text-xs font-semibold transition-colors"
+                >
+                  <span>Open Feedback / Issue Tracker</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              )}
             </div>
-
-            {hasFeedbackChannel ? (
-              <div className="pt-1 space-y-2.5">
-                <p>
-                  <strong>Report a Map Anomaly or Suggest a Feature:</strong>{" "}
-                  Local foresters, biologists, and residents are encouraged to
-                  flag data discrepancies, broken links, or feature ideas. When
-                  reporting a site-specific issue, please include the{" "}
-                  <strong>FOM Proposal ID</strong>, coordinates (or{" "}
-                  <strong>Copy Share Link</strong>), or the{" "}
-                  <strong>Evidence JSON</strong> downloaded from the Technical
-                  Audit drawer.
-                </p>
-                <div className="flex flex-wrap items-center gap-2.5">
-                  {contactEmail && (
-                    <a
-                      href={`mailto:${contactEmail}?subject=${encodeURIComponent(
-                        "BC Forestry Watch Feedback"
-                      )}`}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#143929] hover:bg-[#1D523B] text-white text-xs font-semibold transition-colors"
-                    >
-                      <Mail className="w-3.5 h-3.5" />
-                      <span>Email {contactEmail}</span>
-                    </a>
-                  )}
-                  {feedbackUrl && (
-                    <a
-                      href={feedbackUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={
-                        contactEmail
-                          ? "inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#FAF8F4] hover:bg-[#F2EDE2] text-[#143929] border border-[#D8D1C2] text-xs font-semibold transition-colors"
-                          : "inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#143929] hover:bg-[#1D523B] text-white text-xs font-semibold transition-colors"
-                      }
-                    >
-                      <span>Open Feedback / Issue Tracker</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
-                  )}
-                </div>
-              </div>
-            ) : (
-              <p className="text-xs text-stone-600 pt-1">
-                <strong>Report a Data or Boundary Issue:</strong> A direct
-                contact email or issue tracker has not been configured on this
-                deployment yet. To verify official cutblock boundaries or submit
-                formal feedback on an active proposal, visit the{" "}
-                <a
-                  href="https://fom.nrs.gov.bc.ca/public/projects"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-emerald-800 hover:underline font-medium"
-                >
-                  BC FOM Portal
-                </a>
-                ; to report suspected forestry compliance issues on public
-                Crown land, contact the{" "}
-                <a
-                  href="https://www.bcfpb.ca"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-emerald-800 hover:underline font-medium"
-                >
-                  Forest Practices Board
-                </a>
-                .
-              </p>
-            )}
+            <p className="text-xs text-stone-600 pt-1">
+              Note: Formal public comments on active logging proposals must be
+              submitted through the{" "}
+              <a
+                href="https://fom.nrs.gov.bc.ca/public/projects"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-emerald-800 hover:underline font-medium"
+              >
+                BC FOM Portal
+              </a>
+              ; suspected forestry compliance issues on public Crown land can be
+              reported to the{" "}
+              <a
+                href="https://www.bcfpb.ca"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-emerald-800 hover:underline font-medium"
+              >
+                Forest Practices Board
+              </a>
+              .
+            </p>
           </div>
         </section>
 

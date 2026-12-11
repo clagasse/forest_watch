@@ -21,12 +21,11 @@ An independent, citizen-built open-data geospatial web application for exploring
   - Search any BC town or street address via the BC Address Geocoder to filter open proposals within **25 km**, **50 km**, or **100 km**.
 - **Civic Engagement & Sharing Tools**
   - **Draft Comment / MLA & Minister Letter (`CommentDraftModal`):** Generates a site-specific public comment or letter to your MLA and the Minister of Forests in the browser.
-  - **Shareable Deep Links:** Selecting a proposal or clicking the map updates URL parameters (`?fomId=...` or `?lat=...&lng=...&z=...`), with a one-click **Copy Share Link** button.
-  - **Filterable RSS 2.0 Feed (`/api/feed.xml`):** Subscribe to newly opened 30-day proposals in any RSS reader (supports `?region=` and `?minRisk=` filters).
+  - **Filterable Open Proposals & Shareable Deep Links:** Selecting a proposal or clicking the map updates URL parameters (`?fomId=...` or `?lat=...&lng=...&z=...`), with a one-click **Copy Share Link** button.
   - **Mobile-Optimized Layout:** Sticky **Map | Proposals | Details** mobile switcher, floating inspection bar, bottom-sheet layers drawer, and touch-friendly tooltips.
 - **Plain-Language Guides**
   - **`/forest-metrics`:** Old-growth definitions, **Published Thresholds vs. Tier-1 Screening Heuristics**, Methodology `v2.1` scoring rules, and peer-reviewed literature citations.
-  - **`/about`:** Citizen-built mission, **5 Civic Engagement Channels (`#take-action`)**, step-by-step guide, official DataBC layer catalog, and RSS/feedback links (`#feedback`).
+  - **`/about`:** Citizen-built mission, **5 Civic Engagement Channels (`#take-action`)**, step-by-step guide, official DataBC layer catalog, and data-issue reporting (`#feedback`).
 
 ---
 
@@ -49,13 +48,12 @@ An independent, citizen-built open-data geospatial web application for exploring
 | --- | --- | --- |
 | `/` | Page | Interactive Map Explorer, Open FOM Proposals list, Inspector, and Regional Summary |
 | `/forest-metrics` | Page | Old-growth science, Methodology `v2.1` scoring rules, and peer-reviewed citations |
-| `/about` | Page | Mission, civic engagement channels (`#take-action`), data catalog, RSS & feedback (`#feedback`) |
+| `/about` | Page | Mission, civic engagement channels (`#take-action`), data catalog, and feedback/contact (`#feedback`) |
 | `/api/fom-projects` | API | Serves pre-assessed open FOM proposals + regional catalog totals (`?refresh=1` gated in prod) |
 | `/api/fom-blocks` | API | Fetches cutblock polygons and metadata for a selected FOM proposal |
 | `/api/inspect` | API | Parallel DataBC WFS point/polygon inspection + Methodology `v2.1` risk assessment |
 | `/api/wms` | API | Proxies DataBC WMS tiles with custom OGC `SLD_BODY` styling and BC bounding-box guard |
 | `/api/geocode` | API | Proxies BC Address Geocoder lookups for the "What's Near Me?" radius filter |
-| `/api/feed.xml` | API | RSS 2.0 feed of open 30-day logging proposals (supports `?region=` and `?minRisk=`) |
 | `/api/geojson-files` | API | Lists bundled reference GeoJSON datasets under `public/data/` |
 
 ---
@@ -127,8 +125,8 @@ Zero environment variables are required to run or deploy the app. All variables 
 
 | Variable | Scope | Purpose |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | Public | Canonical base URL used in OpenGraph metadata and RSS `<link>` tags (defaults to `https://bc-forestry-watch.vercel.app`) |
-| `NEXT_PUBLIC_CONTACT_EMAIL` | Public | Renders a direct `Email ...` (`mailto:`) feedback button on `/about#feedback` |
+| `NEXT_PUBLIC_SITE_URL` | Public | Canonical base URL used in OpenGraph metadata (defaults to `https://forest-watch.ca`) |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Public | Overrides the direct `mailto:` reporting email on `/about#feedback` (defaults to `contact@forest-watch.ca`) |
 | `NEXT_PUBLIC_FEEDBACK_URL` | Public | Renders an external `Open Feedback / Issue Tracker` button (e.g., GitHub Issues or Google Form) on `/about#feedback` |
 | `FOM_REFRESH_SECRET` | Server | Bearer/query secret required to trigger `/api/fom-projects?refresh=1` in production |
 
@@ -136,7 +134,7 @@ Zero environment variables are required to run or deploy the app. All variables 
 
 ## Deploying to Vercel (Free Tier) + Custom Domain
 
-Because `/api/wms`, `/api/inspect`, `/api/fom-blocks`, `/api/geocode`, and `/api/feed.xml` run as Next.js server routes, **Vercel** (Hobby/Free tier) is recommended over static-only hosting:
+Because `/api/wms`, `/api/inspect`, `/api/fom-blocks`, and `/api/geocode` run as Next.js server routes, **Vercel** (Hobby/Free tier) is recommended over static-only hosting:
 
 1. Push this repository to GitHub.
 2. Import the repository in [Vercel](https://vercel.com/new) and click **Deploy** (no required environment variables).

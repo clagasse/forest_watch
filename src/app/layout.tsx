@@ -9,7 +9,7 @@ export const viewport: Viewport = {
 };
 
 const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://bc-forestry-watch.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL || "https://forest-watch.ca";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -50,7 +50,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="min-h-screen bg-[#F7F4EC] text-[#1A201D] antialiased selection:bg-[#143929] selection:text-[#F7F4EC]">
+      <body className="min-h-screen bg-[#F5F3EE] text-[#1A201D] antialiased selection:bg-[#143929] selection:text-[#F5F3EE]">
         {children}
         <Analytics />
       </body>

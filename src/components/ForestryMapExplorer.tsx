@@ -1836,7 +1836,7 @@ export default function ForestryMapExplorer() {
       {/* ===================================================================
           COMPACT WORKSPACE TOOLBAR (LIFECYCLE FILTERS + REGION + BASEMAP + LAYERS)
          =================================================================== */}
-      <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center justify-between gap-2.5 lg:gap-3 bg-white border border-[#DDD7C9] rounded-xl px-3 sm:px-4 py-2.5 shadow-[0_1px_3px_rgba(16,42,32,0.05)]">
+      <div className="flex flex-col lg:flex-row lg:flex-wrap lg:items-center justify-between gap-2.5 lg:gap-3 bg-white border border-[#D8D1C2] rounded-lg px-3 sm:px-4 py-2.5">
         {/* Left: Cutblock Lifecycle Stage Checkboxes */}
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5 -mx-1 px-1 flex-nowrap sm:flex-wrap w-full lg:w-auto">
           <span className="inline-flex items-center gap-1 text-[11px] font-medium uppercase tracking-wider text-stone-500 mr-1 shrink-0">
@@ -2362,12 +2362,9 @@ export default function ForestryMapExplorer() {
 
       {/* Collapsible 4-Step Interactive Quick Guide */}
       {guideOpen && (
-        <div className="bg-white border border-[#DDD7C9] border-l-[3px] border-l-[#1B4332] rounded-xl p-4 shadow-[0_1px_4px_rgba(16,42,32,0.06)] space-y-3">
+        <div className="bg-white border border-[#D8D1C2] rounded-lg p-4 space-y-3">
           <div className="flex items-center justify-between gap-2">
             <div>
-              <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1D523B]">
-                Explorer Quick Guide
-              </div>
               <h3 className="font-serif text-sm font-semibold text-[#11241C]">
                 How to Inspect Proposed Logging &amp; Standing Forests
               </h3>
@@ -2450,7 +2447,7 @@ export default function ForestryMapExplorer() {
       )}
 
       {/* Sticky Mobile Pane Switcher */}
-      <div className="grid grid-cols-3 gap-1 bg-white border border-[#DDD7C9] p-1 rounded-xl shadow-sm lg:hidden sticky top-[60px] z-30">
+      <div className="grid grid-cols-3 gap-1 bg-white border border-[#D8D1C2] p-1 rounded-lg lg:hidden sticky top-[60px] z-30">
         <button
           type="button"
           onClick={() => setMobilePane("map")}
@@ -2517,7 +2514,7 @@ export default function ForestryMapExplorer() {
         <aside
           className={`${
             mobilePane === "proposals" ? "flex" : "hidden"
-          } lg:flex bg-white border border-[#DDD7C9] border-t-2 border-t-[#1B4332] rounded-xl flex-col h-[70dvh] min-h-[440px] lg:h-[680px] overflow-hidden shadow-[0_1px_4px_rgba(16,42,32,0.05)]`}
+          } lg:flex bg-white border border-[#D8D1C2] rounded-lg flex-col h-[70dvh] min-h-[440px] lg:h-[680px] overflow-hidden`}
         >
           <div className="px-4 py-3 border-b border-[#E3DDD0] bg-[#F4F0E6]/85 space-y-2.5">
             <div className="flex items-center justify-between">
@@ -2828,7 +2825,7 @@ export default function ForestryMapExplorer() {
         <div
           className={`${
             mobilePane === "map" ? "block" : "hidden"
-          } lg:block relative h-[62dvh] min-h-[420px] lg:h-[680px] rounded-xl overflow-hidden border border-[#CFC8B8] bg-[#EFECE2] shadow-[0_2px_10px_rgba(16,42,32,0.07)]`}
+          } lg:block relative h-[62dvh] min-h-[420px] lg:h-[680px] rounded-lg overflow-hidden border border-[#CFC8B8] bg-[#EFECE2]`}
         >
           <div ref={mapContainerRef} className="w-full h-full" />
 
@@ -2842,7 +2839,7 @@ export default function ForestryMapExplorer() {
           <div
             onClick={(e) => e.stopPropagation()}
             onMouseDown={(e) => e.stopPropagation()}
-            className={`absolute right-3 z-20 max-w-[calc(100%-24px)] sm:max-w-[275px] bg-[#FAF8F2]/95 backdrop-blur-sm border border-[#DDD7C9] rounded-xl shadow-md text-[11px] text-stone-700 pointer-events-auto overflow-hidden transition-all ${
+            className={`absolute right-3 z-20 max-w-[calc(100%-24px)] sm:max-w-[275px] bg-[#FAF8F2]/95 backdrop-blur-sm border border-[#D8D1C2] rounded-lg shadow-md text-[11px] text-stone-700 pointer-events-auto overflow-hidden transition-all ${
               (inspectResult || inspectLoading) && !mobileBannerDismissed
                 ? "bottom-[84px] lg:bottom-3"
                 : "bottom-3"
@@ -3055,7 +3052,7 @@ export default function ForestryMapExplorer() {
         <aside
           className={`${
             mobilePane === "details" ? "flex" : "hidden"
-          } lg:flex bg-white border border-[#DDD7C9] border-t-2 border-t-[#1B4332] rounded-xl p-4 sm:p-5 min-h-[420px] lg:h-[680px] overflow-y-auto flex-col justify-between shadow-[0_1px_4px_rgba(16,42,32,0.05)]`}
+          } lg:flex bg-white border border-[#D8D1C2] rounded-lg p-4 sm:p-5 min-h-[420px] lg:h-[680px] overflow-y-auto flex-col justify-between`}
         >
           <div className="lg:hidden mb-3 pb-2 border-b border-stone-100 flex items-center justify-between">
             <button

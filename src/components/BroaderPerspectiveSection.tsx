@@ -340,12 +340,9 @@ export default function BroaderPerspectiveSection() {
       {/* Section Header + Province-Wide vs. By Region Selector */}
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div className="max-w-2xl">
-          <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1D523B]">
-            Provincial Context · Benchmarks &amp; Live Proposals
-          </div>
           <h2
             id="regional-context-heading"
-            className="font-serif text-xl sm:text-2xl font-semibold text-[#11241C] tracking-tight mt-1"
+            className="font-serif text-xl sm:text-2xl font-normal text-[#11241C] tracking-[-0.015em]"
           >
             The Bigger Picture Across BC
           </h2>
@@ -356,7 +353,7 @@ export default function BroaderPerspectiveSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 sm:inline-flex items-center bg-white border border-[#DDD7C9] p-1 rounded-xl shadow-[0_1px_3px_rgba(16,42,32,0.05)] w-full sm:w-auto">
+        <div className="grid grid-cols-2 sm:inline-flex items-center bg-white border border-[#D8D1C2] p-1 rounded-lg w-full sm:w-auto">
           <button
             onClick={() => setViewMode("bc-wide")}
             className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors text-center ${
@@ -401,7 +398,7 @@ export default function BroaderPerspectiveSection() {
         <div className="space-y-5">
           {/* Row 1: 4 Plain-Language Provincial Benchmarks & Live Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
-            <div className="bg-white border border-[#DDD7C9] border-t-[3px] border-t-[#1B4332] rounded-xl p-4 shadow-[0_1px_3px_rgba(16,42,32,0.05)] flex flex-col justify-between">
+            <div className="bg-white border border-[#D8D1C2] rounded-lg p-4 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-[#F2EDE2] text-stone-700">
@@ -428,7 +425,7 @@ export default function BroaderPerspectiveSection() {
               </div>
             </div>
 
-            <div className="bg-white border border-[#DDD7C9] border-t-[3px] border-t-[#3B7A57] rounded-xl p-4 shadow-[0_1px_3px_rgba(16,42,32,0.05)] flex flex-col justify-between">
+            <div className="bg-white border border-[#D8D1C2] rounded-lg p-4 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-[#F2EDE2] text-stone-700">
@@ -455,7 +452,7 @@ export default function BroaderPerspectiveSection() {
               </div>
             </div>
 
-            <div className="bg-white border border-[#DDD7C9] border-t-[3px] border-t-[#9C6621] rounded-xl p-4 shadow-[0_1px_3px_rgba(16,42,32,0.05)] flex flex-col justify-between">
+            <div className="bg-white border border-[#D8D1C2] rounded-lg p-4 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-[#F2EDE2] text-stone-700">
@@ -484,7 +481,7 @@ export default function BroaderPerspectiveSection() {
               </div>
             </div>
 
-            <div className="bg-white border border-[#DDD7C9] border-t-[3px] border-t-[#1D5B79] rounded-xl p-4 shadow-[0_1px_3px_rgba(16,42,32,0.05)] flex flex-col justify-between">
+            <div className="bg-white border border-[#D8D1C2] rounded-lg p-4 flex flex-col justify-between">
               <div>
                 <span className="text-[10px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded bg-sky-50 text-sky-900 border border-sky-200">
                   Live BC Proposals
@@ -512,7 +509,7 @@ export default function BroaderPerspectiveSection() {
 
           {/* Row 2: Plain-Language Context + Live Sensitivity Distribution */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-            <div className="lg:col-span-6 bg-white border border-[#DDD7C9] rounded-xl p-5 shadow-[0_1px_3px_rgba(16,42,32,0.05)] space-y-4">
+            <div className="lg:col-span-6 bg-white border border-[#D8D1C2] rounded-lg p-5 space-y-4">
               <div className="flex items-start justify-between gap-2">
                 <div>
                   <h3 className="font-serif text-sm font-semibold text-[#11241C]">
@@ -575,7 +572,7 @@ export default function BroaderPerspectiveSection() {
               </div>
             </div>
 
-            <div className="lg:col-span-6 bg-white border border-[#DDD7C9] rounded-xl p-5 shadow-[0_1px_3px_rgba(16,42,32,0.05)] flex flex-col justify-between space-y-4">
+            <div className="lg:col-span-6 bg-white border border-[#D8D1C2] rounded-lg p-5 flex flex-col justify-between space-y-4">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-2">
                   <div>
@@ -730,7 +727,7 @@ export default function BroaderPerspectiveSection() {
           </div>
 
           {/* Selected Region Live Detail Card */}
-          <div className="bg-white border border-[#DDD7C9] border-t-[3px] border-t-[#1B4332] rounded-xl p-5 shadow-[0_1px_3px_rgba(16,42,32,0.05)] space-y-4">
+          <div className="bg-white border border-[#D8D1C2] rounded-lg p-5 space-y-4">
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h3 className="font-serif text-base font-semibold text-[#11241C]">
@@ -879,7 +876,7 @@ export default function BroaderPerspectiveSection() {
                 </div>
               </div>
             ) : (
-              <div className="bg-[#F6F3EB] border border-[#E4DEC9] border-l-[3px] border-l-[#1D523B] rounded-lg p-3 text-xs text-stone-700 leading-relaxed">
+              <div className="bg-[#F4F1E8] border border-[#DCD5C5] rounded-md p-3 text-xs text-stone-700 leading-relaxed">
                 <strong>Why regional old-growth totals aren&apos;t listed here:</strong>{" "}
                 Official provincial old-growth totals are published
                 province-wide rather than by region. Rather than showing rough
@@ -890,7 +887,7 @@ export default function BroaderPerspectiveSection() {
           </div>
 
           {/* 8-Region Live Comparison Table */}
-          <div className="bg-white border border-[#DDD7C9] rounded-xl overflow-hidden shadow-[0_1px_3px_rgba(16,42,32,0.05)]">
+          <div className="bg-white border border-[#D8D1C2] rounded-lg overflow-hidden">
             <div className="px-5 py-3.5 border-b border-[#E3DDD0] flex flex-wrap items-center justify-between gap-2 bg-[#F4F0E6]/75">
               <div>
                 <h3 className="font-serif text-sm font-semibold text-[#11241C]">

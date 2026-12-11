@@ -89,11 +89,11 @@ const OFFICIAL_REFERENCES = [
 
 export default function ForestMetricsPage() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#F7F4EC] text-[#1A201D]">
+    <div className="min-h-screen flex flex-col bg-[#F5F3EE] text-[#1A201D]">
       <SiteHeader />
 
-      <div className="topo-banner border-b border-[#E2DCCE]">
-        <div className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-7">
+      <div className="topo-banner border-b border-[#DCD5C5]">
+        <div className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-6">
           <Link
             href="/"
             className="inline-flex items-center gap-1.5 text-xs font-medium text-[#1D523B] hover:text-[#11241C] transition-colors"
@@ -101,10 +101,7 @@ export default function ForestMetricsPage() {
             <ArrowLeft className="w-3.5 h-3.5" />
             <span>Back to Map Explorer</span>
           </Link>
-          <div className="text-[11px] font-semibold uppercase tracking-[0.14em] text-[#1D523B] mt-3">
-            Methodology &amp; Scientific Guide
-          </div>
-          <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-[#11241C] tracking-tight mt-1">
+          <h1 className="font-serif text-2xl sm:text-3xl font-normal text-[#11241C] tracking-[-0.015em] mt-2">
             Forest Metrics, Old Growth &amp; Methods
           </h1>
           <p className="text-sm text-stone-600 mt-2 leading-relaxed">
@@ -119,7 +116,7 @@ export default function ForestMetricsPage() {
       <main className="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 space-y-6">
 
         {/* 1. How Standing Forests Are Measured */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-4 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             1. How Standing Forests Are Measured
           </h2>
@@ -131,7 +128,7 @@ export default function ForestMetricsPage() {
             sample plots to estimate tree age, height, species mix, and growing
             productivity across public forest stands.
           </p>
-          <p className="text-xs text-stone-700 bg-[#F6F3EB] border border-[#E4DEC9] border-l-[3px] border-l-[#1D523B] rounded-lg p-3.5 leading-relaxed">
+          <p className="text-xs text-stone-700 bg-[#F4F1E8] border border-[#DCD5C5] rounded-md p-3.5 leading-relaxed">
             <strong>Survey Limitations to Keep in Mind:</strong> Provincial
             forest inventory numbers are stand-level averages (typically ±15–20%
             accuracy) updated periodically. In very old forests, Site Index can
@@ -215,7 +212,7 @@ export default function ForestMetricsPage() {
         </section>
 
         {/* 2. How Old Growth Is Defined Across BC */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-4 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             2. How Old Growth Is Defined &amp; Measured in BC
           </h2>
@@ -290,7 +287,7 @@ export default function ForestMetricsPage() {
         </section>
 
         {/* 3. The 2020 Review & 2021 Priority Deferrals */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-4 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             3. The 2020 Old Growth Review &amp; 2021 Deferral Mapping
           </h2>
@@ -349,7 +346,7 @@ export default function ForestMetricsPage() {
         {/* 4. Tier-1 Stand & Overlay Screening Index (Methods v2.1) */}
         <section
           id="risk-methodology"
-          className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-4 shadow-[0_1px_3px_rgba(16,42,32,0.04)] scroll-mt-20"
+          className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4 scroll-mt-20"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-serif text-lg font-semibold text-[#11241C]">
@@ -513,7 +510,7 @@ export default function ForestMetricsPage() {
             </div>
           </div>
 
-          <div className="bg-[#F6F3EB] border border-[#E4DEC9] border-l-[3px] border-l-[#1D523B] rounded-lg p-4 space-y-2">
+          <div className="bg-[#F4F1E8] border border-[#DCD5C5] rounded-md p-4 space-y-2">
             <h3 className="text-xs font-semibold uppercase tracking-wider text-stone-700">
               Key Assumptions &amp; Limitations
             </h3>
@@ -561,7 +558,7 @@ export default function ForestMetricsPage() {
         </section>
 
         {/* 5. Why BC Forestry Planning Regions Are Used */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-3 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-3">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             5. Why BC&apos;s 8 Official Forestry Regions Are Used
           </h2>
@@ -585,7 +582,7 @@ export default function ForestMetricsPage() {
         </section>
 
         {/* 6. Official Reports, Technical Methods & References */}
-        <section className="bg-white border border-[#DDD7C9] rounded-xl p-6 space-y-4 shadow-[0_1px_3px_rgba(16,42,32,0.04)]">
+        <section className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4">
           <h2 className="font-serif text-lg font-semibold text-[#11241C]">
             6. Official Reports, Technical Methods &amp; References
           </h2>

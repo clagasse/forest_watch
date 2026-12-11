@@ -297,13 +297,10 @@ export default function CommentDraftModal({
         aria-modal="true"
         aria-labelledby="draft-modal-title"
         onClick={(e) => e.stopPropagation()}
-        className="w-full sm:max-w-2xl bg-white border border-[#DDD7C9] rounded-t-2xl sm:rounded-2xl shadow-2xl max-h-[90dvh] flex flex-col overflow-hidden"
+        className="w-full sm:max-w-2xl bg-white border border-[#D8D1C2] rounded-t-xl sm:rounded-lg shadow-2xl max-h-[90dvh] flex flex-col overflow-hidden"
       >
         <div className="px-4 sm:px-5 py-3.5 border-b border-[#E3DDD0] bg-[#F4F0E6] flex items-center justify-between gap-3">
           <div>
-            <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#1D523B]">
-              Civic Action Helper
-            </div>
             <h2
               id="draft-modal-title"
               className="font-serif text-base font-semibold text-[#11241C]"

@@ -10,6 +10,7 @@ const config: Config = {
     extend: {
       fontFamily: {
         serif: [
+          "Charter",
           '"Iowan Old Style"',
           '"Palatino Linotype"',
           '"Book Antiqua"',
