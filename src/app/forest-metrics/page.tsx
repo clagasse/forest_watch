@@ -7,7 +7,7 @@ import { ArrowLeft, ExternalLink } from "lucide-react";
 export const metadata: Metadata = {
   title: "Old Growth & Forest Metrics",
   description:
-    "How BC old growth is defined by ecosystem, how soil productivity and tree height work, and the Tier-1 screening methodology (v2.1) with scientific citations.",
+    "How BC old growth is defined by ecosystem, how soil productivity and tree height work, and BC Forestry Watch Sensitivity Screening Methods (v2.1) with scientific citations.",
 };
 
 const OFFICIAL_REFERENCES = [
@@ -343,14 +343,14 @@ export default function ForestMetricsPage() {
           </p>
         </section>
 
-        {/* 4. Tier-1 Stand & Overlay Screening Index (Methods v2.1) */}
+        {/* 4. BC Forestry Watch Sensitivity Screening Methods (v2.1) */}
         <section
           id="risk-methodology"
           className="bg-white border border-[#D8D1C2] rounded-lg p-6 space-y-4 scroll-mt-20"
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="font-serif text-lg font-semibold text-[#11241C]">
-              4. Tier-1 Stand &amp; Overlay Screening Index (Methods v2.1)
+              4. BC Forestry Watch Sensitivity Screening Methods (v2.1)
             </h2>
             <span className="text-[11px] font-mono bg-[#F2EDE2] border border-[#DDD7C9] px-2 py-0.5 rounded text-stone-700">
               v2.1
@@ -359,10 +359,10 @@ export default function ForestMetricsPage() {
           <p className="text-sm text-stone-700 leading-relaxed">
             To help the public prioritize which logging proposals to review
             first, BC Forestry Watch assigns each proposal a transparent{" "}
-            <strong>Tier-1 Stand &amp; Overlay Screening Index</strong> using
-            exact point-in-polygon checks against official provincial maps. It
-            is designed for <em>public triage</em>—not as a full landscape
-            cumulative-effects assessment.
+            <strong>BC Forestry Watch Sensitivity Screening</strong> rating
+            using exact point-in-polygon checks against official provincial
+            maps. It is designed for <em>public triage</em>—not as a full
+            landscape cumulative-effects assessment.
           </p>
 
           <div className="overflow-x-auto">
@@ -453,7 +453,7 @@ export default function ForestMetricsPage() {
           {/* Published Standards vs. Custom Screening Heuristics */}
           <div className="border border-[#E5DFD2] rounded-lg overflow-hidden">
             <div className="bg-[#F4F0E6] px-3.5 py-2 text-[11px] font-semibold uppercase tracking-wider text-stone-700 border-b border-[#E5DFD2]">
-              Published Thresholds vs. Tier-1 Triage Heuristics
+              Published Thresholds vs. Custom Screening Heuristics
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 divide-y sm:divide-y-0 sm:divide-x divide-[#E5DFD2] text-xs">
               <div className="p-3.5 space-y-1.5">
@@ -484,7 +484,7 @@ export default function ForestMetricsPage() {
               </div>
               <div className="p-3.5 space-y-1.5">
                 <div className="font-semibold text-stone-800">
-                  Custom Tier-1 Screening Heuristics
+                  Custom Screening Heuristics
                 </div>
                 <ul className="list-disc pl-4 space-y-1 text-stone-600 leading-relaxed">
                   <li>
@@ -515,6 +515,14 @@ export default function ForestMetricsPage() {
               Key Assumptions &amp; Limitations
             </h3>
             <ul className="list-disc pl-5 space-y-1.5 text-xs text-stone-600 leading-relaxed">
+              <li>
+                <strong>Multi-Block Proposal Sampling:</strong> A single FOM
+                proposal can bundle dozens or hundreds of individual cutblocks.
+                List badges labeled <em>Peak</em> show the highest sensitivity
+                found across up to 5 representative sampled blocks—not every
+                block in the package. Select or click any individual cutblock on
+                the map to inspect and rate that specific stand.
+              </li>
               <li>
                 <strong>VRI Site Index Underestimation:</strong> Photo-interpreted
                 VRI Site Index systematically underestimates true soil fertility

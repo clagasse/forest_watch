@@ -72,7 +72,7 @@ export async function GET(request: NextRequest) {
     const fc = await queryBcgwWfs(
       {
         typeNames: "pub:WHSE_FOREST_TENURE.FOM_CUTBLOCK_SP",
-        count: "100",
+        count: "500",
         CQL_FILTER: `FOM_ID=${fomId}`,
       },
       12000
@@ -80,6 +80,26 @@ export async function GET(request: NextRequest) {
 
     const features = fc.features || [];
     const bounds = computeFeatureCollectionBounds(features);
+
+    const blocks = features
+      .map((feat, idx) => {
+        const p = feat.properties || {};
+        const id = String(p.CUT_BLOCK_ID || p.OBJECTID || `block-${idx + 1}`);
+        const name = String(p.NAME || `Cutblock ${id}`);
+        const areaHa = Number(getBlockArea(feat).toFixed(1));
+        const point = computeInteriorPoint(feat.geometry);
+        const blockBounds = computeFeatureCollectionBounds([feat]);
+        if (!point) return null;
+        return {
+          id,
+          name,
+          areaHa,
+          point,
+          bounds: blockBounds,
+        };
+      })
+      .filter((b): b is NonNullable<typeof b> => b !== null)
+      .sort((a, b) => b.areaHa - a.areaHa);
 
     const sampledBlocks = selectRepresentativeBlocks(features, 5);
     const blockPoints = sampledBlocks
@@ -237,6 +257,7 @@ export async function GET(request: NextRequest) {
         featureCollection: fc,
         bounds,
         centroid: primaryPoint,
+        blocks,
         inspection,
         projectScreening,
       },

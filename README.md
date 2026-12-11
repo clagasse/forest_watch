@@ -24,7 +24,7 @@ An independent, citizen-built open-data geospatial web application for exploring
   - **Filterable Open Proposals & Shareable Deep Links:** Selecting a proposal or clicking the map updates URL parameters (`?fomId=...` or `?lat=...&lng=...&z=...`), with a one-click **Copy Share Link** button.
   - **Mobile-Optimized Layout:** Sticky **Map | Proposals | Details** mobile switcher, floating inspection bar, bottom-sheet layers drawer, and touch-friendly tooltips.
 - **Plain-Language Guides**
-  - **`/forest-metrics`:** Old-growth definitions, **Published Thresholds vs. Tier-1 Screening Heuristics**, Methodology `v2.1` scoring rules, and peer-reviewed literature citations.
+  - **`/forest-metrics`:** Old-growth definitions, **BC Forestry Watch Sensitivity Screening Methods (`v2.1`)**, published thresholds vs. custom heuristics, and peer-reviewed literature citations.
   - **`/about`:** Citizen-built mission, **5 Civic Engagement Channels (`#take-action`)**, step-by-step guide, official DataBC layer catalog, and data-issue reporting (`#feedback`).
 
 ---

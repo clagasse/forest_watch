@@ -59,6 +59,14 @@ import CommentDraftModal from "@/components/CommentDraftModal";
 
 type BasemapId = "topo" | "satellite";
 
+interface FomBlockOption {
+  id: string;
+  name: string;
+  areaHa: number;
+  point: [number, number];
+  bounds: [number, number, number, number] | null;
+}
+
 const BASEMAPS: Record<
   BasemapId,
   { label: string; tiles: string[]; attribution: string }
@@ -578,6 +586,11 @@ export default function ForestryMapExplorer() {
   );
   const [selectedFomProject, setSelectedFomProject] =
     useState<FomProjectSummary | null>(null);
+  const [activeFomBlocks, setActiveFomBlocks] = useState<FomBlockOption[]>([]);
+  const [activeFomBounds, setActiveFomBounds] = useState<
+    [number, number, number, number] | null
+  >(null);
+  const [selectedBlockId, setSelectedBlockId] = useState<string>("");
 
   // Live Click-to-Inspect State
   const [inspectLoading, setInspectLoading] = useState<boolean>(false);
@@ -871,6 +884,9 @@ export default function ForestryMapExplorer() {
   const runLiveInspect = useCallback(
     async (lng: number, lat: number, skipUrlSync = false) => {
       if (!skipUrlSync) {
+        setActiveFomBlocks([]);
+        setActiveFomBounds(null);
+        setSelectedBlockId("");
         syncUrlParams({
           lat,
           lng,
@@ -1429,6 +1445,16 @@ export default function ForestryMapExplorer() {
       const data = await resp.json();
       const map = mapRef.current;
 
+      const blockList: FomBlockOption[] = Array.isArray(data.blocks)
+        ? data.blocks
+        : [];
+      const projectBounds: [number, number, number, number] | null =
+        Array.isArray(data.bounds) && data.bounds.length === 4
+          ? (data.bounds as [number, number, number, number])
+          : null;
+      setActiveFomBlocks(blockList);
+      setActiveFomBounds(projectBounds);
+
       if (map && map.isStyleLoaded()) {
         const fomSrc = map.getSource("active-fom-blocks") as
           | maplibregl.GeoJSONSource
@@ -1437,11 +1463,22 @@ export default function ForestryMapExplorer() {
           fomSrc.setData(data.featureCollection);
         }
 
-        if (Array.isArray(data.bounds) && data.bounds.length === 4) {
+        const isWidelyScattered =
+          projectBounds !== null &&
+          (Math.abs(projectBounds[2] - projectBounds[0]) > 0.45 ||
+            Math.abs(projectBounds[3] - projectBounds[1]) > 0.3);
+
+        if (isWidelyScattered && Array.isArray(data.centroid)) {
+          map.flyTo({
+            center: data.centroid as [number, number],
+            zoom: 12.8,
+            duration: 1200,
+          });
+        } else if (projectBounds) {
           map.fitBounds(
             [
-              [data.bounds[0], data.bounds[1]],
-              [data.bounds[2], data.bounds[3]],
+              [projectBounds[0], projectBounds[1]],
+              [projectBounds[2], projectBounds[3]],
             ],
             { padding: 80, maxZoom: 13.5, duration: 1200 }
           );
@@ -1452,6 +1489,14 @@ export default function ForestryMapExplorer() {
 
       if (data.inspection) {
         setInspectResult(data.inspection);
+        const inspectedId = data.inspection.cutblock?.id
+          ? String(data.inspection.cutblock.id).replace(/^FOM-\d+-/, "")
+          : "";
+        if (inspectedId && blockList.some((b) => b.id === inspectedId)) {
+          setSelectedBlockId(inspectedId);
+        } else {
+          setSelectedBlockId(blockList[0]?.id || "");
+        }
         if (data.inspection.riskAssessment) {
           setFomProjects((prev) =>
             prev.map((p) =>
@@ -1513,22 +1558,28 @@ export default function ForestryMapExplorer() {
 
     const features: GeoJSON.Feature<GeoJSON.Point>[] = filteredFomProjects
       .filter((p) => isFomOpenForComment(p) && Array.isArray(p.center))
-      .map((p) => ({
-        type: "Feature",
-        geometry: {
-          type: "Point",
-          coordinates: p.center!,
-        },
-        properties: {
-          fomId: p.fomId,
-          name: p.name,
-          district: p.district,
-          rank: p.riskAssessment?.rank ?? 0,
-          riskLabel:
-            RISK_BADGE_STYLES[p.riskAssessment?.category || "unassessed"]
-              .shortLabel,
-        },
-      }));
+      .map((p) => {
+        const cat = p.riskAssessment?.category || "unassessed";
+        const baseShort = RISK_BADGE_STYLES[cat].shortLabel;
+        const pinRiskLabel =
+          (p.blockCount ?? 0) > 1 && cat !== "unassessed"
+            ? `Peak: ${baseShort}`
+            : baseShort;
+        return {
+          type: "Feature",
+          geometry: {
+            type: "Point",
+            coordinates: p.center!,
+          },
+          properties: {
+            fomId: p.fomId,
+            name: p.name,
+            district: p.district,
+            rank: p.riskAssessment?.rank ?? 0,
+            riskLabel: pinRiskLabel,
+          },
+        };
+      });
 
     src.setData({ type: "FeatureCollection", features });
   }, [mapLoaded, filteredFomProjects, stageVisibility.fom_proposed]);
@@ -2718,13 +2769,20 @@ export default function ForestryMapExplorer() {
 
                     <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
                       <span
+                        title={
+                          (proj.blockCount ?? 0) > 1 && riskCat !== "unassessed"
+                            ? "Peak sensitivity found across up to 5 sampled cutblocks in this multi-block proposal"
+                            : undefined
+                        }
                         className={`inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full border ${riskStyle.badgeClass}`}
                       >
                         <span
                           className="w-1.5 h-1.5 rounded-full"
                           style={{ backgroundColor: riskStyle.dotColor }}
                         />
-                        {riskStyle.shortLabel}
+                        {(proj.blockCount ?? 0) > 1 && riskCat !== "unassessed"
+                          ? `Peak: ${riskStyle.shortLabel}`
+                          : riskStyle.shortLabel}
                       </span>
                       <span
                         className={`text-[10px] font-medium px-2 py-0.5 rounded-full border ${
@@ -2740,7 +2798,9 @@ export default function ForestryMapExplorer() {
                     <div className="text-xs text-stone-500 mt-1.5 truncate">
                       {proj.district}
                       {proj.totalPlannedHa
-                        ? ` · ${proj.totalPlannedHa.toLocaleString()} ha`
+                        ? ` · ${proj.totalPlannedHa.toLocaleString()} ha${
+                            (proj.blockCount ?? 0) > 1 ? " total" : ""
+                          }`
                         : fomSort === "size_desc" || fomSort === "size_asc"
                         ? " · Area N/A"
                         : ""}
@@ -3176,6 +3236,106 @@ export default function ForestryMapExplorer() {
                         </div>
                       );
                     })()}
+
+                    {/* Pinpoint Stand & Multi-Block Selector */}
+                    <div className="mt-2.5 space-y-2">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            mapRef.current?.flyTo({
+                              center: inspectResult.coordinates,
+                              zoom: 13.5,
+                              duration: 900,
+                            });
+                            if (
+                              typeof window !== "undefined" &&
+                              window.innerWidth < 1024
+                            ) {
+                              setMobilePane("map");
+                            }
+                          }}
+                          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-[#F4F1E8] hover:bg-[#EAE4D4] text-[#143929] border border-[#D8D1C2] text-[11px] font-medium transition-colors"
+                        >
+                          <MapPin className="w-3 h-3" />
+                          <span>Zoom to This Stand</span>
+                        </button>
+                        {activeFomBounds && activeFomBlocks.length > 1 && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              mapRef.current?.fitBounds(
+                                [
+                                  [activeFomBounds[0], activeFomBounds[1]],
+                                  [activeFomBounds[2], activeFomBounds[3]],
+                                ],
+                                { padding: 60, maxZoom: 13.5, duration: 900 }
+                              );
+                              if (
+                                typeof window !== "undefined" &&
+                                window.innerWidth < 1024
+                              ) {
+                                setMobilePane("map");
+                              }
+                            }}
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white hover:bg-stone-50 text-stone-700 border border-stone-200 text-[11px] font-medium transition-colors"
+                          >
+                            <span>Show All {activeFomBlocks.length} Blocks</span>
+                          </button>
+                        )}
+                      </div>
+
+                      {activeFomBlocks.length > 1 && (
+                        <div className="space-y-1">
+                          <label
+                            htmlFor="fom-block-picker"
+                            className="block text-[10px] font-semibold uppercase tracking-wider text-stone-500"
+                          >
+                            Jump to Cutblock ({activeFomBlocks.length} in
+                            proposal)
+                          </label>
+                          <select
+                            id="fom-block-picker"
+                            value={selectedBlockId}
+                            onChange={(e) => {
+                              const blk = activeFomBlocks.find(
+                                (b) => b.id === e.target.value
+                              );
+                              if (!blk) return;
+                              setSelectedBlockId(blk.id);
+                              if (blk.bounds) {
+                                mapRef.current?.fitBounds(
+                                  [
+                                    [blk.bounds[0], blk.bounds[1]],
+                                    [blk.bounds[2], blk.bounds[3]],
+                                  ],
+                                  { padding: 90, maxZoom: 13.8, duration: 900 }
+                                );
+                              } else {
+                                mapRef.current?.flyTo({
+                                  center: blk.point,
+                                  zoom: 13.5,
+                                  duration: 900,
+                                });
+                              }
+                              void runLiveInspect(
+                                blk.point[0],
+                                blk.point[1],
+                                true
+                              );
+                            }}
+                            className="w-full bg-white text-stone-800 text-xs px-2.5 py-1.5 rounded-md border border-[#D8D1C2] focus:outline-none focus:border-emerald-700"
+                          >
+                            {activeFomBlocks.map((blk) => (
+                              <option key={blk.id} value={blk.id}>
+                                {blk.name} ({blk.areaHa.toLocaleString()} ha)
+                              </option>
+                            ))}
+                          </select>
+                        </div>
+                      )}
+                    </div>
+
                     <div className="mt-3 divide-y divide-stone-100 text-xs">
                       {(activeCutblock.licensee ||
                         selectedFomProject?.fspHolder) && (
@@ -3204,7 +3364,9 @@ export default function ForestryMapExplorer() {
                       {activeCutblock.areaHa !== undefined && (
                         <div className="py-2 flex justify-between gap-3">
                           <span className="text-stone-500 shrink-0">
-                            Cutblock Area
+                            {(selectedFomProject?.blockCount ?? 0) > 1
+                              ? "This Cutblock Area"
+                              : "Cutblock Area"}
                           </span>
                           <span className="text-stone-900 font-medium text-right">
                             {activeCutblock.areaHa.toLocaleString()} ha (
@@ -3212,6 +3374,18 @@ export default function ForestryMapExplorer() {
                           </span>
                         </div>
                       )}
+                      {selectedFomProject?.totalPlannedHa !== undefined &&
+                        (selectedFomProject.blockCount ?? 0) > 1 && (
+                          <div className="py-2 flex justify-between gap-3">
+                            <span className="text-stone-500 shrink-0">
+                              Full Proposal Total
+                            </span>
+                            <span className="text-stone-900 font-medium text-right">
+                              {selectedFomProject.totalPlannedHa.toLocaleString()}{" "}
+                              ha ({selectedFomProject.blockCount} blocks)
+                            </span>
+                          </div>
+                        )}
                       {activeCutblock.harvestYear && (
                         <div className="py-2 flex justify-between gap-3">
                           <span className="text-stone-500 shrink-0">
@@ -3330,11 +3504,15 @@ export default function ForestryMapExplorer() {
                           className="w-2 h-2 rounded-full shrink-0"
                           style={{ backgroundColor: style.dotColor }}
                         />
-                        <span>{risk.label}</span>
+                        <span>
+                          {ps && ps.totalBlocks > 1 && risk.category !== "unassessed"
+                            ? `Peak: ${risk.label}`
+                            : risk.label}
+                        </span>
                         <InfoTooltip
                           label="About Sensitivity Rating"
-                          title="Tier-1 Stand & Overlay Screening Index (Methods v2.1)"
-                          content="Rule-based screening index combining tree age, growing productivity, ecosystem rarity, parks, protected old growth, wildlife habitat, winter ranges, drinking-water watersheds, and burn-severity-checked wildfires. Lower sensitivity does not mean zero impact."
+                          title="BC Forestry Watch Sensitivity Screening Methods (v2.1)"
+                          content="Screening method combining tree age, growing productivity, ecosystem rarity, parks, protected old growth, wildlife habitat, winter ranges, drinking-water watersheds, and burn-severity-checked wildfires. Lower sensitivity does not mean zero impact."
                           href="/forest-metrics#risk-methodology"
                           linkText="See full rating table →"
                         />
@@ -3352,13 +3530,31 @@ export default function ForestryMapExplorer() {
                     </div>
 
                     {ps && ps.totalBlocks > 1 && (
-                      <div className="text-[11px] font-medium bg-white/60 rounded px-2 py-1 border border-black/10">
-                        Checked {ps.sampledBlocks} of {ps.totalBlocks} proposed cutblocks
-                        (showing highest-sensitivity block
-                        {ps.minStandAge !== null && ps.maxStandAge !== null
-                          ? ` · tree ages ${ps.minStandAge}–${ps.maxStandAge} yrs`
-                          : ""}
-                        )
+                      <div className="text-[11px] bg-white/60 rounded px-2.5 py-1.5 border border-black/10 space-y-0.5">
+                        <div className="font-medium">
+                          Sampled {ps.sampledBlocks} of {ps.totalBlocks} cutblocks
+                          {ps.minStandAge !== null && ps.maxStandAge !== null
+                            ? ` · tree ages ${ps.minStandAge}–${ps.maxStandAge} yrs`
+                            : ""}
+                        </div>
+                        <div className="text-[10px] opacity-85">
+                          Breakdown:{" "}
+                          {(
+                            [
+                              ["very_high", "Very High"],
+                              ["high", "High"],
+                              ["moderate", "Moderate"],
+                              ["low", "Lower"],
+                            ] as const
+                          )
+                            .filter(([k]) => (ps.categoryCounts?.[k] ?? 0) > 0)
+                            .map(
+                              ([k, lbl]) => `${ps.categoryCounts[k]} ${lbl}`
+                            )
+                            .join(" · ") || "Assessed"}
+                          {" — "}showing highest-sensitivity block; select or click
+                          any block to rate it individually.
+                        </div>
                       </div>
                     )}
 
