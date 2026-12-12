@@ -1,168 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-12T05:13:21.838Z",
+  "generatedAt": "2026-12-12T21:39:34.121Z",
   "source": "fom_api",
   "totalProjects": 2353,
-  "openProjectsCount": 77,
-  "assessedProjectsCount": 74,
+  "openProjectsCount": 72,
+  "assessedProjectsCount": 69,
   "projects": [
-    {
-      "fomId": "3606",
-      "name": "K4F CP 017",
-      "fspHolder": "CLINTON & DISTRICT COMMUNITY FOREST OF BC LIMITED",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-12",
-      "commentCloseDate": "2026-12-12",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3606",
-      "center": [
-        -121.58755072400574,
-        51.14682317933658
-      ],
-      "blockCount": 13,
-      "totalPlannedHa": 282.1,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps a legally protected old-growth area (TRANS · CAR_RCA_8630).",
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Remnant Old Ecosystem (<10% historic old growth remaining in this BEC variant), Priority Big-Treed Old Growth).",
-          "Targets an ancient forest stand (274 yrs old in Interior Douglas-fir)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 13,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 4,
-          "high": 0,
-          "moderate": 0,
-          "low": 1,
-          "unassessed": 0
-        },
-        "minStandAge": 73,
-        "maxStandAge": 274,
-        "maxSiteIndex": 16.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 274,
-        "siteIndexMeters": 14.4,
-        "canopyHeightMeters": 31.4,
-        "becZone": "IDFdk3"
-      }
-    },
-    {
-      "fomId": "3617",
-      "name": "A98276 CP015",
-      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-12",
-      "commentCloseDate": "2026-12-12",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3617",
-      "center": [
-        -122.1509513800578,
-        52.08518912704911
-      ],
-      "blockCount": 8,
-      "totalPlannedHa": 168.3,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Targets fertile, high-productivity old growth (185 yrs old in Interior Douglas-fir; growing productivity 16.6 m, unusually high for this ecosystem (≥16 m))."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 8,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 3,
-          "high": 2,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 140,
-        "maxStandAge": 185,
-        "maxSiteIndex": 18.1,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 185,
-        "siteIndexMeters": 16.6,
-        "canopyHeightMeters": 32,
-        "becZone": "IDFdk3"
-      }
-    },
-    {
-      "fomId": "3618",
-      "name": "R24073 AM15 SEC A-H",
-      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-12",
-      "commentCloseDate": "2026-12-12",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3618",
-      "center": [
-        -122.104546999,
-        52.096824006
-      ],
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps a legally protected old-growth area (PERM · CAR_RCA_5186)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 1,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
     {
       "fomId": "3607",
       "name": "HFN Forestry 2027-01",
@@ -1465,7 +1309,7 @@
     {
       "fomId": "3645",
       "name": "NPFG-FOM-4",
-      "fspHolder": "GITXSAN FOREST LICENCE INC",
+      "fspHolder": "NORTHPAC FOREST LICENCE INC.",
       "district": "Skeena Region",
       "regionId": "skeena",
       "workflowState": "Commenting Open",
@@ -1935,110 +1779,6 @@
       }
     },
     {
-      "fomId": "3602",
-      "name": "2026-01",
-      "fspHolder": "ESK'ETEMC",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-12",
-      "commentCloseDate": "2026-12-12",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3602",
-      "center": [
-        -121.87859027435749,
-        51.95028701857627
-      ],
-      "blockCount": 1,
-      "totalPlannedHa": 4196.9,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (115 yrs old)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 115,
-        "maxStandAge": 115,
-        "maxSiteIndex": 11.3,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 115,
-        "siteIndexMeters": 11.3,
-        "canopyHeightMeters": 17.5,
-        "becZone": "IDFdk3"
-      }
-    },
-    {
-      "fomId": "3601",
-      "name": "CISAA Forestry LLP",
-      "fspHolder": "CISAA FORESTRY LLP",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-12",
-      "commentCloseDate": "2026-12-12",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3601",
-      "center": [
-        -124.75207232178869,
-        49.10025174884139
-      ],
-      "blockCount": 22,
-      "totalPlannedHa": 37.4,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Overlaps a 2025 wildfire area (Fire #V71498) mapped as High burn severity after the 2025 forest survey — canopy mortality is likely; check Satellite view for post-fire salvage."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": true
-      },
-      "projectScreening": {
-        "totalBlocks": 22,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 5,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 14,
-        "maxStandAge": 76,
-        "maxSiteIndex": 33,
-        "anyWildfireOverlap": true,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 76,
-        "siteIndexMeters": 25.2,
-        "canopyHeightMeters": 29.7,
-        "becZone": "CWHxm2"
-      }
-    },
-    {
       "fomId": "3600",
       "name": "FOM_3600_PG_037_FraserFlats_2026_11",
       "fspHolder": "CARRIER LUMBER LTD.",
@@ -2353,7 +2093,7 @@
     {
       "fomId": "3643",
       "name": "2026CHM2",
-      "fspHolder": "KCFN FORESTRY VENTURES LIMITED PARTNERSHIP",
+      "fspHolder": "TIICMA FORESTRY LIMITED PARTNERSHIP",
       "district": "West Coast Region",
       "regionId": "west-coast",
       "workflowState": "Commenting Open",
@@ -4344,7 +4084,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4371.7,
+      "totalPlannedHa": 4387.1,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -4438,7 +4178,7 @@
     {
       "fomId": "3390",
       "name": "TST 2027",
-      "fspHolder": "TIMBER SALES MANAGER SEAWARD/TLASTA",
+      "fspHolder": "TIMBER SALES MANAGER SEAWARD-TLASTA",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Finalized",
@@ -5340,7 +5080,7 @@
     {
       "fomId": "1559",
       "name": "Redeau Lake (A95534 005)",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Finalized",
@@ -6614,7 +6354,7 @@
     {
       "fomId": "1309",
       "name": "Tahltan Forestry Ltd., May, 2024",
-      "fspHolder": "TAHLTAN NATION DEVELOPMENT",
+      "fspHolder": "TAHLTAN NATION DEVELOPMENT CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "skeena",
       "workflowState": "Commenting Closed",
@@ -10666,7 +10406,7 @@
     {
       "fomId": "1805",
       "name": "R24073 AM 7",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Commenting Closed",
@@ -12068,7 +11808,7 @@
     {
       "fomId": "1269",
       "name": "2024 LP FOM",
-      "fspHolder": "LOUISIANA - PACIFIC CANADA LTD.",
+      "fspHolder": "LOUISIANA- PACIFIC CANADA LTD.",
       "district": "BC Natural Resource District",
       "regionId": "northeast",
       "workflowState": "Finalized",
@@ -13516,7 +13256,7 @@
     {
       "fomId": "1424",
       "name": "BCTS TST FOM 2024-01",
-      "fspHolder": "TIMBER SALES MANAGER SEAWARD/TLASTA",
+      "fspHolder": "TIMBER SALES MANAGER SEAWARD-TLASTA",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Finalized",
@@ -16790,7 +16530,7 @@
     {
       "fomId": "1532",
       "name": "NPFG-FOM-1",
-      "fspHolder": "GITXSAN FOREST LICENCE INC",
+      "fspHolder": "NORTHPAC FOREST LICENCE INC.",
       "district": "BC Natural Resource District",
       "regionId": "skeena",
       "workflowState": "Finalized",
@@ -19050,7 +18790,7 @@
     {
       "fomId": "1884",
       "name": "A95534 CP011 and R24073",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Finalized",
@@ -20636,7 +20376,7 @@
     {
       "fomId": "1886",
       "name": "FLTC 5",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Finalized",
@@ -21788,7 +21528,7 @@
     {
       "fomId": "1862",
       "name": "TFL-FOM#2",
-      "fspHolder": "TAHLTAN NATION DEVELOPMENT",
+      "fspHolder": "TAHLTAN NATION DEVELOPMENT CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "skeena",
       "workflowState": "Commenting Closed",
@@ -21932,7 +21672,7 @@
     {
       "fomId": "1826",
       "name": "RCFC_FOM Aug 30_24",
-      "fspHolder": "REVELSTOKE COMMUNITY FOREST",
+      "fspHolder": "REVELSTOKE COMMUNITY FOREST CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
       "workflowState": "Finalized",
@@ -25052,7 +24792,7 @@
     {
       "fomId": "2019",
       "name": "SNF2024-01",
-      "fspHolder": "SNAW-NAW-AS FOREST SERVICES LTD",
+      "fspHolder": "SNAW-NAW-AS FOREST SERVICES LTD.",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Finalized",
@@ -26300,7 +26040,7 @@
     {
       "fomId": "2140",
       "name": "RCFC FOM_Jan 2025",
-      "fspHolder": "REVELSTOKE COMMUNITY FOREST",
+      "fspHolder": "REVELSTOKE COMMUNITY FOREST CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
       "workflowState": "Finalized",
@@ -26852,7 +26592,7 @@
     {
       "fomId": "1984",
       "name": "FLTC 6",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Commenting Closed",
@@ -30380,7 +30120,7 @@
     {
       "fomId": "2314",
       "name": "NPFG-FOM-2",
-      "fspHolder": "GITXSAN FOREST LICENCE INC",
+      "fspHolder": "NORTHPAC FOREST LICENCE INC.",
       "district": "BC Natural Resource District",
       "regionId": "skeena",
       "workflowState": "Finalized",
@@ -30740,7 +30480,7 @@
     {
       "fomId": "2305",
       "name": "2025 LP FOM",
-      "fspHolder": "LOUISIANA - PACIFIC CANADA LTD.",
+      "fspHolder": "LOUISIANA- PACIFIC CANADA LTD.",
       "district": "BC Natural Resource District",
       "regionId": "northeast",
       "workflowState": "Finalized",
@@ -30884,7 +30624,7 @@
     {
       "fomId": "2293",
       "name": "A95534 CP 012",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Finalized",
@@ -32972,7 +32712,7 @@
     {
       "fomId": "2403",
       "name": "A95534 CP013",
-      "fspHolder": "WILLIAMS LAKE",
+      "fspHolder": "WILLIAMS LAKE FIRST NATION",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
       "workflowState": "Finalized",
@@ -35900,7 +35640,7 @@
     {
       "fomId": "2506",
       "name": "FOM August 2025",
-      "fspHolder": "REVELSTOKE COMMUNITY FOREST",
+      "fspHolder": "REVELSTOKE COMMUNITY FOREST CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
       "workflowState": "Finalized",
@@ -38636,7 +38376,7 @@
     {
       "fomId": "2620",
       "name": "Wesley Ridge Salvage",
-      "fspHolder": "SNAW-NAW-AS FOREST SERVICES LTD",
+      "fspHolder": "SNAW-NAW-AS FOREST SERVICES LTD.",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Finalized",
@@ -42524,7 +42264,7 @@
     {
       "fomId": "2601",
       "name": "BCTS TST FOM 2025-01",
-      "fspHolder": "TIMBER SALES MANAGER SEAWARD/TLASTA",
+      "fspHolder": "TIMBER SALES MANAGER SEAWARD-TLASTA",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Finalized",
@@ -44900,7 +44640,7 @@
     {
       "fomId": "2935",
       "name": "2026-01",
-      "fspHolder": "SNAW-NAW-AS FOREST SERVICES LTD",
+      "fspHolder": "SNAW-NAW-AS FOREST SERVICES LTD.",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Finalized",
@@ -49124,7 +48864,7 @@
     {
       "fomId": "3259",
       "name": "2026 Forest Operation Map",
-      "fspHolder": "LOUISIANA - PACIFIC CANADA LTD.",
+      "fspHolder": "LOUISIANA- PACIFIC CANADA LTD.",
       "district": "BC Natural Resource District",
       "regionId": "northeast",
       "workflowState": "Finalized",
@@ -50276,7 +50016,7 @@
     {
       "fomId": "3171",
       "name": "RCFC_May 2026",
-      "fspHolder": "REVELSTOKE COMMUNITY FOREST",
+      "fspHolder": "REVELSTOKE COMMUNITY FOREST CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
       "workflowState": "Finalized",
@@ -53420,7 +53160,7 @@
     {
       "fomId": "3103",
       "name": "NPFG-FOM-3",
-      "fspHolder": "GITXSAN FOREST LICENCE INC",
+      "fspHolder": "NORTHPAC FOREST LICENCE INC.",
       "district": "BC Natural Resource District",
       "regionId": "skeena",
       "workflowState": "Finalized",
@@ -53468,7 +53208,7 @@
     {
       "fomId": "3539",
       "name": "2026 RCFC FOM",
-      "fspHolder": "REVELSTOKE COMMUNITY FOREST",
+      "fspHolder": "REVELSTOKE COMMUNITY FOREST CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
       "workflowState": "Commenting Closed",
@@ -57308,7 +57048,7 @@
     {
       "fomId": "3599",
       "name": "2026CHM1",
-      "fspHolder": "KCFN FORESTRY VENTURES LIMITED PARTNERSHIP",
+      "fspHolder": "TIICMA FORESTRY LIMITED PARTNERSHIP",
       "district": "BC Natural Resource District",
       "regionId": "west-coast",
       "workflowState": "Commenting Closed",
@@ -57412,6 +57152,30 @@
       "center": [
         -121.299284235,
         52.654798735
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3601",
+      "name": "CISAA Forestry LLP",
+      "fspHolder": "CISAA FORESTRY LLP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3601",
+      "center": [
+        -124.760545095,
+        49.097181543
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57954,6 +57718,30 @@
       }
     },
     {
+      "fomId": "3617",
+      "name": "A98276 CP015",
+      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3617",
+      "center": [
+        -122.121304267,
+        52.092824802
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3454",
       "name": "2026-FM-09A",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -58180,6 +57968,30 @@
       "center": [
         -125.254193262,
         50.304128292
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3618",
+      "name": "R24073 AM15 SEC A-H",
+      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3618",
+      "center": [
+        -122.104546999,
+        52.096824006
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58588,6 +58400,54 @@
       "center": [
         -122.427726836,
         51.403954532
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3602",
+      "name": "2026-01",
+      "fspHolder": "ESK'ETEMC",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3602",
+      "center": [
+        -121.878579147,
+        51.950285755
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3606",
+      "name": "K4F CP 017",
+      "fspHolder": "CLINTON & DISTRICT COMMUNITY FOREST OF BC LIMITED",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3606",
+      "center": [
+        -121.582358842,
+        51.145701696
       ],
       "riskAssessment": {
         "category": "unassessed",
