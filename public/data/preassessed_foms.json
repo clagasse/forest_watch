@@ -1,170 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-11T08:56:56.435Z",
+  "generatedAt": "2026-12-12T05:13:21.838Z",
   "source": "fom_api",
-  "totalProjects": 2347,
-  "openProjectsCount": 79,
-  "assessedProjectsCount": 75,
+  "totalProjects": 2353,
+  "openProjectsCount": 77,
+  "assessedProjectsCount": 74,
   "projects": [
-    {
-      "fomId": "3614",
-      "name": "K3W MM036A",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3614",
-      "center": [
-        -122.74274016492372,
-        53.00769132867003
-      ],
-      "blockCount": 5,
-      "totalPlannedHa": 4.7,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Remnant Old Ecosystem (<10% historic old growth remaining in this BEC variant), Priority Big-Treed Old Growth).",
-          "Targets fertile, high-productivity old growth (152 yrs old in Sub-Boreal Spruce; growing productivity 18.6 m, unusually high for this ecosystem (≥16 m))."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 5,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 1,
-          "high": 0,
-          "moderate": 3,
-          "low": 1,
-          "unassessed": 0
-        },
-        "minStandAge": 23,
-        "maxStandAge": 152,
-        "maxSiteIndex": 18.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 152,
-        "siteIndexMeters": 18.6,
-        "canopyHeightMeters": 33.1,
-        "becZone": "SBSdw2"
-      }
-    },
-    {
-      "fomId": "3615",
-      "name": "K3W BLOCK 34",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3615",
-      "center": [
-        -122.5693431275471,
-        52.961862928500935
-      ],
-      "blockCount": 1,
-      "totalPlannedHa": 74.3,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth).",
-          "Targets fertile, high-productivity old growth (152 yrs old in Sub-Boreal Spruce; growing productivity 22.2 m)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 1,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 152,
-        "maxStandAge": 152,
-        "maxSiteIndex": 22.2,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 152,
-        "siteIndexMeters": 22.2,
-        "canopyHeightMeters": 39.3,
-        "becZone": "SBSdw1"
-      }
-    },
-    {
-      "fomId": "3611",
-      "name": "K3W 005",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3611",
-      "center": [
-        -122.590310053178,
-        52.95566318966776
-      ],
-      "blockCount": 11,
-      "totalPlannedHa": 222.7,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Targets fertile, high-productivity old growth (142 yrs old in Sub-Boreal Spruce; growing productivity 22.9 m)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 11,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 1,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 112,
-        "maxStandAge": 142,
-        "maxSiteIndex": 22.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 142,
-        "siteIndexMeters": 22.9,
-        "canopyHeightMeters": 39.5,
-        "becZone": "SBSdw2"
-      }
-    },
     {
       "fomId": "3606",
       "name": "K4F CP 017",
@@ -1259,6 +1101,110 @@
       }
     },
     {
+      "fomId": "3675",
+      "name": "2026-FM-12A",
+      "fspHolder": "TOLKO INDUSTRIES LTD.",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-11",
+      "commentCloseDate": "2027-01-10",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3675",
+      "center": [
+        -118.50787799947067,
+        50.36533655438676
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 31.6,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 4,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 94,
+        "maxStandAge": 143,
+        "maxSiteIndex": 20,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 143,
+        "siteIndexMeters": 15.8,
+        "canopyHeightMeters": 29.8,
+        "becZone": "ICHmw2"
+      }
+    },
+    {
+      "fomId": "3701",
+      "name": "Logan Lake South",
+      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-11",
+      "commentCloseDate": "2027-01-10",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3701",
+      "center": [
+        -120.78807439727994,
+        50.4808728757389
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 50.7,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps a legally protected old-growth area (KAM_TKA_137 · KAM_TKA_137)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 2,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 114,
+        "maxStandAge": 114,
+        "maxSiteIndex": 15.2,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 114,
+        "siteIndexMeters": 15.2,
+        "canopyHeightMeters": 23.7,
+        "becZone": "IDFdk1"
+      }
+    },
+    {
       "fomId": "3622",
       "name": "EE6907-FOM2",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -1831,6 +1777,60 @@
       }
     },
     {
+      "fomId": "3676",
+      "name": "2026-FM-12B",
+      "fspHolder": "TOLKO INDUSTRIES LTD.",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-11",
+      "commentCloseDate": "2027-01-10",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3676",
+      "center": [
+        -119.51929688190847,
+        50.095250018611466
+      ],
+      "blockCount": 13,
+      "totalPlannedHa": 191.9,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Overlaps a legally protected winter wildlife range (M-ODHE · UWR u-8-001).",
+          "Targets old growth (144 yrs) in a heavily depleted low-elevation subzone (IDFxh1; landscape rarity benchmark, Price et al. 2009, 2021).",
+          "Targets moderate-productivity old growth (144 yrs old; growing productivity 15.5 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 13,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 5,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 39,
+        "maxStandAge": 144,
+        "maxSiteIndex": 19,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 144,
+        "siteIndexMeters": 15.5,
+        "canopyHeightMeters": 27,
+        "becZone": "IDFxh1"
+      }
+    },
+    {
       "fomId": "3715",
       "name": "A20019 004 and R07711 AM375 SEC A-J",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -1932,108 +1932,6 @@
         "siteIndexMeters": 10.6,
         "canopyHeightMeters": 20.1,
         "becZone": "IDFxm"
-      }
-    },
-    {
-      "fomId": "3613",
-      "name": "R24569 AM6 SEC A-C",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3613",
-      "center": [
-        -122.743275564,
-        53.010179288
-      ],
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (112 yrs old)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 112,
-        "maxStandAge": 112,
-        "maxSiteIndex": 18.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 112,
-        "siteIndexMeters": 18.9,
-        "canopyHeightMeters": 25.9,
-        "becZone": "SBSdw2"
-      }
-    },
-    {
-      "fomId": "3616",
-      "name": "K3W BC045",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3616",
-      "center": [
-        -122.55662464411405,
-        52.95731956153855
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 50.8,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (112 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 2,
-          "unassessed": 1
-        },
-        "minStandAge": 62,
-        "maxStandAge": 112,
-        "maxSiteIndex": 19.3,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 112,
-        "siteIndexMeters": 19.3,
-        "canopyHeightMeters": 29.8,
-        "becZone": "SBSdw1"
       }
     },
     {
@@ -3593,27 +3491,27 @@
       }
     },
     {
-      "fomId": "3609",
-      "name": "TFL 44 Post Harvest",
-      "fspHolder": "DITIDAHT FORESTRY LTD.",
-      "district": "West Coast Region",
-      "regionId": "west-coast",
+      "fomId": "3712",
+      "name": "FVO-2026-02A",
+      "fspHolder": "TEAL CEDAR PRODUCTS LTD.",
+      "district": "South Coast Region",
+      "regionId": "south-coast",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3609",
+      "commentOpenDate": "2026-12-11",
+      "commentCloseDate": "2027-01-10",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3712",
       "center": [
-        -124.73322058928467,
-        48.65325352586019
+        -122.26855231644164,
+        49.21651488840349
       ],
-      "blockCount": 11,
-      "totalPlannedHa": 143,
+      "blockCount": 9,
+      "totalPlannedHa": 24.1,
       "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
         "reasons": [
-          "Targets younger second-growth trees (26 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+          "Targets a mature forest (155 yrs old)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -3621,51 +3519,51 @@
         "wildfireQualified": false
       },
       "projectScreening": {
-        "totalBlocks": 11,
+        "totalBlocks": 9,
         "sampledBlocks": 5,
-        "highestRiskCategory": "low",
+        "highestRiskCategory": "moderate",
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 0,
-          "low": 4,
-          "unassessed": 1
+          "moderate": 5,
+          "low": 0,
+          "unassessed": 0
         },
-        "minStandAge": 14,
-        "maxStandAge": 26,
-        "maxSiteIndex": 23,
+        "minStandAge": 83,
+        "maxStandAge": 155,
+        "maxSiteIndex": 26.1,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 26,
-        "siteIndexMeters": 22.7,
-        "canopyHeightMeters": 8.9,
-        "becZone": "CWHvm1"
+        "standAgeYears": 155,
+        "siteIndexMeters": 21.2,
+        "canopyHeightMeters": 39.6,
+        "becZone": "CWHdm"
       }
     },
     {
-      "fomId": "3610",
-      "name": "K3W  004",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
+      "fomId": "3702",
+      "name": "Paska Road Harvest and Fuel Treatments",
+      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3610",
+      "commentOpenDate": "2026-12-11",
+      "commentCloseDate": "2027-01-10",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3702",
       "center": [
-        -122.71031230883429,
-        52.89665363466531
+        -120.71284094314522,
+        50.4959208363035
       ],
-      "blockCount": 11,
-      "totalPlannedHa": 280.2,
+      "blockCount": 18,
+      "totalPlannedHa": 305.8,
       "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
         "reasons": [
-          "Targets younger second-growth trees (37 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+          "Targets a mature forest (104 yrs old)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -3673,27 +3571,27 @@
         "wildfireQualified": false
       },
       "projectScreening": {
-        "totalBlocks": 11,
+        "totalBlocks": 18,
         "sampledBlocks": 5,
-        "highestRiskCategory": "low",
+        "highestRiskCategory": "moderate",
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 0,
-          "low": 5,
+          "moderate": 2,
+          "low": 3,
           "unassessed": 0
         },
-        "minStandAge": 29,
-        "maxStandAge": 37,
-        "maxSiteIndex": 21,
+        "minStandAge": 16,
+        "maxStandAge": 104,
+        "maxSiteIndex": 16,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
       "forestPreview": {
-        "standAgeYears": 37,
-        "siteIndexMeters": 21,
-        "canopyHeightMeters": 15.8,
-        "becZone": "SBSmc2"
+        "standAgeYears": 104,
+        "siteIndexMeters": 13.4,
+        "canopyHeightMeters": 19.7,
+        "becZone": "IDFdk1"
       }
     },
     {
@@ -3849,6 +3747,58 @@
       }
     },
     {
+      "fomId": "3711",
+      "name": "A&A Trading Ltd, Jervis Inlet / Glacial Creek",
+      "fspHolder": "A & A TRADING LTD.",
+      "district": "South Coast Region",
+      "regionId": "south-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-11",
+      "commentCloseDate": "2027-01-10",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3711",
+      "center": [
+        -123.87076640558784,
+        49.996893001969944
+      ],
+      "blockCount": 12,
+      "totalPlannedHa": 73.5,
+      "riskAssessment": {
+        "category": "low",
+        "label": "Lower Sensitivity",
+        "rank": 1,
+        "reasons": [
+          "Targets younger second-growth trees (76 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 12,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "low",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 3,
+          "unassessed": 2
+        },
+        "minStandAge": 51,
+        "maxStandAge": 76,
+        "maxSiteIndex": 35.4,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 76,
+        "siteIndexMeters": 29.1,
+        "canopyHeightMeters": 35.5,
+        "becZone": "CWHdm"
+      }
+    },
+    {
       "fomId": "3674",
       "name": "Adams 2026 - 11",
       "fspHolder": "INTERFOR CORPORATION",
@@ -3898,55 +3848,6 @@
         "siteIndexMeters": 25.5,
         "canopyHeightMeters": 20.3,
         "becZone": "ICHmw3"
-      }
-    },
-    {
-      "fomId": "3612",
-      "name": "R24569 AM5 SEC A-U",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-11",
-      "commentCloseDate": "2026-12-11",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3612",
-      "center": [
-        -122.596727611,
-        52.942991658
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": "SBSdw2"
       }
     },
     {
@@ -4443,7 +4344,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4361.5,
+      "totalPlannedHa": 4371.7,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -39045,30 +38946,6 @@
       }
     },
     {
-      "fomId": "3572",
-      "name": "Big Bar Fire FOM",
-      "fspHolder": "TOLKO INDUSTRIES LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3572",
-      "center": [
-        -122.009126544,
-        51.374226579
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2985",
       "name": "CP73 Hidden Cr",
       "fspHolder": "WESTBANK FIRST NATION",
@@ -39103,6 +38980,30 @@
       "center": [
         -124.686151181,
         50.018210024
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3572",
+      "name": "Big Bar Fire FOM",
+      "fspHolder": "TOLKO INDUSTRIES LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3572",
+      "center": [
+        -122.009126544,
+        51.374226579
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57525,6 +57426,78 @@
       }
     },
     {
+      "fomId": "3612",
+      "name": "R24569 AM5 SEC A-U",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3612",
+      "center": [
+        -122.596727611,
+        52.942991658
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3613",
+      "name": "R24569 AM6 SEC A-C",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3613",
+      "center": [
+        -122.743275564,
+        53.010179288
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3614",
+      "name": "K3W MM036A",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3614",
+      "center": [
+        -122.744999683,
+        53.013012031
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3326",
       "name": "2026 Harvest Plan",
       "fspHolder": "FNFN/NRRM COMMUNITY FOREST GENERAL PARTNER CORPORATION",
@@ -57621,6 +57594,30 @@
       }
     },
     {
+      "fomId": "3609",
+      "name": "TFL 44 Post Harvest",
+      "fspHolder": "DITIDAHT FORESTRY LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3609",
+      "center": [
+        -124.732568477,
+        48.660383747
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3483",
       "name": "TimberWest Johnstone Strait",
       "fspHolder": "TIMBERWEST FOREST CORP.",
@@ -57655,6 +57652,54 @@
       "center": [
         -124.968142299,
         54.946653303
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3615",
+      "name": "K3W BLOCK 34",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3615",
+      "center": [
+        -122.569345287,
+        52.961863734
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3616",
+      "name": "K3W BC045",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3616",
+      "center": [
+        -122.555046889,
+        52.956201184
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57933,6 +57978,30 @@
       }
     },
     {
+      "fomId": "3610",
+      "name": "K3W  004",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3610",
+      "center": [
+        -122.708933274,
+        52.909467973
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3455",
       "name": "2026-FM-09B",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -58111,6 +58180,30 @@
       "center": [
         -125.254193262,
         50.304128292
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3611",
+      "name": "K3W 005",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3611",
+      "center": [
+        -122.619798764,
+        52.934811916
       ],
       "riskAssessment": {
         "category": "unassessed",
