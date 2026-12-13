@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-12T21:39:34.121Z",
+  "generatedAt": "2026-12-13T11:53:45.310Z",
   "source": "fom_api",
   "totalProjects": 2353,
-  "openProjectsCount": 72,
-  "assessedProjectsCount": 69,
+  "openProjectsCount": 71,
+  "assessedProjectsCount": 68,
   "projects": [
     {
       "fomId": "3607",
@@ -1776,58 +1776,6 @@
         "siteIndexMeters": 10.6,
         "canopyHeightMeters": 20.1,
         "becZone": "IDFxm"
-      }
-    },
-    {
-      "fomId": "3600",
-      "name": "FOM_3600_PG_037_FraserFlats_2026_11",
-      "fspHolder": "CARRIER LUMBER LTD.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-13",
-      "commentCloseDate": "2026-12-13",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3600",
-      "center": [
-        -121.16514179691178,
-        53.838204072523276
-      ],
-      "blockCount": 2,
-      "totalPlannedHa": 40.7,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (118 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 2,
-        "sampledBlocks": 2,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 100,
-        "maxStandAge": 118,
-        "maxSiteIndex": 15.1,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 118,
-        "siteIndexMeters": 14.6,
-        "canopyHeightMeters": 25.3,
-        "becZone": "ICHvk2"
       }
     },
     {
@@ -4083,8 +4031,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4387.1,
+      "blockCount": 41,
+      "totalPlannedHa": 4311,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11529,6 +11477,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 4,
+      "totalPlannedHa": 4.2,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -56038,30 +55988,6 @@
       }
     },
     {
-      "fomId": "3590",
-      "name": "2026-Q4-TKO-BDFT-TA2664-LittleCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3590",
-      "center": [
-        -118.595169474,
-        49.419352305
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3505",
       "name": "West Fraser Mills",
       "fspHolder": "WEST FRASER MILLS LTD.",
@@ -56456,30 +56382,6 @@
       "center": [
         -117.020749952,
         50.364564411
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3591",
-      "name": "2026-Q4-TKO-BDFT-TA2740-Traverse",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3591",
-      "center": [
-        -118.594432952,
-        49.533511383
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57478,6 +57380,30 @@
       }
     },
     {
+      "fomId": "3600",
+      "name": "FOM_3600_PG_037_FraserFlats_2026_11",
+      "fspHolder": "CARRIER LUMBER LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3600",
+      "center": [
+        -121.145916132,
+        53.829355447
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3484",
       "name": "Pacheedaht Forestry Limited",
       "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
@@ -58150,30 +58076,6 @@
       }
     },
     {
-      "fomId": "3592",
-      "name": "2026-Q4-TKO-BDFT-TA2888-Stewartson",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3592",
-      "center": [
-        -118.880761952,
-        49.469245679
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3525",
       "name": "BCTS Seaward Forest Stewarship Plan 2024-2029",
       "fspHolder": "MAMALILIKULLA FORESTRY CORPORATION",
@@ -58318,6 +58220,30 @@
       }
     },
     {
+      "fomId": "3592",
+      "name": "2026-Q4-TKO-BDFT-TA2888-Stewartson",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3592",
+      "center": [
+        -118.880761952,
+        49.469245679
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3183",
       "name": "TA2853",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -58400,6 +58326,30 @@
       "center": [
         -122.427726836,
         51.403954532
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3591",
+      "name": "2026-Q4-TKO-BDFT-TA2740-Traverse",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3591",
+      "center": [
+        -118.594432952,
+        49.533511383
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58592,6 +58542,30 @@
       "center": [
         -123.385782478,
         51.354572418
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3590",
+      "name": "2026-Q4-TKO-BDFT-TA2664-LittleCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3590",
+      "center": [
+        -118.595169474,
+        49.419352305
       ],
       "riskAssessment": {
         "category": "unassessed",
