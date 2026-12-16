@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-16T01:57:30.897Z",
+  "generatedAt": "2026-12-16T16:45:25.061Z",
   "source": "fom_api",
-  "totalProjects": 2358,
-  "openProjectsCount": 74,
-  "assessedProjectsCount": 70,
+  "totalProjects": 2381,
+  "openProjectsCount": 97,
+  "assessedProjectsCount": 93,
   "projects": [
     {
       "fomId": "3607",
@@ -1833,6 +1833,319 @@
       }
     },
     {
+      "fomId": "3688",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3688",
+      "center": [
+        -125.80333303280308,
+        50.49783171032813
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 5.9,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets older, fast-growing coastal or wet-belt trees (139 yrs old; growing productivity 30.3 m) approaching old-growth age."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 139,
+        "maxStandAge": 139,
+        "maxSiteIndex": 30.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 139,
+        "siteIndexMeters": 30.3,
+        "canopyHeightMeters": 47.6,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3684",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3684",
+      "center": [
+        -125.80571539299616,
+        50.49024168612929
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 5.4,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets older, fast-growing coastal or wet-belt trees (139 yrs old; growing productivity 30.3 m) approaching old-growth age."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 2,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 99,
+        "maxStandAge": 139,
+        "maxSiteIndex": 30.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 139,
+        "siteIndexMeters": 30.3,
+        "canopyHeightMeters": 47.6,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3709",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3709",
+      "center": [
+        -125.69219111799917,
+        50.473343796576515
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 18.4,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (289 yrs old; growing productivity 12.1 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 2,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 289,
+        "maxStandAge": 289,
+        "maxSiteIndex": 12.1,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 289,
+        "siteIndexMeters": 12.1,
+        "canopyHeightMeters": 30.7,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3693",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3693",
+      "center": [
+        -125.64138278974805,
+        50.4590760753886
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 13.8,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (289 yrs old; growing productivity 13.9 m)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 289,
+        "maxStandAge": 289,
+        "maxSiteIndex": 13.9,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 289,
+        "siteIndexMeters": 13.9,
+        "canopyHeightMeters": 34.7,
+        "becZone": "CWHvm2"
+      }
+    },
+    {
+      "fomId": "3708",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3708",
+      "center": [
+        -125.67659735573868,
+        50.47112743009466
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 33.2,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (299 yrs old; growing productivity 12.8 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 2,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 289,
+        "maxStandAge": 299,
+        "maxSiteIndex": 12.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 299,
+        "siteIndexMeters": 12.8,
+        "canopyHeightMeters": 32.7,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3731",
+      "name": "TFL 44 Future Harvest & Post Harvest",
+      "fspHolder": "DITIDAHT FORESTRY LTD.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3731",
+      "center": [
+        -124.71112478737733,
+        48.95141039985026
+      ],
+      "blockCount": 46,
+      "totalPlannedHa": 48.4,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Targets moderate-productivity old growth (251 yrs old; growing productivity 18.3 m).",
+          "Targets tall old-growth trees (251 yrs old, 42.7 m tall)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 46,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 1,
+          "low": 3,
+          "unassessed": 0
+        },
+        "minStandAge": 17,
+        "maxStandAge": 251,
+        "maxSiteIndex": 28,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 251,
+        "siteIndexMeters": 18.3,
+        "canopyHeightMeters": 42.7,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
       "fomId": "3621",
       "name": "CISAA Forestry LLP",
       "fspHolder": "CISAA FORESTRY LLP",
@@ -3387,6 +3700,734 @@
       }
     },
     {
+      "fomId": "3685",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3685",
+      "center": [
+        -125.81120889272437,
+        50.49195497866767
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 36.5,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (99 yrs old)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 99,
+        "maxStandAge": 99,
+        "maxSiteIndex": 31.2,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 99,
+        "siteIndexMeters": 31.2,
+        "canopyHeightMeters": 44.7,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3683",
+      "name": "TimberWest Quadra-Quinsam",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3683",
+      "center": [
+        -125.33548393670081,
+        50.264947269845464
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 10.8,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (100 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 100,
+        "maxStandAge": 100,
+        "maxSiteIndex": 23.5,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 100,
+        "siteIndexMeters": 23.5,
+        "canopyHeightMeters": 34.9,
+        "becZone": "CWHxm2"
+      }
+    },
+    {
+      "fomId": "3686",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3686",
+      "center": [
+        -125.7887616429572,
+        50.50412852885205
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 29,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (99 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 99,
+        "maxStandAge": 99,
+        "maxSiteIndex": 23,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 99,
+        "siteIndexMeters": 23,
+        "canopyHeightMeters": 34.1,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3687",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3687",
+      "center": [
+        -125.79826549900412,
+        50.49630714594338
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 18.5,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (99 yrs old)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 99,
+        "maxStandAge": 99,
+        "maxSiteIndex": 27.1,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 99,
+        "siteIndexMeters": 27.1,
+        "canopyHeightMeters": 39.6,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3691",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3691",
+      "center": [
+        -125.779884142102,
+        50.492584445227735
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 3.6,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (84 yrs old)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 84,
+        "maxStandAge": 84,
+        "maxSiteIndex": 28.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 84,
+        "siteIndexMeters": 28.3,
+        "canopyHeightMeters": 37.6,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3692",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3692",
+      "center": [
+        -125.79069585857403,
+        50.49345428104113
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 4.8,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (99 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 99,
+        "maxStandAge": 99,
+        "maxSiteIndex": 28.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 99,
+        "siteIndexMeters": 28.7,
+        "canopyHeightMeters": 39,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3695",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3695",
+      "center": [
+        -125.66462083889476,
+        50.45965789691587
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 24.1,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets slow-growing old growth (289 yrs old; growing productivity 8.3 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 2
+        },
+        "minStandAge": 289,
+        "maxStandAge": 289,
+        "maxSiteIndex": 8.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 289,
+        "siteIndexMeters": 8.3,
+        "canopyHeightMeters": 21.5,
+        "becZone": "CWHvm2"
+      }
+    },
+    {
+      "fomId": "3696",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3696",
+      "center": [
+        -125.65162027935406,
+        50.460212512243395
+      ],
+      "blockCount": 6,
+      "totalPlannedHa": 19,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets slow-growing old growth (289 yrs old; growing productivity 10.8 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 6,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 5,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 289,
+        "maxStandAge": 289,
+        "maxSiteIndex": 10.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 289,
+        "siteIndexMeters": 10.8,
+        "canopyHeightMeters": 27.7,
+        "becZone": "CWHvm2"
+      }
+    },
+    {
+      "fomId": "3698",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3698",
+      "center": [
+        -125.59705599284256,
+        50.547198742342914
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 29.1,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (89 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 79,
+        "maxStandAge": 89,
+        "maxSiteIndex": 28.1,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 89,
+        "siteIndexMeters": 25.3,
+        "canopyHeightMeters": 35.2,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3699",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3699",
+      "center": [
+        -125.59173595585618,
+        50.547724133380754
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 18.8,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (99 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 99,
+        "maxStandAge": 99,
+        "maxSiteIndex": 23.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 99,
+        "siteIndexMeters": 23.7,
+        "canopyHeightMeters": 34.4,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3704",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3704",
+      "center": [
+        -125.6929656771551,
+        50.42609205670894
+      ],
+      "blockCount": 3,
+      "totalPlannedHa": 27.8,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (99 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 3,
+        "sampledBlocks": 3,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 79,
+        "maxStandAge": 99,
+        "maxSiteIndex": 29.4,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 99,
+        "siteIndexMeters": 29.4,
+        "canopyHeightMeters": 40.1,
+        "becZone": "CWHdm"
+      }
+    },
+    {
+      "fomId": "3705",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3705",
+      "center": [
+        -125.69170043141744,
+        50.43175964238272
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 24.9,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (94 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 94,
+        "maxStandAge": 94,
+        "maxSiteIndex": 25.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 94,
+        "siteIndexMeters": 25.8,
+        "canopyHeightMeters": 36.9,
+        "becZone": "CWHdm"
+      }
+    },
+    {
+      "fomId": "3706",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3706",
+      "center": [
+        -125.70443461457586,
+        50.43841018397976
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 39.6,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (89 yrs old)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 89,
+        "maxStandAge": 89,
+        "maxSiteIndex": 27.8,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 89,
+        "siteIndexMeters": 27.8,
+        "canopyHeightMeters": 38.2,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3707",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3707",
+      "center": [
+        -125.71497061958284,
+        50.443900699266905
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 23,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (109 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 2,
+          "unassessed": 1
+        },
+        "minStandAge": 69,
+        "maxStandAge": 109,
+        "maxSiteIndex": 25.2,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 109,
+        "siteIndexMeters": 15.5,
+        "canopyHeightMeters": 24.8,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
       "fomId": "3668",
       "name": "EG6830-FOM ROAD",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -3640,6 +4681,160 @@
         "siteIndexMeters": 25.5,
         "canopyHeightMeters": 20.3,
         "becZone": "ICHmw3"
+      }
+    },
+    {
+      "fomId": "3682",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3682",
+      "center": [
+        -125.243579172,
+        50.361140196
+      ],
+      "riskAssessment": {
+        "category": "low",
+        "label": "Lower Sensitivity",
+        "rank": 1,
+        "reasons": [
+          "Targets younger second-growth trees (59 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "low",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 59,
+        "maxStandAge": 59,
+        "maxSiteIndex": 21.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 59,
+        "siteIndexMeters": 21.7,
+        "canopyHeightMeters": 22.6,
+        "becZone": "CWHmm1"
+      }
+    },
+    {
+      "fomId": "3689",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3689",
+      "center": [
+        -125.77047438264849,
+        50.50834446592218
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 9.7,
+      "riskAssessment": {
+        "category": "low",
+        "label": "Lower Sensitivity",
+        "rank": 1,
+        "reasons": [
+          "Targets younger second-growth trees (79 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "low",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 79,
+        "maxStandAge": 79,
+        "maxSiteIndex": 25.5,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 79,
+        "siteIndexMeters": 25.5,
+        "canopyHeightMeters": 32.9,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3690",
+      "name": "TimberWest Johnstone Strait",
+      "fspHolder": "TIMBERWEST FOREST CORP.",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-16",
+      "commentCloseDate": "2027-01-15",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3690",
+      "center": [
+        -125.78231646852166,
+        50.496111491952114
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 15.2,
+      "riskAssessment": {
+        "category": "low",
+        "label": "Lower Sensitivity",
+        "rank": 1,
+        "reasons": [
+          "Targets younger second-growth trees (69 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "low",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 4,
+          "unassessed": 0
+        },
+        "minStandAge": 44,
+        "maxStandAge": 69,
+        "maxSiteIndex": 32.1,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 69,
+        "siteIndexMeters": 32.1,
+        "canopyHeightMeters": 34.5,
+        "becZone": "CWHvm1"
       }
     },
     {
@@ -4186,8 +5381,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 41,
-      "totalPlannedHa": 4311,
+      "blockCount": 45,
+      "totalPlannedHa": 4360.3,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11656,8 +12851,6 @@
         -119.358632603,
         51.660708102
       ],
-      "blockCount": 4,
-      "totalPlannedHa": 42.2,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -34759,30 +35952,6 @@
       }
     },
     {
-      "fomId": "2993",
-      "name": "CP82 Peachland",
-      "fspHolder": "NTITYIX RESOURCES LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2993",
-      "center": [
-        -119.89325407,
-        49.795940242
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2494",
       "name": "FOM 19",
       "fspHolder": "SKWO:WECH FORESTRY LIMITED PARTNERSHIP",
@@ -47815,30 +48984,6 @@
       }
     },
     {
-      "fomId": "2951",
-      "name": "A94012 CP005 and Road Permit R23878 AM17",
-      "fspHolder": "TSI DEL DEL RESOURCES LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2951",
-      "center": [
-        -124.244132564,
-        51.870266749
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2323",
       "name": "2025_Q2_TKO_KLFT_TA2786_HowserFire",
       "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
@@ -51271,30 +52416,6 @@
       }
     },
     {
-      "fomId": "3564",
-      "name": "2026_Q4_TKO_KLFT_TA2370_SprouleCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3564",
-      "center": [
-        -117.442207063,
-        49.544746348
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3244",
       "name": "Adams 2026-04",
       "fspHolder": "INTERFOR CORPORATION",
@@ -52351,6 +53472,30 @@
       }
     },
     {
+      "fomId": "3428",
+      "name": "LLM and WG September 2026 FOM",
+      "fspHolder": "LAKELAND MILLS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3428",
+      "center": [
+        -122.808788004,
+        54.519302231
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3282",
       "name": "Tsetspa7 26-02",
       "fspHolder": "TSETSPA7 FORESTRY LIMITED PARTNERSHIP",
@@ -52457,30 +53602,6 @@
       "center": [
         -118.106595159,
         49.057276718
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3428",
-      "name": "LLM and WG September 2026 FOM",
-      "fspHolder": "LAKELAND MILLS LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "omineca",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3428",
-      "center": [
-        -122.808788004,
-        54.519302231
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -54055,16 +55176,16 @@
       }
     },
     {
-      "fomId": "3533",
-      "name": "CP 430",
-      "fspHolder": "COOPER CREEK CEDAR LTD.",
+      "fomId": "3519",
+      "name": "FOM 29",
+      "fspHolder": "606546 B.C. LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3533",
+      "regionId": "south-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3519",
       "center": [
-        -116.998965719,
-        50.586243732
+        -122.201378551,
+        49.19149181
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -54079,16 +55200,16 @@
       }
     },
     {
-      "fomId": "3519",
-      "name": "FOM 29",
-      "fspHolder": "606546 B.C. LTD.",
+      "fomId": "3533",
+      "name": "CP 430",
+      "fspHolder": "COOPER CREEK CEDAR LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "south-coast",
+      "regionId": "kootenay-boundary",
       "workflowState": "Finalized",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3519",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3533",
       "center": [
-        -122.201378551,
-        49.19149181
+        -116.998965719,
+        50.586243732
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -54401,30 +55522,6 @@
       "center": [
         -125.239084538,
         50.299555381
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3586",
-      "name": "2026-Q4-TKO_BDFT-TA1600-PaturagesCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3586",
-      "center": [
-        -118.735928402,
-        49.440792614
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -55255,30 +56352,6 @@
       }
     },
     {
-      "fomId": "3587",
-      "name": "2026-Q4-TKO-BDFT-TA2508-Goatskin-Arthurs",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3587",
-      "center": [
-        -118.662932296,
-        49.703362842
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2930",
       "name": "Wells Barkerville Community Forest",
       "fspHolder": "WELLS-BARKERVILLE COMMUNITY FOREST LTD.",
@@ -55601,30 +56674,6 @@
       "center": [
         -119.505718085,
         51.486844821
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3588",
-      "name": "2026-Q4-TKO-BDFT-TA2628-CameronCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3588",
-      "center": [
-        -118.368577613,
-        49.214966855
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -56143,30 +57192,6 @@
       }
     },
     {
-      "fomId": "3589",
-      "name": "2026-Q4-TKO-BDFT-TA2663-GableCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3589",
-      "center": [
-        -118.52724156,
-        49.377323622
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3505",
       "name": "West Fraser Mills",
       "fspHolder": "WEST FRASER MILLS LTD.",
@@ -56321,6 +57346,30 @@
       "center": [
         -120.481966047,
         49.786659372
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3589",
+      "name": "2026-Q4-TKO-BDFT-TA2663-GableCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3589",
+      "center": [
+        -118.52724156,
+        49.377323622
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57055,30 +58104,6 @@
       }
     },
     {
-      "fomId": "3565",
-      "name": "2026-Q4-TKO_KLFT_TA3129_WYahk",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3565",
-      "center": [
-        -115.821524632,
-        49.017822391
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3568",
       "name": "CFX-2026-05",
       "fspHolder": "CONIFEX MACKENZIE FOREST PRODUCTS INC.",
@@ -57367,30 +58392,6 @@
       }
     },
     {
-      "fomId": "3585",
-      "name": "2026-Q4-TKO-BDFT-A94296-Nevertouch",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3585",
-      "center": [
-        -118.780684393,
-        49.734525163
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3482",
       "name": "TimberWest Quadra-Quinsam",
       "fspHolder": "TIMBERWEST FOREST CORP.",
@@ -57583,6 +58584,30 @@
       }
     },
     {
+      "fomId": "3585",
+      "name": "2026-Q4-TKO-BDFT-A94296-Nevertouch",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3585",
+      "center": [
+        -118.780684393,
+        49.734525163
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3484",
       "name": "Pacheedaht Forestry Limited",
       "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
@@ -57751,30 +58776,6 @@
       }
     },
     {
-      "fomId": "3571",
-      "name": "K1D_2026(1)",
-      "fspHolder": "DISTRICT OF FORT ST. JAMES",
-      "district": "BC Natural Resource District",
-      "regionId": "omineca",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3571",
-      "center": [
-        -124.534675142,
-        54.288834037
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3492",
       "name": "2026-09",
       "fspHolder": "LOWER NORTH THOMPSON COMMUNITY FOREST SOCIETY",
@@ -57881,6 +58882,30 @@
       "center": [
         -122.708933274,
         52.909467973
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3571",
+      "name": "K1D_2026(1)",
+      "fspHolder": "DISTRICT OF FORT ST. JAMES",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3571",
+      "center": [
+        -124.531051087,
+        54.288582333
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58279,30 +59304,6 @@
       }
     },
     {
-      "fomId": "3525",
-      "name": "BCTS Seaward Forest Stewarship Plan 2024-2029",
-      "fspHolder": "MAMALILIKULLA FORESTRY CORPORATION",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3525",
-      "center": [
-        -126.461128988,
-        50.572899406
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3285",
       "name": "K5Y_LAVA2_LAVA6",
       "fspHolder": "SQUAMISH COMMUNITY FOREST LIMITED PARTNERSHIP",
@@ -58567,30 +59568,6 @@
       }
     },
     {
-      "fomId": "3602",
-      "name": "2026-01",
-      "fspHolder": "ESK'ETEMC",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3602",
-      "center": [
-        -121.878579147,
-        51.950285755
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3606",
       "name": "K4F CP 017",
       "fspHolder": "CLINTON & DISTRICT COMMUNITY FOREST OF BC LIMITED",
@@ -58769,6 +59746,222 @@
       "center": [
         -118.595169474,
         49.419352305
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "2951",
+      "name": "A94012 CP005 and Road Permit R23878 AM17",
+      "fspHolder": "TSI DEL DEL RESOURCES LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2951",
+      "center": [
+        -124.244204943,
+        51.870279554
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3588",
+      "name": "2026-Q4-TKO-BDFT-TA2628-CameronCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3588",
+      "center": [
+        -118.368577613,
+        49.214966855
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3602",
+      "name": "2026-01",
+      "fspHolder": "ESK'ETEMC",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3602",
+      "center": [
+        -121.878579147,
+        51.950285755
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3565",
+      "name": "2026-Q4-TKO_KLFT_TA3129_WYahk",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3565",
+      "center": [
+        -115.821524632,
+        49.017822391
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3587",
+      "name": "2026-Q4-TKO-BDFT-TA2508-Goatskin-Arthurs",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3587",
+      "center": [
+        -118.662932296,
+        49.703362842
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3586",
+      "name": "2026-Q4-TKO_BDFT-TA1600-PaturagesCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3586",
+      "center": [
+        -118.735928402,
+        49.440792614
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3564",
+      "name": "2026_Q4_TKO_KLFT_TA2370_SprouleCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3564",
+      "center": [
+        -117.442207063,
+        49.544746348
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3525",
+      "name": "BCTS Seaward Forest Stewarship Plan 2024-2029",
+      "fspHolder": "MAMALILIKULLA FORESTRY CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3525",
+      "center": [
+        -126.461128988,
+        50.572899406
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "2993",
+      "name": "CP82 Peachland",
+      "fspHolder": "NTITYIX RESOURCES LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=2993",
+      "center": [
+        -119.893944156,
+        49.795832458
       ],
       "riskAssessment": {
         "category": "unassessed",
