@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-15T00:41:51.872Z",
+  "generatedAt": "2026-12-16T01:57:30.897Z",
   "source": "fom_api",
-  "totalProjects": 2354,
-  "openProjectsCount": 71,
-  "assessedProjectsCount": 67,
+  "totalProjects": 2358,
+  "openProjectsCount": 74,
+  "assessedProjectsCount": 70,
   "projects": [
     {
       "fomId": "3607",
@@ -1049,6 +1049,58 @@
       }
     },
     {
+      "fomId": "3680",
+      "name": "SRG_FOM_2026_3680",
+      "fspHolder": "SIMPCW RESOURCES LTD.",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-15",
+      "commentCloseDate": "2027-01-14",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3680",
+      "center": [
+        -119.3713239378018,
+        52.001175793740835
+      ],
+      "blockCount": 2,
+      "totalPlannedHa": 41.4,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 2,
+        "sampledBlocks": 2,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 2,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 264,
+        "maxStandAge": 314,
+        "maxSiteIndex": 14.3,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 314,
+        "siteIndexMeters": 13.3,
+        "canopyHeightMeters": 34.3,
+        "becZone": "ICHwk1"
+      }
+    },
+    {
       "fomId": "3628",
       "name": "WF FOM DMH Nov 2026",
       "fspHolder": "WEST FRASER MILLS LTD.",
@@ -1729,27 +1781,27 @@
       }
     },
     {
-      "fomId": "3534",
-      "name": "2026-2027 Hydroline Expansion",
-      "fspHolder": "BURNS LAKE COMMUNITY FOREST LTD.",
-      "district": "Skeena Region",
-      "regionId": "skeena",
+      "fomId": "3703",
+      "name": "Canfor Kootenay Division December 15th FOM",
+      "fspHolder": "CANADIAN FOREST PRODUCTS LTD.",
+      "district": "Kootenay–Boundary Region",
+      "regionId": "kootenay-boundary",
       "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-06",
-      "commentCloseDate": "2026-12-15",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3534",
+      "commentOpenDate": "2026-12-15",
+      "commentCloseDate": "2027-01-14",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3703",
       "center": [
-        -125.39270176053478,
-        54.13435755237201
+        -115.70408310494177,
+        50.471990772691335
       ],
-      "blockCount": 16,
-      "totalPlannedHa": 82.9,
+      "blockCount": 66,
+      "totalPlannedHa": 2985.4,
       "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
         "reasons": [
-          "Targets a mature forest (103 yrs old)."
+          "Overlaps a legally protected winter wildlife range (M-CEEL;M-ODHE · UWR u-4-008)."
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
@@ -1757,27 +1809,27 @@
         "wildfireQualified": false
       },
       "projectScreening": {
-        "totalBlocks": 16,
+        "totalBlocks": 66,
         "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
+        "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 0,
-          "moderate": 2,
+          "high": 3,
+          "moderate": 0,
           "low": 2,
-          "unassessed": 1
+          "unassessed": 0
         },
-        "minStandAge": 55,
-        "maxStandAge": 103,
-        "maxSiteIndex": 19.6,
+        "minStandAge": 49,
+        "maxStandAge": 131,
+        "maxSiteIndex": 25.6,
         "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
+        "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": 103,
-        "siteIndexMeters": 16.7,
-        "canopyHeightMeters": 25.6,
-        "becZone": "SBSdk"
+        "standAgeYears": 131,
+        "siteIndexMeters": 16.3,
+        "canopyHeightMeters": 27.2,
+        "becZone": "MSdk"
       }
     },
     {
@@ -3233,6 +3285,108 @@
       }
     },
     {
+      "fomId": "3679",
+      "name": "SRG_FOM_2026_3679",
+      "fspHolder": "SIMPCW RESOURCES LTD.",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-15",
+      "commentCloseDate": "2027-01-14",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3679",
+      "center": [
+        -119.5963174837003,
+        51.82310022620284
+      ],
+      "blockCount": 4,
+      "totalPlannedHa": 105.4,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (134 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 4,
+        "sampledBlocks": 4,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": 94,
+        "maxStandAge": 134,
+        "maxSiteIndex": 20,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 134,
+        "siteIndexMeters": 14.1,
+        "canopyHeightMeters": 28.3,
+        "becZone": "ICHmw3"
+      }
+    },
+    {
+      "fomId": "3677",
+      "name": "SRG_FOM_2026_3677",
+      "fspHolder": "SIMPCW RESOURCES LTD.",
+      "district": "Thompson–Okanagan Region",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-15",
+      "commentCloseDate": "2027-01-14",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3677",
+      "center": [
+        -119.219856602,
+        52.194980243
+      ],
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (214 yrs old)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 1,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 214,
+        "maxStandAge": 214,
+        "maxSiteIndex": 14.5,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 214,
+        "siteIndexMeters": 14.5,
+        "canopyHeightMeters": 32.7,
+        "becZone": "ICHwk1"
+      }
+    },
+    {
       "fomId": "3668",
       "name": "EG6830-FOM ROAD",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -4032,8 +4186,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4357.8,
+      "blockCount": 41,
+      "totalPlannedHa": 4311,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -11502,6 +11656,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 4,
+      "totalPlannedHa": 42.2,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -57835,30 +57991,6 @@
       }
     },
     {
-      "fomId": "3473",
-      "name": "Qala:yit Community Forest",
-      "fspHolder": "QALA:YIT FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3473",
-      "center": [
-        -124.345904387,
-        48.748790261
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3594",
       "name": "Pacheedaht Forestry Limited",
       "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
@@ -57989,6 +58121,54 @@
       "center": [
         -126.070284732,
         50.647923481
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3473",
+      "name": "Qala:yit Community Forest",
+      "fspHolder": "QALA:YIT FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3473",
+      "center": [
+        -124.345904387,
+        48.748790261
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3534",
+      "name": "2026-2027 Hydroline Expansion",
+      "fspHolder": "BURNS LAKE COMMUNITY FOREST LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "skeena",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3534",
+      "center": [
+        -125.596172645,
+        54.253289228
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58416,7 +58596,7 @@
       "fspHolder": "CLINTON & DISTRICT COMMUNITY FOREST OF BC LIMITED",
       "district": "BC Natural Resource District",
       "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
+      "workflowState": "Finalized",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3606",
       "center": [
         -121.582358842,
