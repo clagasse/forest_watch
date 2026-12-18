@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-17T21:49:33.712Z",
+  "generatedAt": "2026-12-18T04:06:47.324Z",
   "source": "fom_api",
   "totalProjects": 2390,
   "openProjectsCount": 106,
@@ -14182,30 +14182,6 @@
       "center": [
         -125.208679567,
         53.210012458
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "1293",
-      "name": "AAC - 1 CP Referral",
-      "fspHolder": "BURNS LAKE COMMUNITY FOREST LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "skeena",
-      "workflowState": "Finalized",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=1293",
-      "center": [
-        -125.616968588,
-        54.239107143
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -51948,30 +51924,6 @@
       }
     },
     {
-      "fomId": "3188",
-      "name": "COO25-1 COU25-1 F036001 NIL25-1 ROA25-1 & MiscRds",
-      "fspHolder": "ROSEWALL FOREST TENURE HOLDINGS LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3188",
-      "center": [
-        -124.836283736,
-        49.443114123
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3218",
       "name": "A20019 CP002",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -54420,30 +54372,6 @@
       }
     },
     {
-      "fomId": "3584",
-      "name": "2026-Q4-TKO_EKFT_TA2879-BoothCr",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3584",
-      "center": [
-        -115.878380768,
-        49.536371135
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2776",
       "name": "A92675",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -54828,16 +54756,16 @@
       }
     },
     {
-      "fomId": "3524",
-      "name": "GF A18969 CP 541 – JI",
-      "fspHolder": "INTERFOR CORPORATION",
+      "fomId": "3327",
+      "name": "NLC July 2026 FOM",
+      "fspHolder": "NECHAKO LUMBER CO. LTD.",
       "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3524",
+      "regionId": "omineca",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3327",
       "center": [
-        -118.974974715,
-        49.48169241
+        -124.771220823,
+        53.557405923
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -54852,16 +54780,16 @@
       }
     },
     {
-      "fomId": "3327",
-      "name": "NLC July 2026 FOM",
-      "fspHolder": "NECHAKO LUMBER CO. LTD.",
+      "fomId": "3524",
+      "name": "GF A18969 CP 541 – JI",
+      "fspHolder": "INTERFOR CORPORATION",
       "district": "BC Natural Resource District",
-      "regionId": "omineca",
-      "workflowState": "Finalized",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3327",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3524",
       "center": [
-        -124.771220823,
-        53.557405923
+        -118.974335381,
+        49.482208226
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -57204,30 +57132,6 @@
       }
     },
     {
-      "fomId": "3444",
-      "name": "FOM_PG_036_WAR_2026_09",
-      "fspHolder": "TSE'KHENE TIMBER LTD.",
-      "district": "BC Natural Resource District",
-      "regionId": "omineca",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3444",
-      "center": [
-        -123.305407199,
-        54.862923002
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3235",
       "name": "BCTS TCC FOM#9 2026-2027",
       "fspHolder": "TIMBER SALES MANAGER CARIBOO-CHILCOTIN",
@@ -57286,6 +57190,30 @@
       "center": [
         -125.296413866,
         50.344641183
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3444",
+      "name": "FOM_PG_036_WAR_2026_09",
+      "fspHolder": "TSE'KHENE TIMBER LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3444",
+      "center": [
+        -123.305407199,
+        54.862923002
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59196,30 +59124,6 @@
       }
     },
     {
-      "fomId": "3583",
-      "name": "2026-Q4-TKO-EKFT-TA2859-Elkford",
-      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3583",
-      "center": [
-        -114.937582903,
-        50.034933089
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3492",
       "name": "2026-09",
       "fspHolder": "LOWER NORTH THOMPSON COMMUNITY FOREST SOCIETY",
@@ -59388,6 +59292,30 @@
       }
     },
     {
+      "fomId": "3583",
+      "name": "2026-Q4-TKO-EKFT-TA2859-Elkford",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3583",
+      "center": [
+        -114.937582903,
+        50.034933089
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3489",
       "name": "2026-FM-09Y",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -59446,30 +59374,6 @@
       "center": [
         -115.9287099,
         49.694007241
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3594",
-      "name": "Pacheedaht Forestry Limited",
-      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3594",
-      "center": [
-        -124.504411257,
-        48.706588333
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59614,6 +59518,30 @@
       "center": [
         -124.345904387,
         48.748790261
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3594",
+      "name": "Pacheedaht Forestry Limited",
+      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3594",
+      "center": [
+        -124.504411257,
+        48.706588333
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -60430,6 +60358,78 @@
       "center": [
         -119.846508084,
         49.784354269
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3584",
+      "name": "2026-Q4-TKO_EKFT_TA2879-BoothCr",
+      "fspHolder": "TIMBER SALES MANAGER KOOTENAY",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3584",
+      "center": [
+        -115.878380768,
+        49.536371135
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3188",
+      "name": "COO25-1 COU25-1 F036001 NIL25-1 ROA25-1 & MiscRds",
+      "fspHolder": "ROSEWALL FOREST TENURE HOLDINGS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3188",
+      "center": [
+        -124.840384873,
+        49.433350271
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "1293",
+      "name": "AAC - 1 CP Referral",
+      "fspHolder": "BURNS LAKE COMMUNITY FOREST LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "skeena",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=1293",
+      "center": [
+        -125.616968588,
+        54.239107143
       ],
       "riskAssessment": {
         "category": "unassessed",
