@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-18T12:02:29.526Z",
+  "generatedAt": "2026-12-18T21:38:29.149Z",
   "source": "fom_api",
   "totalProjects": 2393,
   "openProjectsCount": 107,
@@ -1111,8 +1111,8 @@
       "commentCloseDate": "2026-12-25",
       "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3626",
       "center": [
-        -125.34930732125744,
-        55.007696576280274
+        -125.4598612043065,
+        55.031523964667834
       ],
       "blockCount": 18,
       "totalPlannedHa": 351.9,
@@ -1134,21 +1134,21 @@
         "highestRiskCategory": "high",
         "categoryCounts": {
           "very_high": 0,
-          "high": 1,
-          "moderate": 0,
+          "high": 3,
+          "moderate": 1,
           "low": 0,
-          "unassessed": 4
+          "unassessed": 1
         },
         "minStandAge": 101,
-        "maxStandAge": 101,
+        "maxStandAge": 133,
         "maxSiteIndex": 21.5,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
       },
       "forestPreview": {
-        "standAgeYears": 101,
-        "siteIndexMeters": 21.5,
-        "canopyHeightMeters": 29.2,
+        "standAgeYears": 111,
+        "siteIndexMeters": 17.6,
+        "canopyHeightMeters": 27.8,
         "becZone": "SBSwk3"
       }
     },
@@ -2923,6 +2923,58 @@
         "siteIndexMeters": 33,
         "canopyHeightMeters": 5.8,
         "becZone": "CWHxm2"
+      }
+    },
+    {
+      "fomId": "3655",
+      "name": "CP NS2",
+      "fspHolder": "CANADA RESURGENCE DEVELOPMENTS LTD.",
+      "district": "Skeena Region",
+      "regionId": "skeena",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-03",
+      "commentCloseDate": "2027-01-02",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3655",
+      "center": [
+        -129.19914473074158,
+        55.4403296511904
+      ],
+      "blockCount": 25,
+      "totalPlannedHa": 135.2,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets slow-growing old growth (296 yrs old; growing productivity 7.3 m)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 25,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 2,
+          "low": 2,
+          "unassessed": 1
+        },
+        "minStandAge": 53,
+        "maxStandAge": 296,
+        "maxSiteIndex": 20.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 296,
+        "siteIndexMeters": 7.3,
+        "canopyHeightMeters": 30.8,
+        "becZone": "CWHws2"
       }
     },
     {
@@ -4838,58 +4890,6 @@
         "siteIndexMeters": 21,
         "canopyHeightMeters": 12,
         "becZone": "ICHwk2"
-      }
-    },
-    {
-      "fomId": "3655",
-      "name": "CP NS2",
-      "fspHolder": "CANADA RESURGENCE DEVELOPMENTS LTD.",
-      "district": "Skeena Region",
-      "regionId": "skeena",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-03",
-      "commentCloseDate": "2027-01-02",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3655",
-      "center": [
-        -129.86432267267975,
-        56.095327501
-      ],
-      "blockCount": 25,
-      "totalPlannedHa": 135.2,
-      "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
-        "reasons": [
-          "Targets younger second-growth trees (75 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 25,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "low",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 2,
-          "unassessed": 3
-        },
-        "minStandAge": 53,
-        "maxStandAge": 75,
-        "maxSiteIndex": 20.7,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 75,
-        "siteIndexMeters": 20.7,
-        "canopyHeightMeters": 25.9,
-        "becZone": "CWHwm"
       }
     },
     {
