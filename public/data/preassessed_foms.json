@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-20T16:53:32.881Z",
+  "generatedAt": "2026-12-20T21:09:04.736Z",
   "source": "fom_api",
   "totalProjects": 2396,
   "openProjectsCount": 108,
@@ -1187,12 +1187,12 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 3,
-          "moderate": 1,
+          "moderate": 0,
           "low": 0,
-          "unassessed": 1
+          "unassessed": 2
         },
         "minStandAge": 101,
-        "maxStandAge": 133,
+        "maxStandAge": 111,
         "maxSiteIndex": 21.5,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": true
@@ -3002,8 +3002,11 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
+        "isPartialAssessment": true,
+        "wildfireQualified": false,
+        "failedLayers": [
+          "BC Parks & Protected Areas"
+        ]
       },
       "projectScreening": {
         "totalBlocks": 25,
