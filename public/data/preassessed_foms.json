@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-20T03:49:28.739Z",
+  "generatedAt": "2026-12-20T11:42:01.517Z",
   "source": "fom_api",
   "totalProjects": 2396,
-  "openProjectsCount": 109,
-  "assessedProjectsCount": 104,
+  "openProjectsCount": 108,
+  "assessedProjectsCount": 103,
   "projects": [
     {
       "fomId": "3604",
@@ -1150,58 +1150,6 @@
         "siteIndexMeters": 16.3,
         "canopyHeightMeters": 28.4,
         "becZone": "IDFmw1"
-      }
-    },
-    {
-      "fomId": "3628",
-      "name": "WF FOM DMH Nov 2026",
-      "fspHolder": "WEST FRASER MILLS LTD.",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-20",
-      "commentCloseDate": "2026-12-20",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3628",
-      "center": [
-        -121.93485488995394,
-        51.41106069493208
-      ],
-      "blockCount": 58,
-      "totalPlannedHa": 1164.2,
-      "riskAssessment": {
-        "category": "high",
-        "label": "High Sensitivity",
-        "rank": 3,
-        "reasons": [
-          "Overlaps a legally protected winter wildlife range (M-ODHE · UWR u-5-003)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 58,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "high",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 1,
-          "moderate": 3,
-          "low": 1,
-          "unassessed": 0
-        },
-        "minStandAge": 60,
-        "maxStandAge": 174,
-        "maxSiteIndex": 20.3,
-        "anyWildfireOverlap": true,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 134,
-        "siteIndexMeters": 11.9,
-        "canopyHeightMeters": 20.1,
-        "becZone": "IDFdk3"
       }
     },
     {
@@ -6006,7 +5954,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4331.6,
+      "totalPlannedHa": 4377.1,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -60586,6 +60534,30 @@
       "center": [
         -123.789644009,
         48.921289885
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3628",
+      "name": "WF FOM DMH Nov 2026",
+      "fspHolder": "WEST FRASER MILLS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3628",
+      "center": [
+        -121.490012868,
+        51.711904651
       ],
       "riskAssessment": {
         "category": "unassessed",
