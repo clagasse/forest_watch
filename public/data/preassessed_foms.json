@@ -1,64 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-21T04:11:10.927Z",
+  "generatedAt": "2026-12-21T14:22:49.362Z",
   "source": "fom_api",
   "totalProjects": 2396,
-  "openProjectsCount": 108,
-  "assessedProjectsCount": 103,
+  "openProjectsCount": 105,
+  "assessedProjectsCount": 100,
   "projects": [
-    {
-      "fomId": "3604",
-      "name": "Tum-Tum",
-      "fspHolder": "GILBERT SMITH FOREST PRODUCTS LTD.",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-21",
-      "commentCloseDate": "2026-12-21",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3604",
-      "center": [
-        -119.10755520570763,
-        51.92603255843458
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 130.7,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 2,
-          "high": 2,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 254,
-        "maxStandAge": 314,
-        "maxSiteIndex": 18,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 314,
-        "siteIndexMeters": 9.5,
-        "canopyHeightMeters": 35.7,
-        "becZone": "ICHvk1"
-      }
-    },
     {
       "fomId": "3632",
       "name": "Skul'qalt Forestry Proposed Developments",
@@ -2351,110 +2299,6 @@
         "siteIndexMeters": 12.9,
         "canopyHeightMeters": 31.9,
         "becZone": "CWHvm2"
-      }
-    },
-    {
-      "fomId": "3605",
-      "name": "Tum-Harbour",
-      "fspHolder": "GILBERT SMITH FOREST PRODUCTS LTD.",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-21",
-      "commentCloseDate": "2026-12-21",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3605",
-      "center": [
-        -119.12657606291474,
-        51.630686308696355
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 44.8,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (104 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 4,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 93,
-        "maxStandAge": 104,
-        "maxSiteIndex": 20.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 104,
-        "siteIndexMeters": 20.6,
-        "canopyHeightMeters": 30.6,
-        "becZone": "ICHmw3"
-      }
-    },
-    {
-      "fomId": "3603",
-      "name": "Gold Creek",
-      "fspHolder": "GILBERT SMITH FOREST PRODUCTS LTD.",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-21",
-      "commentCloseDate": "2026-12-21",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3603",
-      "center": [
-        -119.13508044409117,
-        51.73520213610999
-      ],
-      "blockCount": 4,
-      "totalPlannedHa": 43.5,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (93 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 4,
-        "sampledBlocks": 4,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 3,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": 83,
-        "maxStandAge": 93,
-        "maxSiteIndex": 23.3,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 93,
-        "siteIndexMeters": 20.6,
-        "canopyHeightMeters": 28.7,
-        "becZone": "ICHwk1"
       }
     },
     {
@@ -5954,7 +5798,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4377.1,
+      "totalPlannedHa": 4326.7,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -6056,6 +5900,30 @@
       "center": [
         -128.119968831,
         50.682872238
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3603",
+      "name": "Gold Creek",
+      "fspHolder": "GILBERT SMITH FOREST PRODUCTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3603",
+      "center": [
+        -119.143742414,
+        51.716720272
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -9124,6 +8992,30 @@
       "center": [
         -132.063934038,
         53.104229493
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3605",
+      "name": "Tum-Harbour",
+      "fspHolder": "GILBERT SMITH FOREST PRODUCTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3605",
+      "center": [
+        -119.127552497,
+        51.610001333
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59670,6 +59562,30 @@
       "center": [
         -124.345904387,
         48.748790261
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3604",
+      "name": "Tum-Tum",
+      "fspHolder": "GILBERT SMITH FOREST PRODUCTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3604",
+      "center": [
+        -119.149022054,
+        51.851599937
       ],
       "riskAssessment": {
         "category": "unassessed",
