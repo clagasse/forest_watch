@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-22T00:06:06.296Z",
+  "generatedAt": "2026-12-22T13:33:45.777Z",
   "source": "fom_api",
   "totalProjects": 2396,
   "openProjectsCount": 105,
@@ -5798,7 +5798,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4326.7,
+      "totalPlannedHa": 4320.2,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -58520,30 +58520,6 @@
       }
     },
     {
-      "fomId": "3599",
-      "name": "2026CHM1",
-      "fspHolder": "TIICMA FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3599",
-      "center": [
-        -127.258811817,
-        50.166320675
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3578",
       "name": "A19214_FOM_26_03",
       "fspHolder": "LIL'WAT FORESTRY VENTURES LIMITED PARTNERSHIP",
@@ -58664,30 +58640,6 @@
       }
     },
     {
-      "fomId": "3612",
-      "name": "R24569 AM5 SEC A-U",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3612",
-      "center": [
-        -122.596727611,
-        52.942991658
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3613",
       "name": "R24569 AM6 SEC A-C",
       "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
@@ -58746,6 +58698,54 @@
       "center": [
         -123.510317511,
         55.314861844
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3612",
+      "name": "R24569 AM5 SEC A-U",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3612",
+      "center": [
+        -122.596727611,
+        52.942991658
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3599",
+      "name": "2026CHM1",
+      "fspHolder": "TIICMA FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3599",
+      "center": [
+        -127.260551176,
+        50.163844541
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59192,30 +59192,6 @@
       }
     },
     {
-      "fomId": "3617",
-      "name": "A98276 CP015",
-      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3617",
-      "center": [
-        -122.121304267,
-        52.092824802
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3454",
       "name": "2026-FM-09A",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -59226,30 +59202,6 @@
       "center": [
         -118.547800066,
         50.654488789
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3610",
-      "name": "K3W  004",
-      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3610",
-      "center": [
-        -122.708933274,
-        52.909467973
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59384,6 +59336,54 @@
       }
     },
     {
+      "fomId": "3617",
+      "name": "A98276 CP015",
+      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3617",
+      "center": [
+        -122.123521929,
+        52.092934257
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3610",
+      "name": "K3W  004",
+      "fspHolder": "THREE RIVERS COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3610",
+      "center": [
+        -122.708831448,
+        52.909952157
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3540",
       "name": "Canfor Kootenay Division October 27th FOM",
       "fspHolder": "CANADIAN FOREST PRODUCTS LTD.",
@@ -59432,30 +59432,6 @@
       }
     },
     {
-      "fomId": "3607",
-      "name": "HFN Forestry 2027-01",
-      "fspHolder": "HFN FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "west-coast",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3607",
-      "center": [
-        -124.951768355,
-        48.871889354
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "2733",
       "name": "TimberWest Quadra-Quinsam",
       "fspHolder": "TIMBERWEST FOREST CORP.",
@@ -59466,30 +59442,6 @@
       "center": [
         -125.254193262,
         50.304128292
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3618",
-      "name": "R24073 AM15 SEC A-H",
-      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
-      "district": "BC Natural Resource District",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3618",
-      "center": [
-        -122.104546999,
-        52.096824006
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59634,6 +59586,54 @@
       "center": [
         -124.504411257,
         48.706588333
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3607",
+      "name": "HFN Forestry 2027-01",
+      "fspHolder": "HFN FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "west-coast",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3607",
+      "center": [
+        -124.951768355,
+        48.871889354
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3618",
+      "name": "R24073 AM15 SEC A-H",
+      "fspHolder": "WLFN FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3618",
+      "center": [
+        -122.122903178,
+        52.095047463
       ],
       "riskAssessment": {
         "category": "unassessed",
