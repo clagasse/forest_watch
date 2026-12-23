@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-23T04:56:20.016Z",
+  "generatedAt": "2026-12-23T13:11:17.092Z",
   "source": "fom_api",
-  "totalProjects": 2396,
-  "openProjectsCount": 105,
-  "assessedProjectsCount": 100,
+  "totalProjects": 2400,
+  "openProjectsCount": 109,
+  "assessedProjectsCount": 103,
   "projects": [
     {
       "fomId": "3632",
@@ -1098,6 +1098,110 @@
         "siteIndexMeters": 16.3,
         "canopyHeightMeters": 28.4,
         "becZone": "IDFmw1"
+      }
+    },
+    {
+      "fomId": "3733",
+      "name": "GF FL A18969 - CP 557 Savage - MP",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "Kootenay–Boundary Region",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-23",
+      "commentCloseDate": "2027-01-22",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3733",
+      "center": [
+        -118.46596651872731,
+        49.485519147988725
+      ],
+      "blockCount": 9,
+      "totalPlannedHa": 313.3,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps legally protected wildlife habitat (Grizzly Bear)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 9,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 5,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 62,
+        "maxStandAge": 89,
+        "maxSiteIndex": 24.7,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 89,
+        "siteIndexMeters": 19.8,
+        "canopyHeightMeters": 24.9,
+        "becZone": "ICHmw5"
+      }
+    },
+    {
+      "fomId": "3716",
+      "name": "Sekani Forest Products Ltd. December 2026 FOM",
+      "fspHolder": "SEKANI FOREST PRODUCTS LTD.",
+      "district": "Omineca Region",
+      "regionId": "omineca",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-23",
+      "commentCloseDate": "2027-01-22",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3716",
+      "center": [
+        -124.61506497045283,
+        55.36813983575028
+      ],
+      "blockCount": 19,
+      "totalPlannedHa": 885,
+      "riskAssessment": {
+        "category": "very_high",
+        "label": "Very High Sensitivity",
+        "rank": 4,
+        "reasons": [
+          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Priority Big-Treed Old Growth)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 19,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "very_high",
+        "categoryCounts": {
+          "very_high": 1,
+          "high": 0,
+          "moderate": 4,
+          "low": 0,
+          "unassessed": 0
+        },
+        "minStandAge": 91,
+        "maxStandAge": 151,
+        "maxSiteIndex": 16,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": 151,
+        "siteIndexMeters": 12.3,
+        "canopyHeightMeters": 26.2,
+        "becZone": "ESSFmv3"
       }
     },
     {
@@ -2299,6 +2403,58 @@
         "siteIndexMeters": 12.9,
         "canopyHeightMeters": 31.9,
         "becZone": "CWHvm2"
+      }
+    },
+    {
+      "fomId": "3728",
+      "name": "WBCF ONE CP",
+      "fspHolder": "WEST BOUNDARY COMMUNITY FOREST INC",
+      "district": "Kootenay–Boundary Region",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-23",
+      "commentCloseDate": "2027-01-22",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3728",
+      "center": [
+        -118.93637907895992,
+        49.00991219510618
+      ],
+      "blockCount": 97,
+      "totalPlannedHa": 18277.8,
+      "riskAssessment": {
+        "category": "high",
+        "label": "High Sensitivity",
+        "rank": 3,
+        "reasons": [
+          "Overlaps a legally protected winter wildlife range (M-ODHE · UWR u-8-008)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 97,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "high",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 1,
+          "moderate": 2,
+          "low": 2,
+          "unassessed": 0
+        },
+        "minStandAge": 31,
+        "maxStandAge": 121,
+        "maxSiteIndex": 25.9,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": true
+      },
+      "forestPreview": {
+        "standAgeYears": null,
+        "siteIndexMeters": null,
+        "canopyHeightMeters": null,
+        "becZone": null
       }
     },
     {
@@ -5454,6 +5610,55 @@
       }
     },
     {
+      "fomId": "3735",
+      "name": "BCTS Seaward Forest Stewarship Plan 2024-2029",
+      "fspHolder": "MAMALILIKULLA FORESTRY CORPORATION",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-23",
+      "commentCloseDate": "2027-01-22",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3735",
+      "center": [
+        -126.586699573,
+        50.545512595
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "unassessed",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 0,
+          "unassessed": 1
+        },
+        "minStandAge": null,
+        "maxStandAge": null,
+        "maxSiteIndex": null,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": null,
+        "siteIndexMeters": null,
+        "canopyHeightMeters": null,
+        "becZone": null
+      }
+    },
+    {
       "fomId": "1036",
       "name": "Timber Sale Licence (TSL) TA2047",
       "fspHolder": "TIMBER SALES MANAGER CHINOOK",
@@ -5797,8 +6002,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4320.2,
+      "blockCount": 41,
+      "totalPlannedHa": 4311,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -13315,6 +13520,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 4,
+      "totalPlannedHa": 69.5,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
