@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-24T05:00:55.824Z",
+  "generatedAt": "2026-12-24T13:19:15.320Z",
   "source": "fom_api",
-  "totalProjects": 2400,
-  "openProjectsCount": 109,
-  "assessedProjectsCount": 103,
+  "totalProjects": 2403,
+  "openProjectsCount": 112,
+  "assessedProjectsCount": 106,
   "projects": [
     {
       "fomId": "3632",
@@ -4845,6 +4845,58 @@
       }
     },
     {
+      "fomId": "3738",
+      "name": "CG TFL3 CP 159 Hoder - Koch - OA",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "Kootenay–Boundary Region",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-24",
+      "commentCloseDate": "2027-01-23",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3738",
+      "center": [
+        -117.88353871426396,
+        49.759952448731454
+      ],
+      "blockCount": 5,
+      "totalPlannedHa": 146.1,
+      "riskAssessment": {
+        "category": "moderate",
+        "label": "Moderate Sensitivity",
+        "rank": 2,
+        "reasons": [
+          "Targets a mature forest (115 yrs old)."
+        ],
+        "assessmentScope": "multi_block_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 5,
+        "sampledBlocks": 5,
+        "highestRiskCategory": "moderate",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 3,
+          "low": 0,
+          "unassessed": 2
+        },
+        "minStandAge": 93,
+        "maxStandAge": 115,
+        "maxSiteIndex": 18,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 115,
+        "siteIndexMeters": 16.6,
+        "canopyHeightMeters": 29.1,
+        "becZone": "ICHmw2"
+      }
+    },
+    {
       "fomId": "3668",
       "name": "EG6830-FOM ROAD",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -5356,6 +5408,108 @@
         "siteIndexMeters": 33,
         "canopyHeightMeters": 32,
         "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3727",
+      "name": "Pacheedaht Forestry Limited",
+      "fspHolder": "PACHEEDAHT FORESTRY LIMITED",
+      "district": "West Coast Region",
+      "regionId": "west-coast",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-24",
+      "commentCloseDate": "2027-01-23",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3727",
+      "center": [
+        -124.22708318816952,
+        48.58887040406703
+      ],
+      "blockCount": 1,
+      "totalPlannedHa": 22.7,
+      "riskAssessment": {
+        "category": "low",
+        "label": "Lower Sensitivity",
+        "rank": 1,
+        "reasons": [
+          "Targets younger second-growth trees (66 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "low",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 66,
+        "maxStandAge": 66,
+        "maxSiteIndex": 33.9,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 66,
+        "siteIndexMeters": 33.9,
+        "canopyHeightMeters": 37.4,
+        "becZone": "CWHvm1"
+      }
+    },
+    {
+      "fomId": "3737",
+      "name": "R24603-P",
+      "fspHolder": "TANIZUL TIMBER LTD.",
+      "district": "Omineca Region",
+      "regionId": "omineca",
+      "workflowState": "Commenting Open",
+      "commentOpenDate": "2026-12-24",
+      "commentCloseDate": "2027-01-24",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3737",
+      "center": [
+        -125.515346972,
+        55.091036581
+      ],
+      "riskAssessment": {
+        "category": "low",
+        "label": "Lower Sensitivity",
+        "rank": 1,
+        "reasons": [
+          "Targets younger second-growth trees (39 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
+        ],
+        "assessmentScope": "centroid_screening",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false,
+        "wildfireQualified": false
+      },
+      "projectScreening": {
+        "totalBlocks": 1,
+        "sampledBlocks": 1,
+        "highestRiskCategory": "low",
+        "categoryCounts": {
+          "very_high": 0,
+          "high": 0,
+          "moderate": 0,
+          "low": 1,
+          "unassessed": 0
+        },
+        "minStandAge": 39,
+        "maxStandAge": 39,
+        "maxSiteIndex": 25,
+        "anyWildfireOverlap": false,
+        "anyDesignationOverlap": false
+      },
+      "forestPreview": {
+        "standAgeYears": 39,
+        "siteIndexMeters": 25,
+        "canopyHeightMeters": 14.8,
+        "becZone": "SBSwk3"
       }
     },
     {
@@ -6002,8 +6156,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 41,
-      "totalPlannedHa": 4311,
+      "blockCount": 45,
+      "totalPlannedHa": 4361.5,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -13520,8 +13674,6 @@
         -119.358632603,
         51.660708102
       ],
-      "blockCount": 4,
-      "totalPlannedHa": 69.5,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -56543,16 +56695,16 @@
       }
     },
     {
-      "fomId": "3471",
-      "name": "CG TFL23 CP 272 Burton Creek– SB",
-      "fspHolder": "INTERFOR CORPORATION",
+      "fomId": "3435",
+      "name": "TA2394",
+      "fspHolder": "TIMBER SALES MANAGER OKANAGAN-COLUMBIA",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
       "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3471",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3435",
       "center": [
-        -117.892878074,
-        49.891381155
+        -118.056137178,
+        50.869194928
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -56567,16 +56719,16 @@
       }
     },
     {
-      "fomId": "3435",
-      "name": "TA2394",
-      "fspHolder": "TIMBER SALES MANAGER OKANAGAN-COLUMBIA",
+      "fomId": "3471",
+      "name": "CG TFL23 CP 272 Burton Creek– SB",
+      "fspHolder": "INTERFOR CORPORATION",
       "district": "BC Natural Resource District",
       "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3435",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3471",
       "center": [
-        -118.056137178,
-        50.869194928
+        -117.887335472,
+        49.889845549
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58655,16 +58807,16 @@
       }
     },
     {
-      "fomId": "3623",
-      "name": "Adams 2026-09",
-      "fspHolder": "INTERFOR CORPORATION",
+      "fomId": "3536",
+      "name": "Dungate Community Forest October 2026",
+      "fspHolder": "DUNGATE COMMUNITY FOREST LIMITED PARTNERSHIP",
       "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
+      "regionId": "skeena",
       "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3623",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3536",
       "center": [
-        -119.666525524,
-        51.745677424
+        -126.500283853,
+        54.332391348
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -58679,16 +58831,16 @@
       }
     },
     {
-      "fomId": "3536",
-      "name": "Dungate Community Forest October 2026",
-      "fspHolder": "DUNGATE COMMUNITY FOREST LIMITED PARTNERSHIP",
+      "fomId": "3623",
+      "name": "Adams 2026-09",
+      "fspHolder": "INTERFOR CORPORATION",
       "district": "BC Natural Resource District",
-      "regionId": "skeena",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3536",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3623",
       "center": [
-        -126.500283853,
-        54.332391348
+        -119.666525524,
+        51.745677424
       ],
       "riskAssessment": {
         "category": "unassessed",
