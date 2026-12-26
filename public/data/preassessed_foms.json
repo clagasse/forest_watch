@@ -1,65 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-26T04:45:43.313Z",
+  "generatedAt": "2026-12-26T12:31:28.414Z",
   "source": "fom_api",
   "totalProjects": 2403,
-  "openProjectsCount": 108,
-  "assessedProjectsCount": 102,
+  "openProjectsCount": 101,
+  "assessedProjectsCount": 96,
   "projects": [
-    {
-      "fomId": "3632",
-      "name": "Skul'qalt Forestry Proposed Developments",
-      "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3632",
-      "center": [
-        -119.9913370546431,
-        49.34528000399045
-      ],
-      "blockCount": 18,
-      "totalPlannedHa": 384.4,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps an area recommended for temporary old-growth deferral by BC's 2021 scientific panel (Ancient Forest, Priority Big-Treed Old Growth).",
-          "Targets an ancient forest stand (289 yrs old in Montane Spruce)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 18,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 3,
-          "high": 1,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 90,
-        "maxStandAge": 289,
-        "maxSiteIndex": 14.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 289,
-        "siteIndexMeters": 12.8,
-        "canopyHeightMeters": 28.5,
-        "becZone": "MSxk1"
-      }
-    },
     {
       "fomId": "3664",
       "name": "EG6841-FOM",
@@ -2403,266 +2350,6 @@
         "siteIndexMeters": null,
         "canopyHeightMeters": null,
         "becZone": null
-      }
-    },
-    {
-      "fomId": "3631",
-      "name": "Skul'qalt Forestry Proposed Developments",
-      "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3631",
-      "center": [
-        -119.8483595634014,
-        49.385043840229656
-      ],
-      "blockCount": 1,
-      "totalPlannedHa": 168.8,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (129 yrs old)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 129,
-        "maxStandAge": 129,
-        "maxSiteIndex": 14,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 129,
-        "siteIndexMeters": 14,
-        "canopyHeightMeters": 21.2,
-        "becZone": "IDFdk1"
-      }
-    },
-    {
-      "fomId": "3619",
-      "name": "CG TFL23 CP 778 Halcyon– SB",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3619",
-      "center": [
-        -117.8903830062833,
-        50.47672090756399
-      ],
-      "blockCount": 12,
-      "totalPlannedHa": 113.3,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (154 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 12,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 4,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": 133,
-        "maxStandAge": 154,
-        "maxSiteIndex": 19.1,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 154,
-        "siteIndexMeters": 18,
-        "canopyHeightMeters": 32.3,
-        "becZone": "ICHmw2"
-      }
-    },
-    {
-      "fomId": "3620",
-      "name": "CG TFL23 CP 740 Mohawk– SB",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3620",
-      "center": [
-        -117.66101970026271,
-        50.77321103680599
-      ],
-      "blockCount": 6,
-      "totalPlannedHa": 51.9,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (174 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 3,
-          "low": 0,
-          "unassessed": 2
-        },
-        "minStandAge": 139,
-        "maxStandAge": 174,
-        "maxSiteIndex": 16.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 174,
-        "siteIndexMeters": 16.5,
-        "canopyHeightMeters": 32.9,
-        "becZone": "ICHwk1"
-      }
-    },
-    {
-      "fomId": "3629",
-      "name": "Revelstoke TSA Development ",
-      "fspHolder": "STELLA-JONES INC.",
-      "district": "Kootenay–Boundary Region",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3629",
-      "center": [
-        -118.00027557506569,
-        50.84160230091065
-      ],
-      "blockCount": 9,
-      "totalPlannedHa": 128.5,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (180 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 9,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 2,
-          "low": 0,
-          "unassessed": 3
-        },
-        "minStandAge": 98,
-        "maxStandAge": 180,
-        "maxSiteIndex": 16.8,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 180,
-        "siteIndexMeters": 16.4,
-        "canopyHeightMeters": 31.3,
-        "becZone": "ICHmw3"
-      }
-    },
-    {
-      "fomId": "3637",
-      "name": "Adams 2026-10",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3637",
-      "center": [
-        -119.56840159104334,
-        51.32726251396183
-      ],
-      "blockCount": 7,
-      "totalPlannedHa": 161.1,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (149 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 7,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 3,
-          "low": 2,
-          "unassessed": 0
-        },
-        "minStandAge": 64,
-        "maxStandAge": 149,
-        "maxSiteIndex": 26.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 149,
-        "siteIndexMeters": 14.8,
-        "canopyHeightMeters": 26.2,
-        "becZone": "ICHmw3"
       }
     },
     {
@@ -5305,55 +4992,6 @@
       }
     },
     {
-      "fomId": "3630",
-      "name": "Skul'qalt Forestry Proposed Developments",
-      "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-26",
-      "commentCloseDate": "2026-12-26",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3630",
-      "center": [
-        -119.869247549,
-        49.329917192
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "No public provincial forest inventory is available at this spot (it may be private land, water, or alpine terrain)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "unassessed",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": null,
-        "maxStandAge": null,
-        "maxSiteIndex": null,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": null,
-        "siteIndexMeters": null,
-        "canopyHeightMeters": null,
-        "becZone": null
-      }
-    },
-    {
       "fomId": "3673",
       "name": "TA1615 - Road",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -5949,7 +5587,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4337.4,
+      "totalPlannedHa": 4394.7,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -23943,6 +23581,30 @@
       }
     },
     {
+      "fomId": "3630",
+      "name": "Skul'qalt Forestry Proposed Developments",
+      "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3630",
+      "center": [
+        -119.869247549,
+        49.329917192
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3284",
       "name": "Tsay Keh Dene Timber LP FLA99439 2026-5",
       "fspHolder": "TSAY KEH ECONOMIC DEVELOPMENT CORPORATION",
@@ -34273,6 +33935,30 @@
       "center": [
         -117.105471168,
         50.024045881
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3631",
+      "name": "Skul'qalt Forestry Proposed Developments",
+      "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3631",
+      "center": [
+        -119.848358787,
+        49.385043709
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -46575,6 +46261,30 @@
       }
     },
     {
+      "fomId": "3632",
+      "name": "Skul'qalt Forestry Proposed Developments",
+      "fspHolder": "SKULQALT FORESTRY LIMITED PARTNERSHIP",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3632",
+      "center": [
+        -120.007532154,
+        49.381634761
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "2928",
       "name": "Nuchatlaht First Nation",
       "fspHolder": "NUCHATLAHT",
@@ -55911,6 +55621,30 @@
       }
     },
     {
+      "fomId": "3619",
+      "name": "CG TFL23 CP 778 Halcyon– SB",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3619",
+      "center": [
+        -117.894477045,
+        50.484953857
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3060",
       "name": "TA2784 Roads (Additional)",
       "fspHolder": "TIMBER SALES MANAGER OKANAGAN-COLUMBIA",
@@ -59871,6 +59605,30 @@
       }
     },
     {
+      "fomId": "3620",
+      "name": "CG TFL23 CP 740 Mohawk– SB",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3620",
+      "center": [
+        -117.668389907,
+        50.765556217
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3507",
       "name": "GF A18969 CP 534 – JI",
       "fspHolder": "INTERFOR CORPORATION",
@@ -60111,6 +59869,30 @@
       }
     },
     {
+      "fomId": "3629",
+      "name": "Revelstoke TSA Development ",
+      "fspHolder": "STELLA-JONES INC.",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3629",
+      "center": [
+        -118.0123983,
+        50.877013317
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3183",
       "name": "TA2853",
       "fspHolder": "TIMBER SALES MANAGER KAMLOOPS",
@@ -60241,6 +60023,30 @@
       "center": [
         -121.582358842,
         51.145701696
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3637",
+      "name": "Adams 2026-10",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3637",
+      "center": [
+        -119.235551772,
+        51.632446474
       ],
       "riskAssessment": {
         "category": "unassessed",
