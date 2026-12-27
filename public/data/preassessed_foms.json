@@ -1,65 +1,12 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-27T04:33:22.544Z",
+  "generatedAt": "2026-12-27T12:43:53.486Z",
   "source": "fom_api",
   "totalProjects": 2403,
-  "openProjectsCount": 101,
-  "assessedProjectsCount": 96,
+  "openProjectsCount": 97,
+  "assessedProjectsCount": 92,
   "projects": [
-    {
-      "fomId": "3664",
-      "name": "EG6841-FOM",
-      "fspHolder": "TOLKO INDUSTRIES LTD.",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-27",
-      "commentCloseDate": "2026-12-27",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3664",
-      "center": [
-        -122.05390309621484,
-        52.030212116194654
-      ],
-      "blockCount": 11,
-      "totalPlannedHa": 279.7,
-      "riskAssessment": {
-        "category": "very_high",
-        "label": "Very High Sensitivity",
-        "rank": 4,
-        "reasons": [
-          "Overlaps a legally protected old-growth area (PERM · CAR_RCA_5501).",
-          "Targets fertile, high-productivity old growth (155 yrs old in Interior Douglas-fir; growing productivity 17.4 m, unusually high for this ecosystem (≥16 m))."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 11,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "very_high",
-        "categoryCounts": {
-          "very_high": 5,
-          "high": 0,
-          "moderate": 0,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 85,
-        "maxStandAge": 155,
-        "maxSiteIndex": 17.4,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": true
-      },
-      "forestPreview": {
-        "standAgeYears": 155,
-        "siteIndexMeters": 17.4,
-        "canopyHeightMeters": 31.4,
-        "becZone": "IDFdk3"
-      }
-    },
     {
       "fomId": "3658",
       "name": "West Fraser Mills Ltd.",
@@ -2353,58 +2300,6 @@
       }
     },
     {
-      "fomId": "3636",
-      "name": "Logan Lake East",
-      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
-      "district": "Thompson–Okanagan Region",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-27",
-      "commentCloseDate": "2026-12-27",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3636",
-      "center": [
-        -120.78125657129037,
-        50.484429221254224
-      ],
-      "blockCount": 20,
-      "totalPlannedHa": 219.4,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (139 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 20,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 3,
-          "low": 0,
-          "unassessed": 2
-        },
-        "minStandAge": 99,
-        "maxStandAge": 139,
-        "maxSiteIndex": 14.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 139,
-        "siteIndexMeters": 13.5,
-        "canopyHeightMeters": 23.2,
-        "becZone": "IDFdk1"
-      }
-    },
-    {
       "fomId": "3656",
       "name": "CISAA Forestry LLP",
       "fspHolder": "CISAA FORESTRY LLP",
@@ -4376,106 +4271,6 @@
       }
     },
     {
-      "fomId": "3668",
-      "name": "EG6830-FOM ROAD",
-      "fspHolder": "TOLKO INDUSTRIES LTD.",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-27",
-      "commentCloseDate": "2026-12-27",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3668",
-      "center": [
-        -121.205849071,
-        52.538283578
-      ],
-      "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
-        "reasons": [
-          "Targets younger second-growth trees (56 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "low",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 1,
-          "unassessed": 0
-        },
-        "minStandAge": 56,
-        "maxStandAge": 56,
-        "maxSiteIndex": 21.2,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 56,
-        "siteIndexMeters": 21.2,
-        "canopyHeightMeters": 20.6,
-        "becZone": "ICHwk2"
-      }
-    },
-    {
-      "fomId": "3667",
-      "name": "EG6843-FOM ROAD",
-      "fspHolder": "TOLKO INDUSTRIES LTD.",
-      "district": "Cariboo Region",
-      "regionId": "cariboo",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-11-27",
-      "commentCloseDate": "2026-12-27",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3667",
-      "center": [
-        -121.100567375,
-        52.432020525
-      ],
-      "riskAssessment": {
-        "category": "low",
-        "label": "Lower Sensitivity",
-        "rank": 1,
-        "reasons": [
-          "Targets younger second-growth trees (40 yrs old) with no mapped overlap with parks, protected old growth, wildlife habitat, or community drinking-water watersheds."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "low",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 0,
-          "low": 1,
-          "unassessed": 0
-        },
-        "minStandAge": 40,
-        "maxStandAge": 40,
-        "maxSiteIndex": 21,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 40,
-        "siteIndexMeters": 21,
-        "canopyHeightMeters": 12,
-        "becZone": "ICHwk2"
-      }
-    },
-    {
       "fomId": "3721",
       "name": "EG6844-FOM",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -5586,8 +5381,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4394.7,
+      "blockCount": 41,
+      "totalPlannedHa": 4311,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -13104,6 +12899,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 4,
+      "totalPlannedHa": 53.2,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -51541,6 +51338,30 @@
       }
     },
     {
+      "fomId": "3668",
+      "name": "EG6830-FOM ROAD",
+      "fspHolder": "TOLKO INDUSTRIES LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3668",
+      "center": [
+        -121.205849071,
+        52.538283578
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3102",
       "name": "DLL TFL53 2026-2",
       "fspHolder": "DUNKLEY LUMBER LTD.",
@@ -54901,6 +54722,30 @@
       }
     },
     {
+      "fomId": "3667",
+      "name": "EG6843-FOM ROAD",
+      "fspHolder": "TOLKO INDUSTRIES LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3667",
+      "center": [
+        -121.100567375,
+        52.432020525
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "1380",
       "name": "FOM 3",
       "fspHolder": "WESTERN CANADIAN TIMBER PRODUCTS LTD.",
@@ -55631,6 +55476,30 @@
       "center": [
         -117.894477045,
         50.484953857
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3664",
+      "name": "EG6841-FOM",
+      "fspHolder": "TOLKO INDUSTRIES LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "cariboo",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3664",
+      "center": [
+        -122.04541302,
+        52.010700592
       ],
       "riskAssessment": {
         "category": "unassessed",
@@ -59879,6 +59748,30 @@
       "center": [
         -118.0123983,
         50.877013317
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3636",
+      "name": "Logan Lake East",
+      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3636",
+      "center": [
+        -120.784564362,
+        50.489371774
       ],
       "riskAssessment": {
         "category": "unassessed",
