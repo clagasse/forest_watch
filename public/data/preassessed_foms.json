@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-30T05:07:49.825Z",
+  "generatedAt": "2026-12-30T13:44:04.472Z",
   "source": "fom_api",
   "totalProjects": 2403,
   "openProjectsCount": 96,
@@ -5330,7 +5330,7 @@
         51.549053345
       ],
       "blockCount": 45,
-      "totalPlannedHa": 4320.2,
+      "totalPlannedHa": 4394.7,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -49196,6 +49196,30 @@
       }
     },
     {
+      "fomId": "3619",
+      "name": "CG TFL23 CP 778 Halcyon– SB",
+      "fspHolder": "INTERFOR CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "kootenay-boundary",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3619",
+      "center": [
+        -117.894477045,
+        50.484953857
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3521",
       "name": "Muchalaht Lake",
       "fspHolder": "MATCHLEE GENERAL PARTNER LTD.",
@@ -55436,30 +55460,6 @@
       }
     },
     {
-      "fomId": "3619",
-      "name": "CG TFL23 CP 778 Halcyon– SB",
-      "fspHolder": "INTERFOR CORPORATION",
-      "district": "BC Natural Resource District",
-      "regionId": "kootenay-boundary",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3619",
-      "center": [
-        -117.894477045,
-        50.484953857
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
       "fomId": "3664",
       "name": "EG6841-FOM",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -59612,6 +59612,30 @@
       }
     },
     {
+      "fomId": "3636",
+      "name": "Logan Lake East",
+      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
+      "district": "BC Natural Resource District",
+      "regionId": "thompson-okanagan",
+      "workflowState": "Finalized",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3636",
+      "center": [
+        -120.784564003,
+        50.489349599
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
       "fomId": "3553",
       "name": "EG6832-FOM Road",
       "fspHolder": "TOLKO INDUSTRIES LTD.",
@@ -59718,30 +59742,6 @@
       "center": [
         -118.0123983,
         50.877013317
-      ],
-      "riskAssessment": {
-        "category": "unassessed",
-        "label": "Unassessed",
-        "rank": 0,
-        "reasons": [
-          "Comment period closed; click proposal to inspect cutblocks."
-        ],
-        "assessmentScope": "unassessed",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false
-      }
-    },
-    {
-      "fomId": "3636",
-      "name": "Logan Lake East",
-      "fspHolder": "LOGAN LAKE COMMUNITY FOREST CORPORATION",
-      "district": "BC Natural Resource District",
-      "regionId": "thompson-okanagan",
-      "workflowState": "Commenting Closed",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3636",
-      "center": [
-        -120.784564362,
-        50.489371774
       ],
       "riskAssessment": {
         "category": "unassessed",
