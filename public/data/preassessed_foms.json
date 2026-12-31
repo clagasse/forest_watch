@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2026-12-31T13:57:08.236Z",
+  "generatedAt": "2026-12-31T23:12:19.459Z",
   "source": "fom_api",
   "totalProjects": 2403,
   "openProjectsCount": 94,
@@ -2220,8 +2220,13 @@
         ],
         "assessmentScope": "multi_block_screening",
         "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
+        "isPartialAssessment": true,
+        "wildfireQualified": false,
+        "failedLayers": [
+          "Community Drinking-Water Watersheds",
+          "Past Wildfire Perimeters",
+          "BC Parks & Protected Areas"
+        ]
       },
       "projectScreening": {
         "totalBlocks": 25,
@@ -2230,9 +2235,9 @@
         "categoryCounts": {
           "very_high": 0,
           "high": 0,
-          "moderate": 2,
+          "moderate": 1,
           "low": 2,
-          "unassessed": 1
+          "unassessed": 2
         },
         "minStandAge": 53,
         "maxStandAge": 296,
@@ -2283,12 +2288,12 @@
           "very_high": 0,
           "high": 0,
           "moderate": 1,
-          "low": 2,
-          "unassessed": 2
+          "low": 1,
+          "unassessed": 3
         },
-        "minStandAge": 50,
+        "minStandAge": 55,
         "maxStandAge": 100,
-        "maxSiteIndex": 25.8,
+        "maxSiteIndex": 24.4,
         "anyWildfireOverlap": false,
         "anyDesignationOverlap": false
       },
