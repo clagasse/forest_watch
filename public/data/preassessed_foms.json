@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "methodologyVersion": "v2.1",
-  "generatedAt": "2027-01-02T04:59:15.522Z",
+  "generatedAt": "2027-01-02T13:06:14.179Z",
   "source": "fom_api",
   "totalProjects": 2403,
-  "openProjectsCount": 90,
-  "assessedProjectsCount": 85,
+  "openProjectsCount": 86,
+  "assessedProjectsCount": 81,
   "projects": [
     {
       "fomId": "3657",
@@ -1984,212 +1984,6 @@
         "siteIndexMeters": null,
         "canopyHeightMeters": null,
         "becZone": null
-      }
-    },
-    {
-      "fomId": "3655",
-      "name": "CP NS2",
-      "fspHolder": "CANADA RESURGENCE DEVELOPMENTS LTD.",
-      "district": "Skeena Region",
-      "regionId": "skeena",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-03",
-      "commentCloseDate": "2027-01-02",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3655",
-      "center": [
-        -129.19914473074158,
-        55.4403296511904
-      ],
-      "blockCount": 25,
-      "totalPlannedHa": 135.2,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets slow-growing old growth (296 yrs old; growing productivity 7.3 m)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 25,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 2,
-          "low": 2,
-          "unassessed": 1
-        },
-        "minStandAge": 53,
-        "maxStandAge": 296,
-        "maxSiteIndex": 20.7,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 296,
-        "siteIndexMeters": 7.3,
-        "canopyHeightMeters": 30.8,
-        "becZone": "CWHws2"
-      }
-    },
-    {
-      "fomId": "3659",
-      "name": "FOM_PG_038_Willow_2026_12",
-      "fspHolder": "CARRIER LUMBER LTD.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-03",
-      "commentCloseDate": "2027-01-02",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3659",
-      "center": [
-        -122.24349526988372,
-        53.63525513251569
-      ],
-      "blockCount": 6,
-      "totalPlannedHa": 374.7,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (100 yrs old)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 6,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 2,
-          "unassessed": 2
-        },
-        "minStandAge": 50,
-        "maxStandAge": 100,
-        "maxSiteIndex": 25.8,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 100,
-        "siteIndexMeters": 14.4,
-        "canopyHeightMeters": 21.8,
-        "becZone": "SBSwk1"
-      }
-    },
-    {
-      "fomId": "3669",
-      "name": "Sekani Dec2026",
-      "fspHolder": "SEKANI FOREST PRODUCTS LTD.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-03",
-      "commentCloseDate": "2027-01-02",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3669",
-      "center": [
-        -123.50622054649119,
-        55.00848228250089
-      ],
-      "blockCount": 12,
-      "totalPlannedHa": 1648.3,
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets slow-growing old growth (249 yrs old; growing productivity 6.7 m)."
-        ],
-        "assessmentScope": "multi_block_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 12,
-        "sampledBlocks": 5,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 4,
-          "low": 0,
-          "unassessed": 1
-        },
-        "minStandAge": 95,
-        "maxStandAge": 249,
-        "maxSiteIndex": 15.9,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 249,
-        "siteIndexMeters": 6.7,
-        "canopyHeightMeters": 25.4,
-        "becZone": "ESSFmv3"
-      }
-    },
-    {
-      "fomId": "3660",
-      "name": "FOM_PG_039_FraserFlats_2026_12",
-      "fspHolder": "CARRIER LUMBER LTD.",
-      "district": "Omineca Region",
-      "regionId": "omineca",
-      "workflowState": "Commenting Open",
-      "commentOpenDate": "2026-12-03",
-      "commentCloseDate": "2027-01-02",
-      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3660",
-      "center": [
-        -121.169498605,
-        53.837418141
-      ],
-      "riskAssessment": {
-        "category": "moderate",
-        "label": "Moderate Sensitivity",
-        "rank": 2,
-        "reasons": [
-          "Targets a mature forest (118 yrs old)."
-        ],
-        "assessmentScope": "centroid_screening",
-        "methodologyVersion": "v2.1",
-        "isPartialAssessment": false,
-        "wildfireQualified": false
-      },
-      "projectScreening": {
-        "totalBlocks": 1,
-        "sampledBlocks": 1,
-        "highestRiskCategory": "moderate",
-        "categoryCounts": {
-          "very_high": 0,
-          "high": 0,
-          "moderate": 1,
-          "low": 0,
-          "unassessed": 0
-        },
-        "minStandAge": 118,
-        "maxStandAge": 118,
-        "maxSiteIndex": 14.6,
-        "anyWildfireOverlap": false,
-        "anyDesignationOverlap": false
-      },
-      "forestPreview": {
-        "standAgeYears": 118,
-        "siteIndexMeters": 14.6,
-        "canopyHeightMeters": 25.3,
-        "becZone": "ICHvk2"
       }
     },
     {
@@ -5016,8 +4810,8 @@
         -121.672555534,
         51.549053345
       ],
-      "blockCount": 45,
-      "totalPlannedHa": 4331.6,
+      "blockCount": 44,
+      "totalPlannedHa": 4368.9,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -12534,6 +12328,8 @@
         -119.358632603,
         51.660708102
       ],
+      "blockCount": 1,
+      "totalPlannedHa": 54.1,
       "riskAssessment": {
         "category": "unassessed",
         "label": "Unassessed",
@@ -59885,6 +59681,102 @@
       "center": [
         -124.244204943,
         51.870279554
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3655",
+      "name": "CP NS2",
+      "fspHolder": "CANADA RESURGENCE DEVELOPMENTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "skeena",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3655",
+      "center": [
+        -129.369829281,
+        55.660924985
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3659",
+      "name": "FOM_PG_038_Willow_2026_12",
+      "fspHolder": "CARRIER LUMBER LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3659",
+      "center": [
+        -122.256539913,
+        53.662083733
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3660",
+      "name": "FOM_PG_039_FraserFlats_2026_12",
+      "fspHolder": "CARRIER LUMBER LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3660",
+      "center": [
+        -121.169498605,
+        53.837418141
+      ],
+      "riskAssessment": {
+        "category": "unassessed",
+        "label": "Unassessed",
+        "rank": 0,
+        "reasons": [
+          "Comment period closed; click proposal to inspect cutblocks."
+        ],
+        "assessmentScope": "unassessed",
+        "methodologyVersion": "v2.1",
+        "isPartialAssessment": false
+      }
+    },
+    {
+      "fomId": "3669",
+      "name": "Sekani Dec2026",
+      "fspHolder": "SEKANI FOREST PRODUCTS LTD.",
+      "district": "BC Natural Resource District",
+      "regionId": "omineca",
+      "workflowState": "Commenting Closed",
+      "fomProjectUrl": "https://fom.nrs.gov.bc.ca/public/projects#splash?id=3669",
+      "center": [
+        -123.994815279,
+        55.202626672
       ],
       "riskAssessment": {
         "category": "unassessed",
